@@ -1,0 +1,58 @@
+# IWLS 1991 (3rd), Research Triangle Park, North Carolina, USA, May 7-10, 1991
+# source: https://www.logic-synthesis.com/IWLS1991pro.html (programme kept on the site of Tsutomu Sasao; fetched 2026-12-02)
+# Sponsored by MCNC, in cooperation with ACM SIGDA and the IEEE Circuits and Systems Society.
+# The page numbers the talks (1.1, 1.2, ... 11.3) but gives no session titles and no chairs;
+# the sessions below use those numbers. Affiliations left out; trailing full stops dropped.
+# Page typos (scanning errors) corrected: "Circus" -> Circuits, "Ting Analysis" -> Timing Analysis,
+# "a. Plessier" -> B. Plessier, small first letters of titles made capital.
+@session Session 1 |
+Redundancy identification and Removal Based on BDDs and implicit State Enumeration | H. Cho; G.D. Hachtel; F. Somenzi
+An ATPG-Based Approach to Sequential Logic Optimization | K.-T. Cheng
+Exact Redundant State Registers Removal Based on Binary Decision Diagrams | B. Lin; A. R. Newton
+@session Session 2 |
+Specification, Synthesis, and Verification of Hazard-Free Asynchronous Circuits | C.W. Moon; P.R. Stephan; R.K. Brayton
+A Local Optimization Technique for Asynchronous Control Circuits | P. Vanbekbergen; G. Goossens; H. De Man
+Asynchronous State Machine Synthesis Using a Local Clock | S.M. Nowick; D.L Dill
+@session Session 3 |
+Retiming of Circuits with Single Phase Transparent Latches | N. Shenoy; R.K. Brayton; A. Sangiovanni-Vincentelli
+Partitioning Sequential Circuits for Logic Optimization | S. Dey; F. Brglez; G. Kedem
+@session Session 4 |
+On Application of Boolean Unification to Combinational Logic Synthesis | M. Fujita; Y. Matsunaga; T. Kakuda; K.-C. Chen
+Heuristic Minimization of Boolean Relations | Y. Watanabe; R.K. Brayton
+@session Session 5 |
+Incremental Synthesis for Engineering Changes | Y. Watanabe; R.K. Brayton
+The Timing of Synthesis | D. Brand
+@session Session 6 |
+Derivation of Don't Care Conditions by Perturbation Analysis of Combinational Multiple-Level Logic Circuits | M. Damiani; G. De Micheli
+The Use of Image Computation Techniques in Extracting local Don't Cares and Network Optimization | H. Savoj; R.K. Brayton; H.J. Touati
+Don't Care Sequences and the optimization of interacting Finite State Machines | J.-K. Rho; G. Hachtel; F. Somenzi
+Restructuring And Resynthesis of Sequential Systems Using interval Don't Cares | D. Bostick; M. Lightner
+Preserving Don't Care Conditions during retiming | E.M. Sentovich; R.K. Brayton
+@session Session 7 |
+Path Sensitization Conditions and Delay Computation in Combinational Logic Circuits | S. Devadas; K. Keutzer; S. Malik
+Timing Analysis and Delay-Fault Test Generation Using Path Recursive Function | P.C. McGeer; A. Saldanha; P. Stephan; R.K. Brayton; A.L. Sangiovanni-Vincentelli
+@session Session 8 |
+Performance Enhancement through the Generalized Bypass Transform | P.C. McGeer; R.K. Brayton; A.L. Sangiovanni-Vincentelli; S. Sahni
+Delay Optimization of Combinational Logic Circuits through Clustering and Partial Collapsing | H. J. Touati; H. Savoj; R.K. Brayton
+@session Session 9 |
+Verification of Relations between Synchronous Machines | F. Van Aelten; J. Allen; S. Devadas
+Variable Ordering for FSM Traversal | S.-W. Jeong; B. Plessier; G.D. Hachtel; F. Somenzi
+Combinational and Sequential Logic Verification Using General Binary Decision Diagrams | P. Ashar; A. Ghosh; S. Devadas; A.R. Newton
+A Mixed Depth-First/Breadth-first Traversal Technique for Sequential Logic Verification | A. Ghosh; S. Devadas
+@session Posters |
+Controllability Factoring and its Application to Timing optimization | K. McElvain
+Implicit Manipulation of Equivalence Classes using binary Decision Diagrams | B. Lin; A.R. Newton
+Improved Scripts in MIS-II for Logic Minimization of Combinational Circuits | H. Savoj; H-Y. Wang; R. Brayton
+Performance Directed Technology Mapping Using Constructive Matching | C. Liem; M. Lefebvre
+Performance Improvement through optimal Clocking and retiming | T. M. Burks; K.A. Sakallah; K. Bartlett; G. Borriello
+Synthesis of Complex Controllers Using a ROM Generator | L. Gerbaux; G. Saucier
+Technology Mapping for Table-look-up Programmable Gate Array | M. Groh; W. Rosenstiel
+@session Session 10 |
+On the Minimization of And-EXOR Expressions | D. Brand; T. Sasao
+Dual global Flow | L. Berman; R. Damiano
+Concurrent Resynthesis for Network Optimization | K-C. Chen; M. Fujita
+MDriver: A Strategy Generator for Multiple-Level optimization | M. Pipponzi
+@session Session 11 |
+Layout Considerations in Combinational Logic Synthesis | M. Pedram; N. Bhat; K. Chaudhary; S. Mayrhofer; E.S. Kuh
+Lexicographical Expression of Boolean Functions and Applications to Logic Synthesis | P. Abouzeid; T. Besson; E. Chotin; M. Crastes; J. From; K. Sakouti; G. Saucier; P. Sicard; F. Poirot
+Technology mapping for Delay Optimization of look table-Based FPGAs | R. Francis; J. Rose; Z. Vranesic

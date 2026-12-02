@@ -8,18 +8,18 @@
 # program  the file in data/programs/ with its programme ("" = no programme found yet)
 # checked  true when dates and place were read on the workshop's own page
 #
-# IWLS 1-8 (1987-1999): the workshop started in 1987 ("40 Years of IWLS (1987-2027)",
-# https://www.iwls.org/iwls2027/). Their pages are no longer on iwls.org; their
-# years, places and programmes are still to be found.
+# IWLS 1-8 (1987-1999): their pages are no longer on iwls.org. Their programmes are kept on
+# the site of Tsutomu Sasao, https://www.logic-synthesis.com/ ("web" below points there). Dates come from those
+# programme pages; the 1995 page prints no dates and its place comes from the list on that site.
 
-- {n: 1,  year: 1987, dates: "", place: "", web: "", program: "", checked: false}
-- {n: 2,  year: 1989, dates: "", place: "", web: "", program: "", checked: false}
-- {n: 3,  year: 1991, dates: "", place: "", web: "", program: "", checked: false}
-- {n: 4,  year: 1993, dates: "", place: "", web: "", program: "", checked: false}
-- {n: 5,  year: 1995, dates: "", place: "", web: "", program: "", checked: false}
-- {n: 6,  year: 1997, dates: "", place: "", web: "", program: "", checked: false}
-- {n: 7,  year: 1998, dates: "", place: "", web: "http://domino.watson.ibm.com/IWLS98/IWLS98.nsf", program: "", checked: false}
-- {n: 8,  year: 1999, dates: "", place: "", web: "http://domino.watson.ibm.com/CONFRNC/IWLS/IWLS99.nsf", program: "", checked: false}
+- {n: 1,  year: 1987, dates: "May 12-15, 1987", place: "Research Triangle Park, North Carolina, USA", web: "https://www.logic-synthesis.com/IWLS1987pro.html", program: iwls1987.txt, checked: true}
+- {n: 2,  year: 1989, dates: "May 23-26, 1989", place: "Research Triangle Park, North Carolina, USA", web: "https://www.logic-synthesis.com/IWLS1989pro.html", program: iwls1989.txt, checked: true}
+- {n: 3,  year: 1991, dates: "May 7-10, 1991", place: "Research Triangle Park, North Carolina, USA", web: "https://www.logic-synthesis.com/IWLS1991pro.html", program: iwls1991.txt, checked: true}
+- {n: 4,  year: 1993, dates: "May 23-26, 1993", place: "Granlibakken, Tahoe City, California, USA", web: "https://www.logic-synthesis.com/IWLS1993pro.html", program: iwls1993.txt, checked: true}
+- {n: 5,  year: 1995, dates: "", place: "Granlibakken, Lake Tahoe, California, USA", web: "https://www.logic-synthesis.com/IWLS1995pro.html", program: iwls1995.txt, checked: false}
+- {n: 6,  year: 1997, dates: "May 18-21, 1997", place: "Granlibakken, Tahoe City, California, USA", web: "https://www.logic-synthesis.com/IWLS1997pro.html", program: iwls1997.txt, checked: true}
+- {n: 7,  year: 1998, dates: "June 7-10, 1998", place: "Granlibakken, Tahoe City, California, USA", web: "https://www.logic-synthesis.com/IWLS1998pro.html", program: iwls1998.txt, checked: true}
+- {n: 8,  year: 1999, dates: "June 27-30, 1999", place: "Granlibakken, Tahoe City, California, USA", web: "https://www.logic-synthesis.com/IWLS1999pro.html", program: iwls1999.txt, checked: true}
 - {n: 9,  year: 2000, dates: "May 30 - June 2, 2000", place: "Dana Point, California, USA", web: "https://www.iwls.org/iwls2000/", program: iwls2000.txt, checked: true}
 - {n: 10, year: 2001, dates: "June 12-15, 2001", place: "Granlibakken, Lake Tahoe, California, USA", web: "https://www.iwls.org/iwls2001/", program: iwls2001.txt, checked: true}
 - {n: 11, year: 2002, dates: "June 4-7, 2002", place: "New Orleans, Louisiana, USA", web: "https://www.iwls.org/iwls2002/", program: iwls2002.txt, checked: true}

@@ -1,0 +1,67 @@
+# IWLS 1995 (5th), Granlibakken, Lake Tahoe, California, USA
+# source: https://www.logic-synthesis.com/IWLS1995pro.html (programme kept on the site of Tsutomu Sasao; fetched 2026-12-02)
+# The page prints no dates and no place; the place is from the list of workshops on
+# https://www.logic-synthesis.com/. Each session prints "moderator: X (Y)": X is kept as
+# moderator; Y, whose role the page does not say, is kept as "second name".
+# Within each session the talks come first, then the posters. Affiliations left out.
+# Page typo corrected: "P. H .Schneider" -> P. H. Schneider.
+@session Technology Mapping I | S. Malik [moderator]; A. Saldanha [second name]
+Efficient Orthonormality Testing for Synthesis with Pass-Transistor Selectors | M. Berkelaar; L. P. P. P. van Ginneken
+Buffer Tree Construction and Gate Transformation for the Fanout Problem | R. J. Carragher; M. Fujita; C.-K. Cheng
+Phase Optimization in Technology Mapping | Y. Matsunaga
+Delay Abstraction in Combinational Logic Circuits | N. Kobayashi; S. Malik
+Delay Optimization of Combinational Circuits by Logic Clause Analysis | B. Rohfleisch; B. Wurth; K. Antreich
+A New Method for Performance Oriented Logic Extraction | H. Vaishnav; M. Pedram
+Delay Minimal Decomposition of Multiplexers in Technology Mapping | S. Thakur; D. F. Wong; S. Krishnamoorthy; P. Moceyunas
+@session FSM Synthesis I | R. Brayton [moderator]; E. Sentovich [second name]
+Implicit State Minimization of Non-Deterministic FSM's | T. Kam; T. Villa; R. K. Brayton; A. Sangiovanni-Vincentelli
+Implicit Generation of Prime Compatibles for Incompletely Specified Finite State Machines | H. Higuchi; Y. Matsunaga
+The Influence of Two Level Optimization on the Area and Routability of FSMs Embedded in Lookup Table FPGAs | D. Bostick; M. Lightner
+The Validity of Retiming Sequential Circuits | V. Singhal; C. Pixley; R. Rudell; R. K. Brayton
+Stochastic Analysis of Large Digital Systems | A. Srinivasan; K. S. Trivedi
+@session FSM Traversal | J. C. Madre [moderator]; R. Rudell [second name]
+Approximate Finite State Machine Traversal: Extensions and New Results | H. Cho; G. D. Hachtel; E. Macii; M. Poncino; K. Ravi; F. Somenzi
+Incremental Methods for FSM Traversal | G. M. Swamy; V. Singhal; R. K. Brayton
+Incremental FSM Re-Encoding for Simplifying Verification by Symbolic Traversal | S. Quer; G. Cabodi; P. Camurati; L. Lavagno; E. M. Sentovich; R. K. Brayton
+Efficient BDD Algorithms for FSM Synthesis and Verification | R. K. Ranjan; A. Aziz; R. K. Brayton; B. Plessier; C. Pixley
+Detection of Equivalent State Variables in Finite State Machine Verification | C. A. J. van Eijk; J. A. G. Jess
+@session Low Power | M. Pedram [moderator]; S. Devadas [second name]
+Optimal Synthesis of Gated Clocks for Low Power Finite State Machines | L. Benini; G. De Micheli
+Data Sequencing for Minimum-Transition Transmission | R. Murgai; M. Fujita; S. C. Krishnan
+Performance-Directed Synthesis of Finite-State Systems | M. Damiani
+Guarded Evaluation: Pushing Power Management to Logic Synthesis/Design | V. Tiwari; S. Malik; P. Ashar
+Transition Probability Estimation for Combinational and Sequential Circuits | P. H. Schneider; B. Wurth
+@session BDDs | C. Meinel [moderator]; S. Minato [second name]
+Simulated Annealing to Improve Variable Orderings for OBDDs | B. Bollig; M. Loebbing; I. Wegener
+Who Are the Variables in Your Neighborhood | S. Panda; F. Somenzi
+BDD Minimization by Truth Table Permutations | M. Fujita; Y. Kukimoto; R. K. Brayton
+BDD-Based Manipulation of Polynomials and its Applications | S. Minato
+Dynamic Global Rebuilding | C. Meinel; A. Slobodova
+A Genetic Algorithm for Variable Ordering of OBDDs | R. Drechsler; B. Becker; N. Goeckel
+@session Combinational Synthesis | G. Hachtel [moderator]; A. Wang [second name]
+Fast Discrete Function evaluation using Decision Diagrams | P. C. McGeer; K. L. McMillan; A. Saldanha; A. L. Sangiovanni-Vincentelli; P. Scaglia
+Logic Synthesis for a Single Large Look-up Table | R. Murgai; F. Hirose; M. Fujita
+New Ideas for Solving Covering Problems | O. Coudert
+Observations on Verification Techniques Based on Learning | R. Mukherjee; J. Jain; M. Fujita; J. A. Abraham; D. S. Fussell
+Multilevel Logic Design for Testability using Orthonormal Expansions | R. Takahashi; T. Nanya
+Efficient Generator of Adders | M. Belrhiti; G. Bosco; A. Guyot
+@session FSM Synthesis II | N. Shenoy [moderator]; Y. Matsunaga [second name]
+Synthesizing Interacting Finite State Machines | A. Aziz; F. Balarin; R. K. Brayton
+Symbolic Hazard-Free Minimization and Encoding of Asynchronous Finite State Machines | R. M. Fuhrer; B. Lin; S. M. Nowick
+Exploiting Power-up Delay for Sequential Optimization | V. Singhal; C. Pixley; A. Aziz; R. K. Brayton
+Formal Design of a Class of Computers. Its low stage: linear microprogramming | L.-G. Wang
+Formal Design of a Class of Computers. Its high stage: abstract microprogramming | L.-G. Wang
+@session EXOR-Based Synthesis | A. Sarabi [moderator]; J. Jess [second name]
+Synthesis of AND-EXOR expressions via Satisfiability | M. Escobar; F. Somenzi
+A Design Method for AND-OR-EXOR Three-Level Networks | T. Sasao
+OKFDDs versus OBDDs and OFDDs | B. Becker; R. Drechsler; M. Theobald
+Universal XOR Canonical Forms of Boolean Functions and its Subset Family of AND/OR/XOR Canonical Forms | M. A. Perkowski; A. Sarabi; F. R. Beyl
+Parity Function Detection and Realization Using a Small Set of Spectral Coefficients | M. A. Thornton; V. S. S. Nair
+@session Technology Mapping II | B. Wurth [moderator]; E. Macii [second name]
+An Exact Algorithm for FPGA Rectification | H. Shin; F. Somenzi
+Limits of Using Signatures for Permutation Independent Boolean Comparison | J. Mohnke; P. Molitor; S. Malik
+Generalized Matching: A New Approach to Concurrent Logic Optimization and Library Binding | L. Benini; M. Favalli; G. De Micheli
+Functional Multiple-Output Decomposition for Lookup-Table Based FPGAs | B. Wurth; K. Eckl
+Logic Rectification and Synthesis for Engineering Change | C.-C. Lin; K.-C. Chen; D. I. Cheng; M. Marek-Sadowska
+Hierarchical Technology Mapping | V. Kommu; C. Do
+FPGA Synthesis for Cellular Processing | S. Waldschmidt; C. Hochberger

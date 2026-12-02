@@ -1,0 +1,50 @@
+# IWLS 1989 (2nd), Research Triangle Park, North Carolina, USA, May 23-26, 1989
+# source: https://www.logic-synthesis.com/IWLS1989pro.html (programme kept on the site of Tsutomu Sasao; fetched 2026-12-02)
+# Sponsored by MCNC, in cooperation with ACM SIGDA. The page numbers the sessions
+# 1-11 but gives them no titles and no chairs. Affiliations left out; trailing
+# commas and full stops of the titles dropped.
+# Session 2 is a short introduction of the posters by their presenters; the
+# poster titles are not printed, so the presenters are kept as one talk.
+# Page typos (scanning errors) corrected: "MultileveI" -> Multilevel, "a. Kapoor" -> B. Kapoor,
+# "VV. Wolf" -> W. Wolf, "C. Morison" -> C. Morrison, "F. Piorot" -> F. Poirot, "H. DeMan" -> H. De Man.
+@session Session 1 |
+Two Fast Two-Level Minimizers for Multi-Level Logic Synthesis | H. Savoj; A. Malik; R. Brayton
+An Efficient Output Phase Assignment for Multilevel Logic Minimization | C-L Wey; S-M Chang; J-Y Jou
+Experiments with Global-Flow Analysis | S. Parkes; R. Saleh; R. Rudell
+@session Session 2 |
+@talk Introduction to poster presentations | R. Amann; B. Kapoor; J. Theeuwen; H. Sato; R. Leveugle; K. McElvain; K. De; G. Saucier; C. Kingsley; W. Wolf; S. Malik; M. Kotliar; L. Lavagno; E. Sentovich
+@session Session 3 |
+On the Relationship Between Area Optimization and Multifault Testability of multilevel Logic | G. Hachtel; R. Jacoby; K. Keutzer; C. Morrison
+Consistency and Observability invariance in Multi-Level Logic Synthesis | P. McGeer; R. Brayton
+On Computing and Approximating the Observability Don't Care Set | G. Hachtel; R. Jacoby; P. Moceyunas
+Boolean Relations | R. Brayton; F. Somenzi
+@session Session 4 |
+BESTMAP: Behavioral Synthesis From C | J-Y Jou; R. Ernst; S. Sudawala; A. Prahbu
+A Unified Logic Synthesis System: ZEPHCAD | H. Sato; Y. Matsunaga; M. Fujita; Y. Sugiura
+@session Session 5 |
+Retiming and Resynthesis with Combinational Techniques | S. Malik; E. Sentovich; R. Brayton; A. Sangiovanni-Vincentelli
+Synchronous Logic Synthesis | G. De Micheli
+Restructuring State Machines and State Assignment: Relationship to Minimizing Logic Across Latch Boundaries | B. Lin; A. Newton
+@session Session 6 |
+Race-Free Time-Optimised Synthesis of Asynchronous Interface Circuits | P. Van Meerbergen; F. Catthoor; J. Van Meerbergen; H. De Man
+A New Embedding Method for State Assignment | G. Saucier; C. Duff; F. Poirot
+Finite State Machine Synthesis Using Shadow States | R. Graham
+@session Session 7 |
+Viable Logic Synthesis Tools Using Transform Methods | D. Varma; E. A. Trachtenberg
+Synthesis of Multilevel Networks with Simple Gates | X. Xiang; S. Muroga
+Logic Minimization for Factored Forms | A. Malik; R. Brayton; A. Sangiovanni-Vincentelli
+@session Session 8 |
+PLA-Based Synthesis Without PLA's | D. Brand
+Technology Mapping for Delay | R. Rudell
+Redundancy Identification and Removal | D. Bryan; F. Brglez; R. Lisanke
+@session Session 9 |
+Algorithms for State Assignments of Finite State Machines for Optimal Two-Level Logic implementations | T. Villa; A. Sangiovanni-Vincentelli
+A Generalized PLA Decomposition with Programmable Encoders | S. Yang; M. Ciesielski
+Encoding Symbolic Inputs for Multi-Level Logic implementation | S. Malik; R. Brayton; A. Sangiovanni-Vincentelli
+@session Session 10 |
+Computational Complexity of Logic Synthesis and Optimization | K. Keutzer; D. Richards
+On the Complexity of Three-Level Logic Circuits | T. Sasao
+@session Session 11 |
+Communication Complexity Driven Logic Synthesis | T-T Hwang; R. Owens; J. Irwin
+Min-Cut Algorithm for State Coding | N. Benschop
+Technology Mapping for Sequential Logic Synthesis | C.W. Moon; B. Lin; H. Savoj; R. Brayton

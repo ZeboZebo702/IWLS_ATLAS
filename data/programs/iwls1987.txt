@@ -1,0 +1,48 @@
+# IWLS 1987 (1st), Research Triangle Park, North Carolina, USA, May 12-15, 1987
+# source: https://www.logic-synthesis.com/IWLS1987pro.html (programme kept on the site of Tsutomu Sasao; fetched 2026-12-02)
+# Sponsored by MCNC, in cooperation with the IEEE Circuits and Systems Society.
+# The page numbers the sessions 1-10 but gives them no titles and no chairs.
+# Affiliations left out; trailing commas and colons of the titles dropped.
+# Page typos (scanning errors) corrected: "A.. Wang" -> A. Wang, "Hachte1" -> Hachtel,
+# "G. Cannot" -> G. Gannot, "Aart de Deues" -> Aart de Geus,
+# "Multilevel Tautology Checking/I" -> Multilevel Tautology Checking.
+@session Session 1 |
+Business and Market Issues in Logic Synthesis | Gary F. Hromadko
+The Present Status of Logic Synthesis in Japan | Tsuneta Sudo
+@session Session 2 |
+Algorithms for Multilevel Logic Minimization Based on Multilevel Tautology Checking | G. Hachtel; R. Jacoby; C.R. Morrison
+MIS: A Multiple-level Logic Optimization System | R. Brayton; R. Rudell; A. Sangiovanni-Vincentelli; A. Wang
+Partitioning Before Logic Synthesis | R. Camposano; R. Brayton
+@session Session 3 |
+HALMA: A Program for Logic Synthesis Considering Application-Specific Constraints | P. Pirsch; A. Kemper
+A Rule-based and Algorithmic Approach for Logic Synthesis | T. Yoshimura; S. Goto
+Logic Optimization with Technology and Delay in Mind | J.F.M. Theeuwen; M.R.C.M. Berkelaar
+@session Session 4 |
+@panel Introduction of Logic Synthesis Benchmarks and Panel Discussion | Aart de Geus
+@session Session 5 |
+Parallel Programming Approach to Minimization of Two-Level Networks with Negative Gates | M. Perkowski
+An Automated multi-level Synthesis Methodology | K. Keutzer; M. Lega; M. Vancura
+Technology Mapping in MIS | E. Detjens; G. Gannot
+@session Session 6 |
+Synthesis interface Transducer Logic | G. Borriello
+V-SYNTH: A VHDL Behavioral Synthesis System | S. Krolikoski; J. Bhasker; S. Natarajan
+The Extraction and Meaning of Don't Cares in Hardware Description Language | M. Lightner; G. Hachtel; D. Ravenscroft
+@session Session 7 |
+OPAL: A Multi-level Logic Optimization Tool | G. Whitcomb; R. Newton
+Efficient Algebraic Prime Factorization of Logic Expressions and Applications | P. C. McGeer; R. Brayton
+Testability Characterization of Embedded Modules Via Logic Minimization | F. Brglez
+@session Session 8 |
+Logic Synthesis Techniques for PLA-based Control Functions | C. Papachristou; A. Pandya
+A Design Automation System for Spectral Logic Synthesis | E.A. Trachtenberg; D. Varma
+A Timing-driven Logic Synthesis Environment | W.K. Chia; Y.F. Tsao; Y.M. Chou
+A Comprehensive Control Logic Layout Synthesis System | C.H. Shaw
+About Controlling Silicon Compilers Output | A. Jerraya; N. Mhaya; B. Courtois
+Behavioral Synthesis in ASP | W.R. Bush
+Area-timing Tradeoffs in Structural Synthesis | G. De Micheli
+A Behavioral Silicon Compiler Example | J.H.G. Blank; Jeff Fox
+@session Session 9 |
+On State Machine Decomposition and the Five Primitives of Sequential Logic | N.F. Benschop
+Functional Decomposition of PLAs | T. Sasao
+New State Assignment Algorithms for Finite State Machines Using Counters and Multiple-PLA/ROM Structures | R. Amann; U. Baitinger
+@session Session 10 |
+@panel Logic Synthesis: Present and Future | Alberto Sangiovanni-Vincentelli

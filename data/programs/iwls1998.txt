@@ -1,0 +1,80 @@
+# IWLS 1998 (7th), Granlibakken, Tahoe City, California, USA, June 7-10, 1998
+# source: https://www.logic-synthesis.com/IWLS1998pro.html (programme kept on the site of Tsutomu Sasao; fetched 2026-12-02)
+# The page prints the days (Sunday June 7 - Wednesday June 10) and "IWLS-98". No session chairs
+# are printed. Focus groups I-III have no names and are left out. The panel has no names.
+# The "BOF" evening session on design of experiments was coordinated by Franc Brglez.
+# Affiliations left out. Page typos corrected: "Piplined" -> Pipelined, "Constrahined" -> Constrained,
+# "Rajarshi Mukherji" -> Rajarshi Mukherjee, "an(d)" -> and.
+@session Session 1: Asynchronous Synthesis and Verification |
+A Symbolic Representation of Asynchronous Networks of Synchronous Processes | Amar Bouali; Robert De Simone
+Hiding Memory Elements in Induced Hierarchical Verification of Speed-Independent Circuits | Peter A Beerel; Vida Vakilotojar
+Parity-OBDDs - a BDD Structure for Probabilistic Verification | Harald Sack; Christoph Meinel
+Satisfiability-Based Algorithms for 0-1 Integer Programming | Vasco M Manquinho; Joao P Marques Silva; Arlindo L Oliveira; Karem A. Sakallah
+@session Poster Session 1: Verification, Asynchronous and Sequential Synthesis |
+VHDL Based Formal Verification Of Risc Pipelined Processor Infinity: A Case Study | Fahim Rahim-Sarwary; Rajesh K Bawa; Amara Amara
+On the Efficiency of Learning Techniques for Combinational Equivalence Checking | Koen Van Eijk; Geert Janssen
+Automatic Partitioning for Efficient Combinational Verification | Rajarshi Mukherjee; Jawahar Jain; Koichiro Takayama; Masahiro Fujita
+Sequential Logic Optimization with Symbolic and ATPG-Based Techniques | Luis A Entrena; Jose A Espejo; Enrique San Millan; Silvia Chiusano; Fulvio Corno
+Storage Correspondence for Large Sequential Circuits | Vamsi Boppana; Rajarshi Mukherjee; Masahiro Fujita
+MINIMALIST: An Environment for the Synthesis and Verification of Burst-Mode Asynchronous Machines | Robert M Fuhrer; Steven M Nowick; Michael Theobald; Niraj K Jha; Luis Plana
+Towards Multi-level Synthesis for Asynchronous Logic | Jeroen Rutten; Michel Berkelaar
+Optimal design of synchronous circuits using software pipelining techniques | Francois R Boyer; Mostapha Aboulhamid; Yvon Savaria; Imed E Bennour
+Control Synthesis for Long Datapath Architectures | Darren C Cronquist; Carl Ebeling
+Sequential Synthesis: A Game-theoretic Perspective | Sriram C Krishnan; Robert K Brayton
+CRC Benchmarks | Alan J Coppola
+@session Session 2: Retiming and Sequential Synthesis |
+How Powerful is Retiming? | Hai Zhou; Vigyan Singhal; Adnan Aziz
+An Integrated Retiming and Resynthesis Approach to Performance Optimization | Peichen Pan; Ananth Gopalakrishnan
+Combining logic synthesis and retiming | Harm Arts
+Exact Optimal State Minimization for 2-Level Output Logic | Robert M Fuhrer; Steven M Nowick
+@session Session 3: Dynamic and PTL synthesis |
+Dynamic Logic Synthesis using Alternating Dynamic and Static Gates | Tyler Thorp; Gin Yee; Carl Sechen
+Buffer Minimization in Pass Transistor Logic | Hai Zhou; Adnan Aziz
+Simultaneous PTL Buffer Insertion and Sizing for Minimizing Elmore Delay | I-Min Liu; Tai-Hung Liu; Hai Zhou; Adnan Aziz
+Area-Oriented Synthesis for Pass-Transistor Logic | Rajat Chaudhry; Tai-Hung Liu; Jeffrey L Burns; Adnan Aziz
+@session Poster Session 2: Optimization and Technology Mapping |
+Exact Circuit Synthesis | Rolf Drechsler; Wolfgang Guenther
+Solving Dichotomy-based Constrained Encoding With Twin Graph Coloring | Olivier S Coudert
+Cover Homology | Alan J Coppola
+Improved Logic Synthesis Using Boolean Transforms | James Jacob; Vishwani D Agrawal
+Managing Dual Logical and Physical Hierarchies for Post-Layout Resynthesis and Optimization | David E Wallace
+Systematic Logic Design | Sandor Vincze
+Performance Optimization for MUX-Based FPGAs after Technology Mapping | Luis A Entrena; Jose A Espejo; Enrique San Millan; Emilio Olias
+Efficient Logic Synthesis for FPGAs and PLDs with Information Relationship Measures | Lech Jozwiak
+Performance Driven Synthesis for Pass-Transistor Logic Circuits | Tai-Hung Liu; Jeffrey L Burns; Adnan Aziz
+On Accelerating Pattern Matching for Technology Mapping | Yusuke Matsunaga
+@session Session 4: Verification of Sequential Networks |
+Efficient Coverage Directed State Space Search | Malay K Ganai; Adnan Aziz
+Structural Methods Applied to the Symbolic Analysis of Petri Nets | Enric Pastor; Jordi Cortadella
+Symbolic Reachability Analysis of Large Finite State Machines Using Don't Cares | Youpyo Hong; Peter A Beerel
+Using combinational verification for sequential circuits | Rajeev K Ranjan
+@session BOF Session |
+@talk Design of Experiments in Logic Synthesis | Franc Brglez [coordinator]
+@session Session 5: BDDs |
+BDD Package Benchmarking using Entropy-Signature Invariant Mutant Circuit Classes | Justin E Harlow; Franc Brglez
+Sample Method for Minimization of OBDDs | Anna Slobodova; Christoph Meinel
+Preventing OBDD blow-ups via domain transformations guided by high-level specifications | Eugene I Goldberg; Yuji Kukimoto; Robert K Brayton
+Optimizing Pseudo-Symmetric Binary Decision Diagrams using Multiple Symmetries | Wei Wang; Malgorzata Chrzanowska-Jeske
+@session Poster Session 3: BDDs and Low Power Synthesis |
+Fast Exact Minimization of BDDs | Rolf Drechsler; Nicole Drechsler; Wolfgang Guenther
+Synthesis of Fully Testable High Speed Circuits Derived from Decision Diagrams | Harry Hengster; Bernd Becker
+Binary Decision Diagrams and the Multiple Variable Order Problem | Christian Stangier; Gianpiero Cabodi; Stefano Quer; Christoph Meinel; Harald Sack; Anna Slobodova
+Don't Care FDD Minimization by Interpolation | Zeljko Zilic
+Long and Short Path Sizing for Delay - Power Performance Management | Nadine Azemard-Crestani; Daniel P Auvergne; Severine Cremoux
+A Novel Spatial Technique for the Complexity Estimation in Synthesis | Elie Torbey; John Knight
+Low Power PLAs | Reginaldo N Tavares; Michel R Berkelaar; Jochen A Jess
+@session Session 7: Analysis: Power, Timing and Testability |
+A Linear Programming Approach for the Estimation of an Upper Bound on the Maximum Power of CMOS Circuits | Etienne Jacobs; Michel Berkelaar
+Efficient computation of Timed Transition Relations | Stefano Quer; Gianpiero Cabodi; Paolo E Camurati; Luciano Lavagno
+Delay Characterization of Combinational Modules | Yuji Kukimoto; Robert K Brayton
+An Exact Solution to the Minimum-Size Test Pattern Problem | Paulo F Flores; Horacio C Neto; Joao P Marques Silva
+@session Session 8: Decomposition and Optimization |
+DECOMPOS: An Integrated System for Functional Decomposition | Tsutomu Sasao
+Finding complex disjunctive decompositions of logic functions | Maurizio Damiani; Valeria Bertacco
+Multi-level Logic Optimization Based on Wave Synthesis of Permissible Mutation Functions (WASP) | Andrej Zemva; Franc Brglez; Baldomir Zajc
+Implementation and Use of SPFDs | Robert K Brayton; Subarna Sinha
+@session Session 9: Synthesis, Physical Design and Evolution |
+Incremental Timing Optimization for Physical Design by Interacting Logic Restructuring and Layout | Mike Lee
+Layout-oriented Synthesis of PTL Circuits based on BDDs | F Ferrandi
+Wireplanning in Logic Synthesis | Wilsin Gosti; Amit Narayan; Robert K Brayton; Alberto L Sangiovanni-Vincentelli
+Efficient Graph Coloring by Evolutionary Algorithms | Nicole Drechsler; Wolfgang Guenther; Rolf Drechsler

@@ -1,0 +1,96 @@
+# IWLS 1993 (4th), Granlibakken Conference Center, Tahoe City, California, May 23-26, 1993
+# source: https://www.logic-synthesis.com/IWLS1993pro.html (advance programme, kept on the site of Tsutomu Sasao; fetched 2026-12-02)
+# Technical programme chair: R. Rudell. Affiliations left out. Sessions 1-10 are talks,
+# P1-P10 are the poster sessions that follow each of them. The panel (Sunday evening)
+# has no title or names on the page.
+# Page typos corrected: "Decompostion" -> Decomposition, "Revisted" -> Revisited,
+# "Multipliexer" -> Multiplexer, "A Kuehlmann" -> A. Kuehlmann.
+# "C. Liu" (with J. Cong, UIUC) is C. L. Liu, not the C. Liu of IWLS 2003.
+@session Session 1: Asynchronous Design | G. Saucier
+Concurrency Reduction Transformations on State Graphs for Asynchronous Circuit Synthesis | C. Ykman-Couvreur; P. Vanbekbergen; B. Lin
+Generalizing Signal Transition Graphs for Modeling Mixed Asynchronous/Synchronous and Arbitration Behavior | P. Vanbekbergen; C. Ykman-Couvreur; B. Lin; H. de Man
+Unifying Synchronous/Asynchronous State Machine Synthesis | K. Yun; D. Dill
+@session Poster Session 1 |
+A Criterion for Logic Gate Models | P. Stephan; R. Brayton
+Synthesis Control Mechanism for a Multi-module Design and Hazardous Flow-through Detection | O. Ilan
+Self-Timed Finite State Machine: From Example to Synthesis | V. Varshavsky; V. Marakhovsky
+The Decomposition and Synthesis of FSM | W-L Yang; R. Owens; M. J. Irwin
+@session Session 2: New Results in Switching Theory | A. Saldanha
+Some Results on the Complexity of Boolean Functions for Table LookUp Architectures | R. Murgai; R. Brayton; A. Sangiovanni-Vincentelli
+A Fully Implicit Quine-McCluskey Procedure Using BDD's | G. Swamy; R. Brayton; P. McGeer
+Analysis of Cyclic Combinational Circuits | S. Malik
+@session Poster Session 2 |
+Disjoint Decomposition with Partial Vertex Chart | S. He; M. Torkelson
+A Breakthrough in Two-Level Logic Minimization | O. Coudert; H. Fraisse; J-C. Madre
+An Algorithm for Verifying the Equality of Signature Cubes | P. McGeer; J. Sanghavi; R. Brayton; A. Sangiovanni-Vincentelli
+Improving Finite State Assignment for Two-Level Programmable Logic Devices | S. Hassoun; G. Borriello
+@session Session 3: BDD Applications | E. Clarke
+Dynamic Variable Ordering for Ordered Binary Decision Diagrams | R. Rudell
+Efficient Boolean Matching Based on Unique Variable Ordering | U. Schlichtmann; F. Brglez; P. Schneider
+Boolean Matching Based on Boolean Unification | K-C Chen
+@session Poster Session 3 |
+Minimal Multi-Level Realization of Switching Functions Based on Kronecker Functional Decision Diagrams | A. Sarabi; P. Ho; K. Iravani; R. Daasch; M. Perkowski
+Use of Binary Decision Diagrams for Logic Synthesis | G. Saucier; B. Babba; H. Bouzouzou; F. Poirot; R. Roane
+Equality Checking of Two Logic Circuits with Different Internal Variables Using BDD's | S. Kimura
+Iterating Variable Ordering Heuristics to Compute Small Ordered Binary Decision Diagrams | S. Soe; K. Karplus
+@session Session 4: Wave Pipelining and Pattern Recognition | K. McElvain
+Minimum Padding to Satisfy Short Path Constraints | N. Shenoy; R. Brayton; A. Sangiovanni-Vincentelli
+Logic Restructuring for Wave-pipelined Circuits | T.-S. Kim; W. Burleson; M. Ciesielski
+Logic Minimization as a Robust Pattern Finder | T. Ross; M. Noviskey; M. Axtell
+@session Poster Session 4 |
+TIM: A Timing Package for Two-Phase, Level-Clocked Circuitry | M. C. Papaefthymiou; K. Randall
+Combinational and Sequential Timing Optimization Techniques by Local Transformation | S. Yang
+Heuristics for Shannon Decomposition in Area-Efficient Realization of Fully Robust Path Delay Fault Testable Digital Logic | B. Kapoor; V. Nair
+A Study of Theoretical Issues in the Synthesis of Delay Fault Testable Circuits | S. Chakravarty
+@session Session 5: Finite State Machine Specification | G. Borriello
+Synthesis of Controllers from Interval Temporal Logic Specification | M. Fujita; S. Kono
+Optimized Controller Synthesis Using Esterel | G. Berry; H. Touati
+A Synthesis Framework Based on Trace and Automata Theory | J. Fron; J. Yang; M. Damiani; G. De Micheli
+@session Poster Session 5 |
+A Framework for Multi-Level Synthesis from VHDL | S. R. Shah; J. G. Tront
+Design as an Extension: A New Design Direction | D. Benson; V. Malbasa
+An Efficient State Minimization Algorithm for Finite State Machines | R. Puri; J. Gu
+FSM State Assignment for Improved Testability | T. Muller; F. Pichler
+@session Session 6: New BDD Applications | M. Fujita
+Multi-Terminal Binary Decision Diagrams: An Efficient Data Structure for Matrix Representation | E. Clarke; M. Fujita; P. McGeer; K. McMillan; J. Yang; X. Zhao
+A Symbolic Algorithm for Maximum Flow in 0-1 Networks | G. Hachtel; F. Somenzi
+Ternary Decision Diagrams and their Application | T. Sasao
+@session Poster Session 6 |
+On Computing the Transitive Closure of a State Transition Relation | Y. Matsunaga; P. McGeer; R. Brayton
+Spectral Transforms for Large Boolean Functions with Applications to Technology Mapping | E. Clarke; M. Fujita; P. McGeer; K. McMillan; J. Yang; X. Zhao
+BDD Representation of Incompletely Specified Functions | S. Chang; M. Marek-Sadowska
+A Communication Complexity Based Approach to BDD Variable Ordering for Systems of Interacting Finite State Machines | A. Aziz; S. Tasiran; R. Brayton
+@session Session 7: Sequential Don't Cares | G. De Micheli
+Permissible Observability Relations in Interacting Finite State Machines | H-Y Wang; R. Brayton
+Multiple Boolean Relations | E. Sentovich; V. Singhal; R. Brayton
+Heuristic Minimization for Synchronous Relations | V. Singhal; Y. Watanabe; R. Brayton
+@session Poster Session 7 |
+Computation of Sequential Input Don't Care Sequences in FSM Networks of Arbitrary Topologies | H-Y Wang; R. Brayton
+The Application of a Hopfield Neural Network for Scheduling and Allocation in Behavioral Synthesis | D. Gassen; J. Carothers
+Tuning of Logic Synthesis Scenarios | L. van Ginneken; A. Kuehlmann
+Evaluation of Logic Synthesis Tools for Field-Programmable Gate Arrays | F. Zhou; O. Rettig; U. Baitinger
+@session Session 8: Technology-Driven Synthesis | L. Trevillyan
+Dedicated Factorization Techniques for Complex Logic Blocks | M. Belrhiti; G. Saucier; P. Abouzeid
+Improving Cell Libraries for Synthesis | K. Keutzer; K. Scott
+Computing the Entire Active Area versus Delay Trade-off Curve for Gate Sizing with a Piecewise Linear Simulator | P. Buurman; M. Berkelaar; J. Jess
+@session Poster Session 8 |
+Experiments with Cell-Based Datapath Synthesis | M. Mahmood; A. Ginetti; C. Kingsley
+Improving the Routability of Synthesized Designs | K. Keutzer; A. Wang
+Functional Netlist Partitioning Strategies and Applications to FPGA Synthesis | D. Brasen; J. Hiol; G. Saucier
+Synthesis of Multiplexer Directed-Acyclic Graph Network with Application to FPGA's and BDD's | H. Wu; M. Perkowski; N. Zhuang
+@session Session 9: Technology Mapping | F. Mailhot
+Low-Power Driven Technology Mapping under Timing Constraints | B. Lin; H. de Man
+FGMap: A Technology Mapping Algorithm for Look-Up Table Type FPGAs based on Function Graph | Y-T Lai; K-R Pan; M. Pedram
+Inverter Minimization in Logic Networks | A. Jain; R. Bryant
+@session Poster Session 9 |
+A Method of Logic Mapping for Fine Grain FPGA's | N. Song; M. Perkowski
+Library-based Mapping for LUT FPGAs Revisited | N. Bhat
+An Experiment in Technology Mapping for FPGA's using a Fixed Library | L. Trevillyan
+Placement and Placement Driven Technology Mapping for FPGA Synthesis | T. Gao; C. Liu {C. L. Liu}; K-C Chen; J. Cong; Y. Ding
+@session Session 10: Combinational Don't-Cares | S. Malik
+Maximum Projections of Don't Care Conditions in a Boolean Network | T. Stanion; C. Sechen
+Observability Relations for Multi-Output Nodes | H. Savoj; R. Brayton
+Identification of Non-testable Multifaults | A. Malik; D. Brand
+@session Poster Session 10 |
+An Approach to Generation of Don't Care Sets after Technology Mapping | A. Zemva; F. Brglez; K. Kozminski
+An Efficient False Path Elimination Algorithm | R. Attarha
