@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>IWLS Authors Atlas</title>
-<meta name="description" content="Who wrote with whom at the International Workshop on Logic &amp; Synthesis (IWLS), 1987-2026.">
+<meta name="description" content="Who wrote with whom at the International Workshop on Logic &amp; Synthesis (IWLS).">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -33,6 +33,7 @@
   --g1: #7ea2ff; --g2: #ff9a62; --g3: #4fd1a8; --g4: #c98cf0; --g5: #f2c14e; --g6: #5cc8e0; --gx: #7d8796;
   --hi: #4fd1a8; --mid: #f2c14e; --lo: #ff9a62; color-scheme: dark;
 }
+[hidden] { display: none !important; }
 html, body { height: 100%; }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
 .app {
@@ -114,9 +115,11 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     <label><span id="l-color">Colour</span>
       <select id="color">
         <option value="group">group</option>
-        <option value="first">first IWLS</option>
+        <option value="first">first year</option>
         <option value="conf">confidence</option>
+        <option value="cfr" hidden>conference</option>
       </select></label>
+    <label id="w-cf" hidden><span>Conference</span> <select id="cf"><option value="all">all</option></select></label>
     <label>Bright
       <select id="hl">
         <option value="all">everyone</option>
@@ -144,29 +147,37 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
 (function () {
   const A = window.ATLAS || { workshops: [], papers: [], people: [], edges: [], groups: [] };
   const P = A.people, PP = A.papers;
+  // meta: the settings of this atlas (data/atlas.yaml). A combined atlas of several conferences
+  // also has A.conferences, and every workshop and paper has "c", the number of its conference.
+  const M = A.meta || { short: "", name: "", edition_word: "workshop", repo: "", intro: "", gaps: "", talks_note: "" };
+  const CONFS = A.conferences || [{ short: M.short, name: M.name, site: M.site || "", repo: M.repo }];
+  const MULTI = CONFS.length > 1;
+  const cOf = x => CONFS[x.c || 0];
+  const Ed = M.edition_word || "workshop", Eds = Ed.charAt(0).toUpperCase() + Ed.slice(1) + "s";
+  const AT = MULTI ? "these conferences" : M.short;     // "at IWLS", or "at these conferences"
   const T = {
-    en: { title: "IWLS Authors Atlas", find: "Find an author or a paper…", years: "Years", color: "Colour",
+    en: { title: MULTI ? M.name : `${M.short} Authors Atlas`, find: "Find an author or a paper…", years: "Years", color: "Colour",
           big: "only the largest group", solo: "hide authors without co-authors",
-          group: "group", first: "first IWLS", conf: "confidence",
-          stats: (a, p, s, k) => `${a} people · ${p} papers${k ? ` + ${k} talks` : ""} · ${s} workshops · click a circle`,
+          group: "group", first: MULTI ? "first year" : `first ${M.short}`, conf: "confidence", cfr: "conference",
+          stats: (a, p, s, k) => `${a} people · ${p} papers${k ? ` + ${k} talks` : ""} · ${s} ${Ed}s · click a circle`,
           talksBox: "talks, panels and session chairs", talksH: "Talks and panels", kTalks: "keynotes, invited talks, other talks, panels", nt: "Talks",
           chairH: "Chaired sessions", kSess: "sessions with a named chair",
           dblpLink: d => `dblp page ${d}`,
           kind: { keynote: "keynote", invited: "invited talk", talk: "talk", panel: "panel", session: "session" },
           role: { moderator: "panel moderator", organizer: "panel organizer", chair: "session chair" },
           papersShort: "papers", talksShort: "talks",
-          talksNote: "Besides papers, the IWLS programme has keynotes, invited talks, other talks (for example the results of the programming contest) and panels, and it often names the chair of every session. They are shown with a label and counted apart; turn them off with the box “talks, panels and session chairs”. A dashed line means a joint talk, not a joint paper. A panel joins nobody: sitting on one stage is not writing together. With “Bright” you can light up only one kind of people (paper authors, speakers, session chairs or panel members) and fade the rest.",
-          person: "author", participant: "participant", papers: "IWLS papers", back: "Only this author and the co-authors are bright. Click an empty spot, press Esc or ⌂ to see everyone again.", coauthors: "Co-authors", also: "Also written as",
+          talksNote: M.talks_note,
+          person: "author", participant: "participant", papers: MULTI ? "Papers" : `${M.short} papers`, back: "Only this author and the co-authors are bright. Click an empty spot, press Esc or ⌂ to see everyone again.", coauthors: "Co-authors", also: "Also written as",
           sure: { high: "sure", medium: "check", low: "unsure" }, why: "How sure",
           whyText: {},
-          intro: "Every circle is a person who wrote at least one paper, gave a talk or chaired a session at the International Workshop on Logic & Synthesis (IWLS). A line joins two people who wrote a paper together; a thicker line means more joint papers. Circles that touch nothing are authors who wrote alone at IWLS. The data come from the public programme pages of IWLS 1987 to 2026: iwls.org for 2000 onwards, and the archive of programmes kept by Tsutomu Sasao on logic-synthesis.com for 1987–1999 (and the full author lists of 2020).",
-          gaps: "Not complete yet: the 1995 programme gives no dates, and in 1999 many papers name only one person, probably the presenter.",
+          intro: M.intro,
+          gaps: M.gaps,
           about: "How it is made, the data files and how to correct a name: ",
-          kAuthors: "authors", kPapers: "papers", kLinks: "co-author links", kGroups: "separate groups", kBig: "in the largest group", kSym: "workshops with data",
-          top: "Most IWLS papers", topCo: "Most co-authors", sym: "Workshops", n: "No.", year: "Year", place: "Place", np: "Papers",
+          kAuthors: "authors", kPapers: "papers", kLinks: "co-author links", kGroups: "separate groups", kBig: "in the largest group", kSym: `${Ed}s with data`,
+          top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Conf.", inConf: "Took part in",
           missing: "programme not found yet", upcoming: "upcoming", matches: "Matches",
           legendConf: ["sure", "check (short spelling or speaker only)", "unsure"], legendGroup: ["largest group", "2nd", "3rd", "4th", "5th", "6th", "other"],
-          group_of: (r, n) => r < 0 ? "spoke or chaired a session at IWLS, no paper" : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? "No co-authors at IWLS" : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
+          group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${AT}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${AT}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
   };
   const lang = "en";
   const t = () => T[lang];
@@ -190,11 +201,16 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   A.edges.forEach(([a, b]) => { coCount[a]++; coCount[b]++; });
   const GROUP_TOKENS = ["--g1", "--g2", "--g3", "--g4", "--g5", "--g6"];
 
+  // In a combined atlas: the conference where a person has most items.
+  const mainConf = P.map(p => { const n = new Map(); p.p.forEach(k => n.set(PP[k].c || 0, (n.get(PP[k].c || 0) || 0) + 1));
+    return [...n.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0][0]; });
+  const nConfs = P.map(p => new Set(p.p.map(k => PP[k].c || 0)).size);
   function colorOf(i, mode) {
     const p = P[i];
+    if (mode === "cfr") return css(nConfs[i] > 1 ? "--fg" : mainConf[i] < 6 ? GROUP_TOKENS[mainConf[i]] : "--gx");
     if (mode === "conf") return css(p.c === "high" ? "--hi" : p.c === "medium" ? "--mid" : "--lo");
     if (mode === "first") {
-      // sequential: early IWLS = light, recent = dark accent
+      // sequential: early years = light, recent = dark accent
       const f = (firstYear[i] - Y0) / Math.max(1, Y1 - Y0);
       return `color-mix(in oklab, var(--accent) ${Math.round(25 + 75 * f)}%, var(--surface))`;
     }
@@ -211,7 +227,8 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const y0 = +document.getElementById("y0").value || Y0, y1 = +document.getElementById("y1").value || Y1;
     const big = document.getElementById("big").checked, solo = document.getElementById("solo").checked;
     const tk = talksOn();
-    const inRange = PP.map((p, k) => p.y >= y0 && p.y <= y1 && (tk || !isTalk(k)));
+    const cf = document.getElementById("cf").value;
+    const inRange = PP.map((p, k) => p.y >= y0 && p.y <= y1 && (tk || !isTalk(k)) && (cf === "all" || String(p.c || 0) === cf));
     const showN = P.map((p, i) => p.p.some(k => inRange[k]) && (!big || p.g === 0));
     const pair = new Map(), byPaper = new Set();   // byPaper: pairs who wrote a paper together
     PP.forEach((p, k) => {
@@ -337,9 +354,10 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const roleOf = i => { const r = (p.r || []).find(x => x[0] === i); return r ? (t().role[r[1]] || r[1]) : ""; };
     const au = p.a.filter(i => i !== skip).map(i => `<a href="#" data-go="${i}">${esc(P[i].name)}</a>` +
       (roleOf(i) ? ` (${esc(roleOf(i))})` : "")).join(", ");
-    // IWLS papers have no DOI: the year links to the programme page of that workshop
+    // Workshop papers often have no DOI: the year links to the programme page of that workshop
     const ttl = esc(p.t);
-    const yr = p.u ? `<a href="${esc(p.u)}" target="_blank" rel="noopener">IWLS ${p.y}</a>` : `IWLS ${p.y}`;
+    const lab = `${cOf(p).short} ${p.y}`;
+    const yr = p.u ? `<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(lab)}</a>` : esc(lab);
     const sess = p.s && p.k !== "session" ? `<div class="au">${esc(p.s)}</div>` : "";
     const mine = skip !== undefined && roleOf(skip);
     const kind = isTalk(k) ? `<span class="pill talk">${esc(mine || t().kind[p.k] || p.k)}</span>` : "";
@@ -363,6 +381,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       (p.al.length ? `<p class="muted">${L.also}: ${p.al.map(esc).join("; ")}</p>` : "") +
       (p.aff && p.aff.length ? `<p>${p.aff.map(esc).join("; ")}</p>` : "") +
       (ids.length ? `<p>${ids.join(" · ")}</p>` : "") +
+      (MULTI ? `<p>${L.inConf}: ${CONFS.map((c, x) => [c.short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[1]).map(z => `<b>${esc(z[0])}</b> ${z[1]}`).join(" · ")}</p>` : "") +
       `<p class="muted">${esc(L.group_of(p.g, size))}.</p>` +
       `<p class="muted">${L.why}: ${esc(L.whyText[p.why] || p.why)}</p>` +
       (focus === i ? `<p class="muted">${esc(L.back)}</p>` : "") +
@@ -395,14 +414,14 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const topC = P.map((p, i) => i).sort((a, b) => coCount[b] - coCount[a]).slice(0, 12);
     const maxN = Math.max(1, ...S.map(s => s.papers));
     document.getElementById("card").innerHTML =
-      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps} ${L.about}<a href="https://github.com/ZeboZebo702/IWLS_ATLAS" target="_blank" rel="noopener">github.com/ZeboZebo702/IWLS_ATLAS</a>.</p>` + (NTALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
+      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps} ${L.about}<a href="${esc(M.repo)}" target="_blank" rel="noopener">${esc(M.repo.replace(/^https:\/\//, ""))}</a>.</p>` + (NTALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
       `<div class="kpis">${kpi(nPap.filter(n => n).length, L.kAuthors)}${kpi(NPAPERS, L.kPapers)}${kpi(A.edges.length, L.kLinks)}` +
       `${kpi(A.groups.length, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
       (NTALKS ? kpi(NTALKS, L.kTalks) : "") + (NSESS ? kpi(NSESS, L.kSess) : "") + `</div>` +
       `<h3>${L.top}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${nPap[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
       `<h3>${L.topCo}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${coCount[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
-      `<h3>${L.sym}</h3><table><tr><th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th><th class="num">${L.nt}</th><th></th></tr>` +
-      S.slice().reverse().map(s => `<tr><td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
+      `<h3>${L.sym}</h3><table><tr>${MULTI ? `<th>${L.cn}</th>` : ""}<th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th><th class="num">${L.nt}</th><th></th></tr>` +
+      S.slice().sort((a, b) => b.year - a.year || (a.c || 0) - (b.c || 0)).map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
         `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
         `<td><span class="bar" style="width:${Math.round(60 * s.papers / maxN)}px"></span>` +
         `${s.has ? "" : ` <span class="muted">${s.place ? L.upcoming : L.missing}</span>`}</td></tr>`).join("") + "</table>";
@@ -415,6 +434,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     let items;
     if (mode === "conf") items = [["--hi", L.legendConf[0]], ["--mid", L.legendConf[1]], ["--lo", L.legendConf[2]]];
     else if (mode === "first") items = [["--accent", `${L.first}: ${Y0} → ${Y1}`]];
+    else if (mode === "cfr") items = CONFS.slice(0, 6).map((c, k) => [GROUP_TOKENS[k], c.short]).concat([["--fg", "several conferences"]]);
     else items = GROUP_TOKENS.map((g, k) => [g, L.legendGroup[k]]).concat([["--gx", L.legendGroup[6]]]);
     document.getElementById("legend").innerHTML = items.map(([c, l]) => `<span style="--c: var(${c})">${esc(l)}</span>`).join("");
   }
@@ -467,11 +487,18 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.getElementById("l-solo").textContent = L.solo;
     document.getElementById("l-talks").textContent = L.talksBox;
     const sel = document.getElementById("color");
-    ["group", "first", "conf"].forEach((v, k) => { sel.options[k].text = L[v]; });
+    ["group", "first", "conf", "cfr"].forEach((v, k) => { sel.options[k].text = L[v]; });
+    document.title = L.title;
     paint();
     focus === null ? overview() : (net.selectNodes([focus]), show(focus));
   }
-  ["y0", "y1", "big", "solo"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); net.fit(); }));
+  if (MULTI) {
+    document.getElementById("w-cf").hidden = false;
+    document.querySelector('#color option[value="cfr"]').hidden = false;
+    const cfSel = document.getElementById("cf");
+    CONFS.forEach((c, x) => cfSel.add(new Option(c.short, String(x))));
+  }
+  ["y0", "y1", "big", "solo", "cf"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); net.fit(); }));
   document.getElementById("talks").addEventListener("change", () => {
     if (focus !== null && (nPap[focus] || talksOn())) { setFocus(focus); paint(); show(focus); }
     else { setFocus(null); net.unselectAll(); paint(); overview(); }

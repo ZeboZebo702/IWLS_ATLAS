@@ -1,4 +1,4 @@
-person_id,name,other_spellings,iwls_papers,iwls_talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+person_id,name,other_spellings,papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
 name:r-brayton,Robert K. Brayton,Robert K Brayton; Robert Brayton; R. K. Brayton; R.K. Brayton; R. Brayton,166,0,8,1987,2024,1987 1989 1991 1993 1995 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2022 2023 2024,116,0,high,"short and full spellings of one name, with shared co-authors"
 name:alan-mishchenko,Alan Mishchenko,A. Mishchenko,112,2,18,2001,2026,2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,118,0,high,"short and full spellings of one name, with shared co-authors"
 name:g-de-micheli,Giovanni De Micheli,G. De Micheli,47,4,4,1987,2026,1987 1989 1991 1993 1995 1997 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,53,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
