@@ -2,7 +2,8 @@
 
 One text file per workshop, `iwls<year>.txt`, copied by hand from the
 programme page of that workshop on [iwls.org](https://www.iwls.org/iwls2027/)
-(the 2020 page is on https://iwls20.cade.utah.edu/program/).
+(the 2020 page is on https://iwls20.cade.utah.edu/program/). The programmes of
+IWLS 1987-1999 come from the archive kept by Tsutomu Sasao on https://www.logic-synthesis.com/.
 The file is named in `data/workshops.yaml` (field `program`).
 
 ## Format
@@ -25,6 +26,8 @@ Characterization of Feasible Retimings | Philip Chong; Robert K. Brayton
 - `@session` starts a session and names its chairs (the part after `|` may be empty).
   Papers and talks below it belong to that session until the next `@session`.
 - A role in square brackets: `[moderator]`, `[organizer]`. Chairs get the role `chair`.
+- A fuller name in braces, when the printed one would be mixed up with another person:
+  `C. Liu {C. L. Liu}` (printed "C. Liu", but this is C. L. Liu, not the C. Liu of 2003).
 - Lines starting with `#` are comments.
 
 ## Rules

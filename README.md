@@ -16,19 +16,22 @@ Type a name or a word of a title in the search box.
 
 | | |
 |---|---|
-| Workshops with a programme | 27 of 36 (IWLS 2000 to 2026) |
-| Papers | 909 |
-| Keynotes, invited talks, other talks, panels | 124 |
-| Authors of papers | 1156 |
-| Speakers and session chairs without a paper | 87 |
-| Co-author links | 2573 |
+| Workshops with a programme | 35 of 36 (IWLS 1987 to 2026) |
+| Papers | 1323 |
+| Keynotes, invited talks, other talks, panels | 133 |
+| Authors of papers | 1542 |
+| Speakers and session chairs without a paper | 90 |
+| Co-author links | 3379 |
 
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
 ## Where the data come from
 
-Only from the **public programme pages** of each workshop on
-[iwls.org](https://www.iwls.org/iwls2027/) (IWLS 2020: https://iwls20.cade.utah.edu/program/).
+Only from **public programme pages**:
+- IWLS 2000-2026: the page of each workshop on [iwls.org](https://www.iwls.org/iwls2027/)
+  (IWLS 2020: https://iwls20.cade.utah.edu/program/);
+- IWLS 1987-1999, and the full author lists of IWLS 2020: the archive of IWLS programmes
+  kept by Tsutomu Sasao on [logic-synthesis.com](https://www.logic-synthesis.com/).
 Each programme was copied by hand into a small text file in
 [`data/programs/`](data/programs/); the first lines of every file say which page
 it was copied from, when, and which typos of the page were corrected.
@@ -36,9 +39,9 @@ Dates and places of the workshops are in [`data/workshops.yaml`](data/workshops.
 
 ## What is missing
 
-- **IWLS 1987–1999** (the 1st to the 8th workshop): their pages are no longer on iwls.org.
-- **IWLS 2020**: the public programme names only the presenting author of each paper,
-  so the co-authors of the 2020 papers are missing.
+- **IWLS 1987, 1989, 1991**: the programmes give no session titles and no chairs.
+- **IWLS 1995**: the programme gives no dates.
+- **IWLS 1999**: many papers name only one person, probably the presenter, so co-authors may be missing.
 - **IWLS 2027** (Shanghai, May 17-19, 2027): the programme is not out yet.
 - Affiliations are not recorded.
 

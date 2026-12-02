@@ -29,6 +29,7 @@ How a person is found (in simple words):
 4. What is still unclear goes to data/name-review.md.
 """
 import collections
+import re
 import csv
 import json
 import math
@@ -89,6 +90,19 @@ def given_compatible(g1, g2):
     return True
 
 
+# "H-Y Wang", "T.-S. Kim": two initials joined by a hyphen stand for a given name of two
+# parts (Huey-Yih, Tae-Sung). Such a spelling is never joined to a one-word given name
+# ("Hanyu Wang", "Taemin Kim"), which would be another person.
+PAIR = re.compile(r"(^|\s)[A-Za-z]\.?\s?-\s?[A-Za-z]\b")
+
+
+def pair_ok(name1, g1, name2, g2):
+    for name, other in ((name1, g2), (name2, g1)):
+        if PAIR.search(name) and len(other) < 2:
+            return False
+    return True
+
+
 def has_initial(given):
     return any(len(w) == 1 for w in given)
 
@@ -96,10 +110,13 @@ def has_initial(given):
 def assign_people(items, decisions):
     """Give every person of every item a person id. Returns (names, how) per person id."""
     spell = collections.defaultdict(collections.Counter)   # key -> spellings
+    full_name = {}                                         # key -> the name the key is made from
     for it in items:
         for a in it["authors"]:
-            a["key"] = name_key(a["name"])
+            # "C. Liu {C. L. Liu}": printed as "C. Liu", but this person is "C. L. Liu"
+            a["key"] = name_key(a.get("as") or a["name"])
             spell[a["key"]][a["name"]] += 1
+            full_name.setdefault(a["key"], a.get("as") or a["name"])
     blocked = set()
     for d in decisions.get("different") or []:
         for x in d["ids"]:
@@ -119,9 +136,11 @@ def assign_people(items, decisions):
             uf.join(d["ids"][0], other)
     # join short and long spellings of one name when there is exactly one way
     by_sur = collections.defaultdict(list)
+    raw_of = {}
     for k in spell:
-        given, sur = name_parts(next(iter(spell[k])))
+        given, sur = name_parts(full_name[k])
         by_sur[sur].append((k, given))
+        raw_of[k] = full_name[k]
     # A pair of spellings is joined only when, seen from EACH side, all the
     # matching spellings agree with each other ("C. Wang" fits "Chun-Yao Wang"
     # and "Cheng Wang", so it is joined to neither).
@@ -129,7 +148,8 @@ def assign_people(items, decisions):
     for sur, keys in by_sur.items():
         cand, ok = {}, {}
         for k, g in keys:
-            cand[k] = [(k2, g2) for k2, g2 in keys if k2 != k and given_compatible(g, g2) and (k, k2) not in blocked]
+            cand[k] = [(k2, g2) for k2, g2 in keys if k2 != k and given_compatible(g, g2)
+                       and pair_ok(raw_of[k], g, raw_of[k2], g2) and (k, k2) not in blocked]
             ok[k] = all(given_compatible(x[1], y[1]) for x in cand[k] for y in cand[k])
         for k, g in keys:
             if not cand[k]:

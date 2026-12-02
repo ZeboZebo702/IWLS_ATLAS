@@ -23,7 +23,7 @@ same:
   - ids: [name:chun-yao-wang, name:c-y-wang]
     confidence: high
     evidence: "IWLS 2005 alternative-wires paper with Y.-C. Chen; Chun-Yao Wang works on rewiring with Yung-Chih Chen"
-  - ids: [name:evgueni-i-goldberg, name:eugene-goldberg, name:e-goldberg]
+  - ids: [name:evgueni-i-goldberg, name:eugene-goldberg, name:eugene-i-goldberg, name:e-goldberg]
     confidence: high
     evidence: "Eugene is the English form of Evgueni; all papers are on SAT and equivalence checking (2000 with M. Prasad and R. Brayton, 2003 with Y. Novikov)"
   - ids: [name:jae-jin-lee, name:j-j-lee]
@@ -50,15 +50,37 @@ same:
   - ids: [name:leomar-s-da-rosa, name:leomar-s-rosa]
     confidence: high
     evidence: "Leomar S. da Rosa Junior, also written 'Leomar S. Rosa Junior'; same co-authors (A. Reis, R. Ribas)"
-  - ids: [name:steven-m-nowick, name:steve-nowick]
+  - ids: [name:steven-m-nowick, name:steve-nowick, name:s-m-nowick]
     confidence: high
     evidence: "Steve is short for Steven; asynchronous circuits, Columbia University"
-  - ids: [name:mitch-a-thornton, name:mitchell-a-thornton]
+  - ids: [name:mitch-a-thornton, name:mitchell-a-thornton, name:m-a-thornton]
     confidence: high
     evidence: "Mitch is short for Mitchell; same middle initial and field"
   - ids: [name:alexander-smirnov, name:alexandre-smirnov]
     confidence: high
     evidence: "Both papers are with Alexander Taubin and Mark Karpovsky (Boston University)"
+
+  - ids: [name:subarna-sinha, name:subarnarekha-sinha, name:s-sinha]
+    confidence: high
+    evidence: "Subarna is short for Subarnarekha; all papers on SPFDs and rewiring with Robert Brayton (Berkeley)"
+  - ids: [name:joao-p-marques-silva, name:j-marques-silva, name:j-m-silva]
+    confidence: high
+    evidence: "Joao P. Marques-Silva, also written Marques Silva or J.M. Silva; SAT papers with K. Sakallah and A. Oliveira"
+  - ids: [name:koen-van-eijk, name:c-a-j-van-eijk]
+    confidence: high
+    evidence: "C. A. J. (Koen) van Eijk, TU Eindhoven, with J. Jess; equivalence checking in 1995, 1997, 1998"
+  - ids: [name:nadine-azemard, name:nadine-azemard-crestani, name:n-azemard]
+    confidence: high
+    evidence: "Nadine Azemard, also Azemard-Crestani (LIRMM Montpellier); all papers on delay and power with D. Auvergne"
+  - ids: [name:n-goeckel, name:n-gockel]
+    confidence: high
+    evidence: "Goeckel and Gockel are two ways to write Göckel; both papers are with R. Drechsler on BDD ordering"
+  - ids: [name:a-r-newton, name:r-newton]
+    confidence: high
+    evidence: "A. Richard Newton (Berkeley) wrote OPAL with G. Whitcomb (1987) and papers with B. Lin (1989, 1991)"
+  - ids: [name:m-j-irwin, name:j-irwin]
+    confidence: medium
+    evidence: "J. Irwin of 1989 writes with R. Owens like M. J. Irwin of 1993 (both Penn State)"
 
 different:
   - ids: [name:jiun-hao-chen, name:j-chen]
@@ -70,11 +92,23 @@ different:
   - ids: [name:sheng-zhou, name:s-zhou]
     confidence: medium
     evidence: "S. Zhou of the 2003 adder paper is in the UCSD group of C. K. Cheng; Sheng Zhou of 2009 is in a group of Peking University and UCLA"
-  - ids: [name:c-liu, name:chien-nan-liu, name:cheng-han-liu]
+  - ids: [name:c-liu, name:chien-nan-liu, name:cheng-han-liu, name:c-l-liu]
     confidence: medium
-    evidence: "C. Liu of IWLS 2003 (CAMA solver) writes with A. Kuehlmann and M. Moskewicz (Berkeley), not with the groups of the other two"
+    evidence: "C. Liu of IWLS 2003 (CAMA solver) writes with A. Kuehlmann and M. Moskewicz (Berkeley); C. L. Liu of 1993 writes with J. Cong at UIUC; neither writes with the groups of the other two"
   - ids: [name:j-lee, name:jae-jin-lee, name:jungseob-lee, name:j-j-lee]
     confidence: medium
     evidence: "J. Lee of IWLS 2003 writes with E. Kim, H. Saito and T. Nanya (University of Tokyo), not with the co-authors of the others"
+  - ids: [name:junjun-gu, name:j-gu]
+    confidence: medium
+    evidence: "J. Gu of 1993 writes with R. Puri at the University of Calgary; Junjun Gu of 2009 is in another group"
+  - ids: [name:animesh-jain, name:a-jain]
+    confidence: medium
+    evidence: "A. Jain of 1993 writes with R. Bryant at CMU; Animesh Jain of 2014 is in another group"
+  - ids: [name:wei-lun-hung, name:w-hung]
+    confidence: medium
+    evidence: "W. Hung of 1997 writes with A. Aziz and K. McMillan (UT Austin); Wei-Lun Hung of 2009 is in another group; nothing links them"
+  - ids: [name:ronald-graham, name:r-graham]
+    confidence: low
+    evidence: "R. Graham of 1989 writes alone on FSM synthesis; Ronald Graham of 2004 writes on adders with H. Zhu and C.-K. Cheng; nothing links them"
 
 info: []

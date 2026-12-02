@@ -100,8 +100,10 @@ def parse_program(path):
         @session Session title | Chair One; Chair Two     (chairs may be empty)
         Paper title | Author One; Author Two              (a paper of the workshop)
         @keynote Title | Speaker                          (also @invited, @talk, @panel)
-    A role in square brackets: "Qiang Xu [moderator]". Papers and talks after a
-    "@session" line belong to that session until the next "@session" line.
+    A role in square brackets: "Qiang Xu [moderator]". A fuller name in braces
+    when the printed one would be mixed up with another person: "C. Liu {C. L. Liu}".
+    Papers and talks after a "@session" line belong to that session until the
+    next "@session" line.
     """
     items, session = [], ""
     for no, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
@@ -120,13 +122,16 @@ def parse_program(path):
         names = [x.strip() for x in people.split(";") if x.strip()]
         authors = []
         for name in names:
-            role = ""
+            role, real = "", ""
             m = re.match(r"^(.*?)\s*\[([^\]]+)\]$", name)
             if m:
                 name, role = m.group(1), m.group(2)
+            m = re.match(r"^(.*?)\s*\{([^}]+)\}$", name)
+            if m:
+                name, real = m.group(1), m.group(2).strip()
             if kind == "session":
                 role = role or "chair"
-            authors.append({"name": name, **({"role": role} if role else {})})
+            authors.append({"name": name, **({"role": role} if role else {}), **({"as": real} if real else {})})
         if kind == "session":
             session = title
         items.append({"kind": kind, "title": title, "authors": authors,

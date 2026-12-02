@@ -1,6 +1,527 @@
 iwls,year,kind,title,people,session,programme
+1,1987,session,Session 1,,,iwls1987.txt
+1,1987,paper,Business and Market Issues in Logic Synthesis,Gary F. Hromadko,Session 1,iwls1987.txt
+1,1987,paper,The Present Status of Logic Synthesis in Japan,Tsuneta Sudo,Session 1,iwls1987.txt
+1,1987,session,Session 2,,,iwls1987.txt
+1,1987,paper,Algorithms for Multilevel Logic Minimization Based on Multilevel Tautology Checking,Gary D Hachtel; R. Jacoby; C.R. Morrison,Session 2,iwls1987.txt
+1,1987,paper,MIS: A Multiple-level Logic Optimization System,Robert K. Brayton; R. Rudell; Alberto L. Sangiovanni-Vincentelli; A. Wang,Session 2,iwls1987.txt
+1,1987,paper,Partitioning Before Logic Synthesis,R. Camposano; Robert K. Brayton,Session 2,iwls1987.txt
+1,1987,session,Session 3,,,iwls1987.txt
+1,1987,paper,HALMA: A Program for Logic Synthesis Considering Application-Specific Constraints,P. Pirsch; A. Kemper,Session 3,iwls1987.txt
+1,1987,paper,A Rule-based and Algorithmic Approach for Logic Synthesis,Takeshi Yoshimura; S. Goto,Session 3,iwls1987.txt
+1,1987,paper,Logic Optimization with Technology and Delay in Mind,J.F.M. Theeuwen; Michel R Berkelaar,Session 3,iwls1987.txt
+1,1987,session,Session 4,,,iwls1987.txt
+1,1987,panel,Introduction of Logic Synthesis Benchmarks and Panel Discussion,Aart de Geus,Session 4,iwls1987.txt
+1,1987,session,Session 5,,,iwls1987.txt
+1,1987,paper,Parallel Programming Approach to Minimization of Two-Level Networks with Negative Gates,Marek Perkowski,Session 5,iwls1987.txt
+1,1987,paper,An Automated multi-level Synthesis Methodology,K. Keutzer; M. Lega; M. Vancura,Session 5,iwls1987.txt
+1,1987,paper,Technology Mapping in MIS,E. Detjens; G. Gannot,Session 5,iwls1987.txt
+1,1987,session,Session 6,,,iwls1987.txt
+1,1987,paper,Synthesis interface Transducer Logic,G. Borriello,Session 6,iwls1987.txt
+1,1987,paper,V-SYNTH: A VHDL Behavioral Synthesis System,S. Krolikoski; J. Bhasker; S. Natarajan,Session 6,iwls1987.txt
+1,1987,paper,The Extraction and Meaning of Don't Cares in Hardware Description Language,M. Lightner; Gary D Hachtel; D. Ravenscroft,Session 6,iwls1987.txt
+1,1987,session,Session 7,,,iwls1987.txt
+1,1987,paper,OPAL: A Multi-level Logic Optimization Tool,G. Whitcomb; A.R. Newton,Session 7,iwls1987.txt
+1,1987,paper,Efficient Algebraic Prime Factorization of Logic Expressions and Applications,P. C. McGeer; Robert K. Brayton,Session 7,iwls1987.txt
+1,1987,paper,Testability Characterization of Embedded Modules Via Logic Minimization,Franc Brglez,Session 7,iwls1987.txt
+1,1987,session,Session 8,,,iwls1987.txt
+1,1987,paper,Logic Synthesis Techniques for PLA-based Control Functions,C. Papachristou; A. Pandya,Session 8,iwls1987.txt
+1,1987,paper,A Design Automation System for Spectral Logic Synthesis,E. A. Trachtenberg; D. Varma,Session 8,iwls1987.txt
+1,1987,paper,A Timing-driven Logic Synthesis Environment,W.K. Chia; Y.F. Tsao; Y.M. Chou,Session 8,iwls1987.txt
+1,1987,paper,A Comprehensive Control Logic Layout Synthesis System,C.H. Shaw,Session 8,iwls1987.txt
+1,1987,paper,About Controlling Silicon Compilers Output,A. Jerraya; N. Mhaya; B. Courtois,Session 8,iwls1987.txt
+1,1987,paper,Behavioral Synthesis in ASP,W.R. Bush,Session 8,iwls1987.txt
+1,1987,paper,Area-timing Tradeoffs in Structural Synthesis,Giovanni De Micheli,Session 8,iwls1987.txt
+1,1987,paper,A Behavioral Silicon Compiler Example,J.H.G. Blank; Jeff Fox,Session 8,iwls1987.txt
+1,1987,session,Session 9,,,iwls1987.txt
+1,1987,paper,On State Machine Decomposition and the Five Primitives of Sequential Logic,N.F. Benschop,Session 9,iwls1987.txt
+1,1987,paper,Functional Decomposition of PLAs,Tsutomu Sasao,Session 9,iwls1987.txt
+1,1987,paper,New State Assignment Algorithms for Finite State Machines Using Counters and Multiple-PLA/ROM Structures,R. Amann; U. Baitinger,Session 9,iwls1987.txt
+1,1987,session,Session 10,,,iwls1987.txt
+1,1987,panel,Logic Synthesis: Present and Future,Alberto L. Sangiovanni-Vincentelli,Session 10,iwls1987.txt
+2,1989,session,Session 1,,,iwls1989.txt
+2,1989,paper,Two Fast Two-Level Minimizers for Multi-Level Logic Synthesis,Hamid Savoj; A. Malik; Robert K. Brayton,Session 1,iwls1989.txt
+2,1989,paper,An Efficient Output Phase Assignment for Multilevel Logic Minimization,C-L Wey; S-M Chang; Jing-Yang Jou,Session 1,iwls1989.txt
+2,1989,paper,Experiments with Global-Flow Analysis,S. Parkes; R. Saleh; R. Rudell,Session 1,iwls1989.txt
+2,1989,session,Session 2,,,iwls1989.txt
+2,1989,talk,Introduction to poster presentations,R. Amann; B. Kapoor; J.F.M. Theeuwen; H. Sato; R. Leveugle; K. McElvain; K. De; G. Saucier; C. Kingsley; W. Wolf; S. Malik; M. Kotliar; Luciano Lavagno; Ellen Sentovich,Session 2,iwls1989.txt
+2,1989,session,Session 3,,,iwls1989.txt
+2,1989,paper,On the Relationship Between Area Optimization and Multifault Testability of multilevel Logic,Gary D Hachtel; R. Jacoby; K. Keutzer; C.R. Morrison,Session 3,iwls1989.txt
+2,1989,paper,Consistency and Observability invariance in Multi-Level Logic Synthesis,P. C. McGeer; Robert K. Brayton,Session 3,iwls1989.txt
+2,1989,paper,On Computing and Approximating the Observability Don't Care Set,Gary D Hachtel; R. Jacoby; P. Moceyunas,Session 3,iwls1989.txt
+2,1989,paper,Boolean Relations,Robert K. Brayton; Fabio Somenzi,Session 3,iwls1989.txt
+2,1989,session,Session 4,,,iwls1989.txt
+2,1989,paper,BESTMAP: Behavioral Synthesis From C,Jing-Yang Jou; R. Ernst; S. Sudawala; A. Prahbu,Session 4,iwls1989.txt
+2,1989,paper,A Unified Logic Synthesis System: ZEPHCAD,H. Sato; Yusuke Matsunaga; Masahiro Fujita; Y. Sugiura,Session 4,iwls1989.txt
+2,1989,session,Session 5,,,iwls1989.txt
+2,1989,paper,Retiming and Resynthesis with Combinational Techniques,S. Malik; Ellen Sentovich; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 5,iwls1989.txt
+2,1989,paper,Synchronous Logic Synthesis,Giovanni De Micheli,Session 5,iwls1989.txt
+2,1989,paper,Restructuring State Machines and State Assignment: Relationship to Minimizing Logic Across Latch Boundaries,B. Lin; A.R. Newton,Session 5,iwls1989.txt
+2,1989,session,Session 6,,,iwls1989.txt
+2,1989,paper,Race-Free Time-Optimised Synthesis of Asynchronous Interface Circuits,P. Van Meerbergen; Francky Catthoor; J. Van Meerbergen; H. De Man,Session 6,iwls1989.txt
+2,1989,paper,A New Embedding Method for State Assignment,G. Saucier; C. Duff; F. Poirot,Session 6,iwls1989.txt
+2,1989,paper,Finite State Machine Synthesis Using Shadow States,R. Graham,Session 6,iwls1989.txt
+2,1989,session,Session 7,,,iwls1989.txt
+2,1989,paper,Viable Logic Synthesis Tools Using Transform Methods,D. Varma; E. A. Trachtenberg,Session 7,iwls1989.txt
+2,1989,paper,Synthesis of Multilevel Networks with Simple Gates,X. Xiang; S. Muroga,Session 7,iwls1989.txt
+2,1989,paper,Logic Minimization for Factored Forms,A. Malik; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 7,iwls1989.txt
+2,1989,session,Session 8,,,iwls1989.txt
+2,1989,paper,PLA-Based Synthesis Without PLA's,D. Brand,Session 8,iwls1989.txt
+2,1989,paper,Technology Mapping for Delay,R. Rudell,Session 8,iwls1989.txt
+2,1989,paper,Redundancy Identification and Removal,D. Bryan; Franc Brglez; R. Lisanke,Session 8,iwls1989.txt
+2,1989,session,Session 9,,,iwls1989.txt
+2,1989,paper,Algorithms for State Assignments of Finite State Machines for Optimal Two-Level Logic implementations,Tiziano Villa; Alberto L. Sangiovanni-Vincentelli,Session 9,iwls1989.txt
+2,1989,paper,A Generalized PLA Decomposition with Programmable Encoders,S. Yang; Maciej J. Ciesielski,Session 9,iwls1989.txt
+2,1989,paper,Encoding Symbolic Inputs for Multi-Level Logic implementation,S. Malik; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 9,iwls1989.txt
+2,1989,session,Session 10,,,iwls1989.txt
+2,1989,paper,Computational Complexity of Logic Synthesis and Optimization,K. Keutzer; D. Richards,Session 10,iwls1989.txt
+2,1989,paper,On the Complexity of Three-Level Logic Circuits,Tsutomu Sasao,Session 10,iwls1989.txt
+2,1989,session,Session 11,,,iwls1989.txt
+2,1989,paper,Communication Complexity Driven Logic Synthesis,T-T Hwang; R. Owens; M. J. Irwin,Session 11,iwls1989.txt
+2,1989,paper,Min-Cut Algorithm for State Coding,N.F. Benschop,Session 11,iwls1989.txt
+2,1989,paper,Technology Mapping for Sequential Logic Synthesis,C.W. Moon; B. Lin; Hamid Savoj; Robert K. Brayton,Session 11,iwls1989.txt
+3,1991,session,Session 1,,,iwls1991.txt
+3,1991,paper,Redundancy identification and Removal Based on BDDs and implicit State Enumeration,H. Cho; Gary D Hachtel; Fabio Somenzi,Session 1,iwls1991.txt
+3,1991,paper,An ATPG-Based Approach to Sequential Logic Optimization,Kwang-Ting Cheng,Session 1,iwls1991.txt
+3,1991,paper,Exact Redundant State Registers Removal Based on Binary Decision Diagrams,B. Lin; A.R. Newton,Session 1,iwls1991.txt
+3,1991,session,Session 2,,,iwls1991.txt
+3,1991,paper,"Specification, Synthesis, and Verification of Hazard-Free Asynchronous Circuits",C.W. Moon; P.R. Stephan; Robert K. Brayton,Session 2,iwls1991.txt
+3,1991,paper,A Local Optimization Technique for Asynchronous Control Circuits,P. Vanbekbergen; G. Goossens; H. De Man,Session 2,iwls1991.txt
+3,1991,paper,Asynchronous State Machine Synthesis Using a Local Clock,Steven M Nowick; David L. Dill,Session 2,iwls1991.txt
+3,1991,session,Session 3,,,iwls1991.txt
+3,1991,paper,Retiming of Circuits with Single Phase Transparent Latches,Narendra Shenoy; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 3,iwls1991.txt
+3,1991,paper,Partitioning Sequential Circuits for Logic Optimization,S. Dey; Franc Brglez; G. Kedem,Session 3,iwls1991.txt
+3,1991,session,Session 4,,,iwls1991.txt
+3,1991,paper,On Application of Boolean Unification to Combinational Logic Synthesis,Masahiro Fujita; Yusuke Matsunaga; T. Kakuda; Kuang-Chien (KC) Chen,Session 4,iwls1991.txt
+3,1991,paper,Heuristic Minimization of Boolean Relations,Y. Watanabe; Robert K. Brayton,Session 4,iwls1991.txt
+3,1991,session,Session 5,,,iwls1991.txt
+3,1991,paper,Incremental Synthesis for Engineering Changes,Y. Watanabe; Robert K. Brayton,Session 5,iwls1991.txt
+3,1991,paper,The Timing of Synthesis,D. Brand,Session 5,iwls1991.txt
+3,1991,session,Session 6,,,iwls1991.txt
+3,1991,paper,Derivation of Don't Care Conditions by Perturbation Analysis of Combinational Multiple-Level Logic Circuits,Maurizio Damiani; Giovanni De Micheli,Session 6,iwls1991.txt
+3,1991,paper,The Use of Image Computation Techniques in Extracting local Don't Cares and Network Optimization,Hamid Savoj; Robert K. Brayton; H. J. Touati,Session 6,iwls1991.txt
+3,1991,paper,Don't Care Sequences and the optimization of interacting Finite State Machines,J.-K. Rho; Gary D Hachtel; Fabio Somenzi,Session 6,iwls1991.txt
+3,1991,paper,Restructuring And Resynthesis of Sequential Systems Using interval Don't Cares,D. Bostick; M. Lightner,Session 6,iwls1991.txt
+3,1991,paper,Preserving Don't Care Conditions during retiming,Ellen Sentovich; Robert K. Brayton,Session 6,iwls1991.txt
+3,1991,session,Session 7,,,iwls1991.txt
+3,1991,paper,Path Sensitization Conditions and Delay Computation in Combinational Logic Circuits,S. Devadas; K. Keutzer; S. Malik,Session 7,iwls1991.txt
+3,1991,paper,Timing Analysis and Delay-Fault Test Generation Using Path Recursive Function,P. C. McGeer; A. Saldanha; P.R. Stephan; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 7,iwls1991.txt
+3,1991,session,Session 8,,,iwls1991.txt
+3,1991,paper,Performance Enhancement through the Generalized Bypass Transform,P. C. McGeer; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli; S. Sahni,Session 8,iwls1991.txt
+3,1991,paper,Delay Optimization of Combinational Logic Circuits through Clustering and Partial Collapsing,H. J. Touati; Hamid Savoj; Robert K. Brayton,Session 8,iwls1991.txt
+3,1991,session,Session 9,,,iwls1991.txt
+3,1991,paper,Verification of Relations between Synchronous Machines,F. Van Aelten; J. Allen; S. Devadas,Session 9,iwls1991.txt
+3,1991,paper,Variable Ordering for FSM Traversal,S.-W. Jeong; B. Plessier; Gary D Hachtel; Fabio Somenzi,Session 9,iwls1991.txt
+3,1991,paper,Combinational and Sequential Logic Verification Using General Binary Decision Diagrams,P. Ashar; A. Ghosh; S. Devadas; A.R. Newton,Session 9,iwls1991.txt
+3,1991,paper,A Mixed Depth-First/Breadth-first Traversal Technique for Sequential Logic Verification,A. Ghosh; S. Devadas,Session 9,iwls1991.txt
+3,1991,session,Posters,,,iwls1991.txt
+3,1991,paper,Controllability Factoring and its Application to Timing optimization,K. McElvain,Posters,iwls1991.txt
+3,1991,paper,Implicit Manipulation of Equivalence Classes using binary Decision Diagrams,B. Lin; A.R. Newton,Posters,iwls1991.txt
+3,1991,paper,Improved Scripts in MIS-II for Logic Minimization of Combinational Circuits,Hamid Savoj; H-Y Wang; Robert K. Brayton,Posters,iwls1991.txt
+3,1991,paper,Performance Directed Technology Mapping Using Constructive Matching,C. Liem; M. Lefebvre,Posters,iwls1991.txt
+3,1991,paper,Performance Improvement through optimal Clocking and retiming,T. M. Burks; Karem A. Sakallah; K. Bartlett; G. Borriello,Posters,iwls1991.txt
+3,1991,paper,Synthesis of Complex Controllers Using a ROM Generator,L. Gerbaux; G. Saucier,Posters,iwls1991.txt
+3,1991,paper,Technology Mapping for Table-look-up Programmable Gate Array,M. Groh; W. Rosenstiel,Posters,iwls1991.txt
+3,1991,session,Session 10,,,iwls1991.txt
+3,1991,paper,On the Minimization of And-EXOR Expressions,D. Brand; Tsutomu Sasao,Session 10,iwls1991.txt
+3,1991,paper,Dual global Flow,L. Berman; R. Damiano,Session 10,iwls1991.txt
+3,1991,paper,Concurrent Resynthesis for Network Optimization,Kuang-Chien (KC) Chen; Masahiro Fujita,Session 10,iwls1991.txt
+3,1991,paper,MDriver: A Strategy Generator for Multiple-Level optimization,M. Pipponzi,Session 10,iwls1991.txt
+3,1991,session,Session 11,,,iwls1991.txt
+3,1991,paper,Layout Considerations in Combinational Logic Synthesis,Massoud Pedram; N. Bhat; K. Chaudhary; S. Mayrhofer; E.S. Kuh,Session 11,iwls1991.txt
+3,1991,paper,Lexicographical Expression of Boolean Functions and Applications to Logic Synthesis,P. Abouzeid; Thierry Besson; E. Chotin; M. Crastes; J. From; K. Sakouti; G. Saucier; P. Sicard; F. Poirot,Session 11,iwls1991.txt
+3,1991,paper,Technology mapping for Delay Optimization of look table-Based FPGAs,R. Francis; J. Rose; Zvonko G. Vranesic,Session 11,iwls1991.txt
+4,1993,session,Session 1: Asynchronous Design,G. Saucier,,iwls1993.txt
+4,1993,paper,Concurrency Reduction Transformations on State Graphs for Asynchronous Circuit Synthesis,C. Ykman-Couvreur; P. Vanbekbergen; B. Lin,Session 1: Asynchronous Design,iwls1993.txt
+4,1993,paper,Generalizing Signal Transition Graphs for Modeling Mixed Asynchronous/Synchronous and Arbitration Behavior,P. Vanbekbergen; C. Ykman-Couvreur; B. Lin; H. De Man,Session 1: Asynchronous Design,iwls1993.txt
+4,1993,paper,Unifying Synchronous/Asynchronous State Machine Synthesis,K. Yun; David L. Dill,Session 1: Asynchronous Design,iwls1993.txt
+4,1993,session,Poster Session 1,,,iwls1993.txt
+4,1993,paper,A Criterion for Logic Gate Models,P.R. Stephan; Robert K. Brayton,Poster Session 1,iwls1993.txt
+4,1993,paper,Synthesis Control Mechanism for a Multi-module Design and Hazardous Flow-through Detection,O. Ilan,Poster Session 1,iwls1993.txt
+4,1993,paper,Self-Timed Finite State Machine: From Example to Synthesis,V. Varshavsky; V. Marakhovsky,Poster Session 1,iwls1993.txt
+4,1993,paper,The Decomposition and Synthesis of FSM,W-L Yang; R. Owens; M. J. Irwin,Poster Session 1,iwls1993.txt
+4,1993,session,Session 2: New Results in Switching Theory,A. Saldanha,,iwls1993.txt
+4,1993,paper,Some Results on the Complexity of Boolean Functions for Table LookUp Architectures,Rajeev Murgai; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 2: New Results in Switching Theory,iwls1993.txt
+4,1993,paper,A Fully Implicit Quine-McCluskey Procedure Using BDD's,G. M. Swamy; Robert K. Brayton; P. C. McGeer,Session 2: New Results in Switching Theory,iwls1993.txt
+4,1993,paper,Analysis of Cyclic Combinational Circuits,S. Malik,Session 2: New Results in Switching Theory,iwls1993.txt
+4,1993,session,Poster Session 2,,,iwls1993.txt
+4,1993,paper,Disjoint Decomposition with Partial Vertex Chart,S. He; M. Torkelson,Poster Session 2,iwls1993.txt
+4,1993,paper,A Breakthrough in Two-Level Logic Minimization,Olivier S Coudert; H. Fraisse; J-C. Madre,Poster Session 2,iwls1993.txt
+4,1993,paper,An Algorithm for Verifying the Equality of Signature Cubes,P. C. McGeer; J. Sanghavi; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Poster Session 2,iwls1993.txt
+4,1993,paper,Improving Finite State Assignment for Two-Level Programmable Logic Devices,Soha Hassoun; G. Borriello,Poster Session 2,iwls1993.txt
+4,1993,session,Session 3: BDD Applications,E. Clarke,,iwls1993.txt
+4,1993,paper,Dynamic Variable Ordering for Ordered Binary Decision Diagrams,R. Rudell,Session 3: BDD Applications,iwls1993.txt
+4,1993,paper,Efficient Boolean Matching Based on Unique Variable Ordering,Ulf Schlichtmann; Franc Brglez; P. H. Schneider,Session 3: BDD Applications,iwls1993.txt
+4,1993,paper,Boolean Matching Based on Boolean Unification,Kuang-Chien (KC) Chen,Session 3: BDD Applications,iwls1993.txt
+4,1993,session,Poster Session 3,,,iwls1993.txt
+4,1993,paper,Minimal Multi-Level Realization of Switching Functions Based on Kronecker Functional Decision Diagrams,A. Sarabi; P. Ho; K. Iravani; R. Daasch; Marek Perkowski,Poster Session 3,iwls1993.txt
+4,1993,paper,Use of Binary Decision Diagrams for Logic Synthesis,G. Saucier; B. Babba; H. Bouzouzou; F. Poirot; R. Roane,Poster Session 3,iwls1993.txt
+4,1993,paper,Equality Checking of Two Logic Circuits with Different Internal Variables Using BDD's,Shinji Kimura,Poster Session 3,iwls1993.txt
+4,1993,paper,Iterating Variable Ordering Heuristics to Compute Small Ordered Binary Decision Diagrams,S. Soe; K. Karplus,Poster Session 3,iwls1993.txt
+4,1993,session,Session 4: Wave Pipelining and Pattern Recognition,K. McElvain,,iwls1993.txt
+4,1993,paper,Minimum Padding to Satisfy Short Path Constraints,Narendra Shenoy; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 4: Wave Pipelining and Pattern Recognition,iwls1993.txt
+4,1993,paper,Logic Restructuring for Wave-pipelined Circuits,T.-S. Kim; W. Burleson; Maciej J. Ciesielski,Session 4: Wave Pipelining and Pattern Recognition,iwls1993.txt
+4,1993,paper,Logic Minimization as a Robust Pattern Finder,T. Ross; M. Noviskey; M. Axtell,Session 4: Wave Pipelining and Pattern Recognition,iwls1993.txt
+4,1993,session,Poster Session 4,,,iwls1993.txt
+4,1993,paper,"TIM: A Timing Package for Two-Phase, Level-Clocked Circuitry",M. C. Papaefthymiou; K. Randall,Poster Session 4,iwls1993.txt
+4,1993,paper,Combinational and Sequential Timing Optimization Techniques by Local Transformation,S. Yang,Poster Session 4,iwls1993.txt
+4,1993,paper,Heuristics for Shannon Decomposition in Area-Efficient Realization of Fully Robust Path Delay Fault Testable Digital Logic,B. Kapoor; V. S. S. Nair,Poster Session 4,iwls1993.txt
+4,1993,paper,A Study of Theoretical Issues in the Synthesis of Delay Fault Testable Circuits,S. Chakravarty,Poster Session 4,iwls1993.txt
+4,1993,session,Session 5: Finite State Machine Specification,G. Borriello,,iwls1993.txt
+4,1993,paper,Synthesis of Controllers from Interval Temporal Logic Specification,Masahiro Fujita; S. Kono,Session 5: Finite State Machine Specification,iwls1993.txt
+4,1993,paper,Optimized Controller Synthesis Using Esterel,G. Berry; H. J. Touati,Session 5: Finite State Machine Specification,iwls1993.txt
+4,1993,paper,A Synthesis Framework Based on Trace and Automata Theory,J. Fron; J. Yang; Maurizio Damiani; Giovanni De Micheli,Session 5: Finite State Machine Specification,iwls1993.txt
+4,1993,session,Poster Session 5,,,iwls1993.txt
+4,1993,paper,A Framework for Multi-Level Synthesis from VHDL,S. R. Shah; J. G. Tront,Poster Session 5,iwls1993.txt
+4,1993,paper,Design as an Extension: A New Design Direction,D. Benson; V. Malbasa,Poster Session 5,iwls1993.txt
+4,1993,paper,An Efficient State Minimization Algorithm for Finite State Machines,Ruchir Puri; J. Gu,Poster Session 5,iwls1993.txt
+4,1993,paper,FSM State Assignment for Improved Testability,T. Muller; F. Pichler,Poster Session 5,iwls1993.txt
+4,1993,session,Session 6: New BDD Applications,Masahiro Fujita,,iwls1993.txt
+4,1993,paper,Multi-Terminal Binary Decision Diagrams: An Efficient Data Structure for Matrix Representation,E. Clarke; Masahiro Fujita; P. C. McGeer; K. L. McMillan; J. Yang; X. Zhao,Session 6: New BDD Applications,iwls1993.txt
+4,1993,paper,A Symbolic Algorithm for Maximum Flow in 0-1 Networks,Gary D Hachtel; Fabio Somenzi,Session 6: New BDD Applications,iwls1993.txt
+4,1993,paper,Ternary Decision Diagrams and their Application,Tsutomu Sasao,Session 6: New BDD Applications,iwls1993.txt
+4,1993,session,Poster Session 6,,,iwls1993.txt
+4,1993,paper,On Computing the Transitive Closure of a State Transition Relation,Yusuke Matsunaga; P. C. McGeer; Robert K. Brayton,Poster Session 6,iwls1993.txt
+4,1993,paper,Spectral Transforms for Large Boolean Functions with Applications to Technology Mapping,E. Clarke; Masahiro Fujita; P. C. McGeer; K. L. McMillan; J. Yang; X. Zhao,Poster Session 6,iwls1993.txt
+4,1993,paper,BDD Representation of Incompletely Specified Functions,S. Chang; Malgorzata Marek-Sadowska,Poster Session 6,iwls1993.txt
+4,1993,paper,A Communication Complexity Based Approach to BDD Variable Ordering for Systems of Interacting Finite State Machines,Adnan Aziz; S. Tasiran; Robert K. Brayton,Poster Session 6,iwls1993.txt
+4,1993,session,Session 7: Sequential Don't Cares,Giovanni De Micheli,,iwls1993.txt
+4,1993,paper,Permissible Observability Relations in Interacting Finite State Machines,H-Y Wang; Robert K. Brayton,Session 7: Sequential Don't Cares,iwls1993.txt
+4,1993,paper,Multiple Boolean Relations,Ellen Sentovich; Vigyan Singhal; Robert K. Brayton,Session 7: Sequential Don't Cares,iwls1993.txt
+4,1993,paper,Heuristic Minimization for Synchronous Relations,Vigyan Singhal; Y. Watanabe; Robert K. Brayton,Session 7: Sequential Don't Cares,iwls1993.txt
+4,1993,session,Poster Session 7,,,iwls1993.txt
+4,1993,paper,Computation of Sequential Input Don't Care Sequences in FSM Networks of Arbitrary Topologies,H-Y Wang; Robert K. Brayton,Poster Session 7,iwls1993.txt
+4,1993,paper,The Application of a Hopfield Neural Network for Scheduling and Allocation in Behavioral Synthesis,D. Gassen; J. Carothers,Poster Session 7,iwls1993.txt
+4,1993,paper,Tuning of Logic Synthesis Scenarios,L. P. P. P. van Ginneken; Andreas Kuehlmann,Poster Session 7,iwls1993.txt
+4,1993,paper,Evaluation of Logic Synthesis Tools for Field-Programmable Gate Arrays,F. Zhou; O. Rettig; U. Baitinger,Poster Session 7,iwls1993.txt
+4,1993,session,Session 8: Technology-Driven Synthesis,L. Trevillyan,,iwls1993.txt
+4,1993,paper,Dedicated Factorization Techniques for Complex Logic Blocks,M. Belrhiti; G. Saucier; P. Abouzeid,Session 8: Technology-Driven Synthesis,iwls1993.txt
+4,1993,paper,Improving Cell Libraries for Synthesis,K. Keutzer; K. Scott,Session 8: Technology-Driven Synthesis,iwls1993.txt
+4,1993,paper,Computing the Entire Active Area versus Delay Trade-off Curve for Gate Sizing with a Piecewise Linear Simulator,P. Buurman; Michel R Berkelaar; Jochen A Jess,Session 8: Technology-Driven Synthesis,iwls1993.txt
+4,1993,session,Poster Session 8,,,iwls1993.txt
+4,1993,paper,Experiments with Cell-Based Datapath Synthesis,M. Mahmood; A. Ginetti; C. Kingsley,Poster Session 8,iwls1993.txt
+4,1993,paper,Improving the Routability of Synthesized Designs,K. Keutzer; A. Wang,Poster Session 8,iwls1993.txt
+4,1993,paper,Functional Netlist Partitioning Strategies and Applications to FPGA Synthesis,D. Brasen; J. Hiol; G. Saucier,Poster Session 8,iwls1993.txt
+4,1993,paper,Synthesis of Multiplexer Directed-Acyclic Graph Network with Application to FPGA's and BDD's,H. Wu; Marek Perkowski; N. Zhuang,Poster Session 8,iwls1993.txt
+4,1993,session,Session 9: Technology Mapping,F. Mailhot,,iwls1993.txt
+4,1993,paper,Low-Power Driven Technology Mapping under Timing Constraints,B. Lin; H. De Man,Session 9: Technology Mapping,iwls1993.txt
+4,1993,paper,FGMap: A Technology Mapping Algorithm for Look-Up Table Type FPGAs based on Function Graph,Y-T Lai; K-R Pan; Massoud Pedram,Session 9: Technology Mapping,iwls1993.txt
+4,1993,paper,Inverter Minimization in Logic Networks,A. Jain; R. Bryant,Session 9: Technology Mapping,iwls1993.txt
+4,1993,session,Poster Session 9,,,iwls1993.txt
+4,1993,paper,A Method of Logic Mapping for Fine Grain FPGA's,N. Song; Marek Perkowski,Poster Session 9,iwls1993.txt
+4,1993,paper,Library-based Mapping for LUT FPGAs Revisited,N. Bhat,Poster Session 9,iwls1993.txt
+4,1993,paper,An Experiment in Technology Mapping for FPGA's using a Fixed Library,L. Trevillyan,Poster Session 9,iwls1993.txt
+4,1993,paper,Placement and Placement Driven Technology Mapping for FPGA Synthesis,T. Gao; C. Liu; Kuang-Chien (KC) Chen; Jason Cong; Y. Ding,Poster Session 9,iwls1993.txt
+4,1993,session,Session 10: Combinational Don't-Cares,S. Malik,,iwls1993.txt
+4,1993,paper,Maximum Projections of Don't Care Conditions in a Boolean Network,T. Stanion; Carl Sechen,Session 10: Combinational Don't-Cares,iwls1993.txt
+4,1993,paper,Observability Relations for Multi-Output Nodes,Hamid Savoj; Robert K. Brayton,Session 10: Combinational Don't-Cares,iwls1993.txt
+4,1993,paper,Identification of Non-testable Multifaults,A. Malik; D. Brand,Session 10: Combinational Don't-Cares,iwls1993.txt
+4,1993,session,Poster Session 10,,,iwls1993.txt
+4,1993,paper,An Approach to Generation of Don't Care Sets after Technology Mapping,Andrej Zemva; Franc Brglez; K. Kozminski,Poster Session 10,iwls1993.txt
+4,1993,paper,An Efficient False Path Elimination Algorithm,R. Attarha,Poster Session 10,iwls1993.txt
+5,1995,session,Technology Mapping I,S. Malik (moderator); A. Saldanha (second name),,iwls1995.txt
+5,1995,paper,Efficient Orthonormality Testing for Synthesis with Pass-Transistor Selectors,Michel R Berkelaar; L. P. P. P. van Ginneken,Technology Mapping I,iwls1995.txt
+5,1995,paper,Buffer Tree Construction and Gate Transformation for the Fanout Problem,Robert Carragher; Masahiro Fujita; Chung-Kuan Cheng,Technology Mapping I,iwls1995.txt
+5,1995,paper,Phase Optimization in Technology Mapping,Yusuke Matsunaga,Technology Mapping I,iwls1995.txt
+5,1995,paper,Delay Abstraction in Combinational Logic Circuits,N. Kobayashi; S. Malik,Technology Mapping I,iwls1995.txt
+5,1995,paper,Delay Optimization of Combinational Circuits by Logic Clause Analysis,B. Rohfleisch; B. Wurth; K. Antreich,Technology Mapping I,iwls1995.txt
+5,1995,paper,A New Method for Performance Oriented Logic Extraction,H. Vaishnav; Massoud Pedram,Technology Mapping I,iwls1995.txt
+5,1995,paper,Delay Minimal Decomposition of Multiplexers in Technology Mapping,S. Thakur; D. F. Wong; S. Krishnamoorthy; P. Moceyunas,Technology Mapping I,iwls1995.txt
+5,1995,session,FSM Synthesis I,Robert K. Brayton (moderator); Ellen Sentovich (second name),,iwls1995.txt
+5,1995,paper,Implicit State Minimization of Non-Deterministic FSM's,Timothy Kam; Tiziano Villa; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,FSM Synthesis I,iwls1995.txt
+5,1995,paper,Implicit Generation of Prime Compatibles for Incompletely Specified Finite State Machines,Hiroyuki Higuchi; Yusuke Matsunaga,FSM Synthesis I,iwls1995.txt
+5,1995,paper,The Influence of Two Level Optimization on the Area and Routability of FSMs Embedded in Lookup Table FPGAs,D. Bostick; M. Lightner,FSM Synthesis I,iwls1995.txt
+5,1995,paper,The Validity of Retiming Sequential Circuits,Vigyan Singhal; Carl Pixley; R. Rudell; Robert K. Brayton,FSM Synthesis I,iwls1995.txt
+5,1995,paper,Stochastic Analysis of Large Digital Systems,A. Srinivasan; K. S. Trivedi,FSM Synthesis I,iwls1995.txt
+5,1995,session,FSM Traversal,J-C. Madre (moderator); R. Rudell (second name),,iwls1995.txt
+5,1995,paper,Approximate Finite State Machine Traversal: Extensions and New Results,H. Cho; Gary D Hachtel; E. Macii; M. Poncino; K. Ravi; Fabio Somenzi,FSM Traversal,iwls1995.txt
+5,1995,paper,Incremental Methods for FSM Traversal,G. M. Swamy; Vigyan Singhal; Robert K. Brayton,FSM Traversal,iwls1995.txt
+5,1995,paper,Incremental FSM Re-Encoding for Simplifying Verification by Symbolic Traversal,Stefano Quer; Gianpiero Cabodi; Paolo E Camurati; Luciano Lavagno; Ellen Sentovich; Robert K. Brayton,FSM Traversal,iwls1995.txt
+5,1995,paper,Efficient BDD Algorithms for FSM Synthesis and Verification,Rajeev K Ranjan; Adnan Aziz; Robert K. Brayton; B. Plessier; Carl Pixley,FSM Traversal,iwls1995.txt
+5,1995,paper,Detection of Equivalent State Variables in Finite State Machine Verification,C. A. J. van Eijk; Jochen A Jess,FSM Traversal,iwls1995.txt
+5,1995,session,Low Power,Massoud Pedram (moderator); S. Devadas (second name),,iwls1995.txt
+5,1995,paper,Optimal Synthesis of Gated Clocks for Low Power Finite State Machines,Luca Benini; Giovanni De Micheli,Low Power,iwls1995.txt
+5,1995,paper,Data Sequencing for Minimum-Transition Transmission,Rajeev Murgai; Masahiro Fujita; Sriram C Krishnan,Low Power,iwls1995.txt
+5,1995,paper,Performance-Directed Synthesis of Finite-State Systems,Maurizio Damiani,Low Power,iwls1995.txt
+5,1995,paper,Guarded Evaluation: Pushing Power Management to Logic Synthesis/Design,Vivek Tiwari; S. Malik; P. Ashar,Low Power,iwls1995.txt
+5,1995,paper,Transition Probability Estimation for Combinational and Sequential Circuits,P. H. Schneider; B. Wurth,Low Power,iwls1995.txt
+5,1995,session,BDDs,Christoph Meinel (moderator); Shin-ichi Minato (second name),,iwls1995.txt
+5,1995,paper,Simulated Annealing to Improve Variable Orderings for OBDDs,B. Bollig; M. Loebbing; Ingo Wegener,BDDs,iwls1995.txt
+5,1995,paper,Who Are the Variables in Your Neighborhood,S. Panda; Fabio Somenzi,BDDs,iwls1995.txt
+5,1995,paper,BDD Minimization by Truth Table Permutations,Masahiro Fujita; Yuji Kukimoto; Robert K. Brayton,BDDs,iwls1995.txt
+5,1995,paper,BDD-Based Manipulation of Polynomials and its Applications,Shin-ichi Minato,BDDs,iwls1995.txt
+5,1995,paper,Dynamic Global Rebuilding,Christoph Meinel; Anna Slobodova,BDDs,iwls1995.txt
+5,1995,paper,A Genetic Algorithm for Variable Ordering of OBDDs,Rolf Drechsler; Bernd Becker; N. Goeckel,BDDs,iwls1995.txt
+5,1995,session,Combinational Synthesis,Gary D Hachtel (moderator); A. Wang (second name),,iwls1995.txt
+5,1995,paper,Fast Discrete Function evaluation using Decision Diagrams,P. C. McGeer; K. L. McMillan; A. Saldanha; Alberto L. Sangiovanni-Vincentelli; P. Scaglia,Combinational Synthesis,iwls1995.txt
+5,1995,paper,Logic Synthesis for a Single Large Look-up Table,Rajeev Murgai; F. Hirose; Masahiro Fujita,Combinational Synthesis,iwls1995.txt
+5,1995,paper,New Ideas for Solving Covering Problems,Olivier S Coudert,Combinational Synthesis,iwls1995.txt
+5,1995,paper,Observations on Verification Techniques Based on Learning,Rajarshi Mukherjee; Jawahar Jain; Masahiro Fujita; Jacob A. Abraham; D. S. Fussell,Combinational Synthesis,iwls1995.txt
+5,1995,paper,Multilevel Logic Design for Testability using Orthonormal Expansions,R. Takahashi; Takashi Nanya,Combinational Synthesis,iwls1995.txt
+5,1995,paper,Efficient Generator of Adders,M. Belrhiti; G. Bosco; A. Guyot,Combinational Synthesis,iwls1995.txt
+5,1995,session,FSM Synthesis II,Narendra Shenoy (moderator); Yusuke Matsunaga (second name),,iwls1995.txt
+5,1995,paper,Synthesizing Interacting Finite State Machines,Adnan Aziz; F. Balarin; Robert K. Brayton,FSM Synthesis II,iwls1995.txt
+5,1995,paper,Symbolic Hazard-Free Minimization and Encoding of Asynchronous Finite State Machines,Robert M Fuhrer; B. Lin; Steven M Nowick,FSM Synthesis II,iwls1995.txt
+5,1995,paper,Exploiting Power-up Delay for Sequential Optimization,Vigyan Singhal; Carl Pixley; Adnan Aziz; Robert K. Brayton,FSM Synthesis II,iwls1995.txt
+5,1995,paper,Formal Design of a Class of Computers. Its low stage: linear microprogramming,L.-G. Wang,FSM Synthesis II,iwls1995.txt
+5,1995,paper,Formal Design of a Class of Computers. Its high stage: abstract microprogramming,L.-G. Wang,FSM Synthesis II,iwls1995.txt
+5,1995,session,EXOR-Based Synthesis,A. Sarabi (moderator); Jochen A Jess (second name),,iwls1995.txt
+5,1995,paper,Synthesis of AND-EXOR expressions via Satisfiability,M. Escobar; Fabio Somenzi,EXOR-Based Synthesis,iwls1995.txt
+5,1995,paper,A Design Method for AND-OR-EXOR Three-Level Networks,Tsutomu Sasao,EXOR-Based Synthesis,iwls1995.txt
+5,1995,paper,OKFDDs versus OBDDs and OFDDs,Bernd Becker; Rolf Drechsler; Michael Theobald,EXOR-Based Synthesis,iwls1995.txt
+5,1995,paper,Universal XOR Canonical Forms of Boolean Functions and its Subset Family of AND/OR/XOR Canonical Forms,Marek Perkowski; A. Sarabi; F. R. Beyl,EXOR-Based Synthesis,iwls1995.txt
+5,1995,paper,Parity Function Detection and Realization Using a Small Set of Spectral Coefficients,Mitchell A. Thornton; V. S. S. Nair,EXOR-Based Synthesis,iwls1995.txt
+5,1995,session,Technology Mapping II,B. Wurth (moderator); E. Macii (second name),,iwls1995.txt
+5,1995,paper,An Exact Algorithm for FPGA Rectification,H. Shin; Fabio Somenzi,Technology Mapping II,iwls1995.txt
+5,1995,paper,Limits of Using Signatures for Permutation Independent Boolean Comparison,J. Mohnke; Paul Molitor; S. Malik,Technology Mapping II,iwls1995.txt
+5,1995,paper,Generalized Matching: A New Approach to Concurrent Logic Optimization and Library Binding,Luca Benini; M. Favalli; Giovanni De Micheli,Technology Mapping II,iwls1995.txt
+5,1995,paper,Functional Multiple-Output Decomposition for Lookup-Table Based FPGAs,B. Wurth; K. Eckl,Technology Mapping II,iwls1995.txt
+5,1995,paper,Logic Rectification and Synthesis for Engineering Change,C.-C. Lin; Kuang-Chien (KC) Chen; D. I. Cheng; Malgorzata Marek-Sadowska,Technology Mapping II,iwls1995.txt
+5,1995,paper,Hierarchical Technology Mapping,V. Kommu; C. Do,Technology Mapping II,iwls1995.txt
+5,1995,paper,FPGA Synthesis for Cellular Processing,S. Waldschmidt; C. Hochberger,Technology Mapping II,iwls1995.txt
+6,1997,session,Session 1: Functional Verification,,,iwls1997.txt
+6,1997,paper,Heuristic Symmetry Reduction For Invariant Verification,W. Hung; Adnan Aziz; K. L. McMillan,Session 1: Functional Verification,iwls1997.txt
+6,1997,paper,Validity Checking in the Theory of Equality with Uninterpreted Functions Using Finite Instantiations,R. Hojati; Andreas Kuehlmann; S. German; Robert K. Brayton,Session 1: Functional Verification,iwls1997.txt
+6,1997,paper,Efficient Verification Using Design Commonalities,G. M. Swamy; Stephen A. Edwards; Robert K. Brayton,Session 1: Functional Verification,iwls1997.txt
+6,1997,paper,Flover: Filtering Oriented Combinational Verification Approach,Rajarshi Mukherjee; Jawahar Jain; Koichiro Takayama; Masahiro Fujita; Jacob A. Abraham; D. S. Fussell,Session 1: Functional Verification,iwls1997.txt
+6,1997,session,Poster Session 1: Functional and Timing Verification,,,iwls1997.txt
+6,1997,paper,Towards the Functional Verification of Large Sequential Circuits,C. A. J. van Eijk; Jochen A Jess,Poster Session 1: Functional and Timing Verification,iwls1997.txt
+6,1997,paper,A Verification Methodology Mixing Model Checking and Symbolic Trajectory Evaluation,R. Raimi; Manish Pandey,Poster Session 1: Functional and Timing Verification,iwls1997.txt
+6,1997,paper,Efficient Verification of Combinational Circuits Using Local BDDs and a Hash Table,Rajarshi Mukherjee; Jawahar Jain; Koichiro Takayama; Masahiro Fujita; Jacob A. Abraham; D. S. Fussell,Poster Session 1: Functional and Timing Verification,iwls1997.txt
+6,1997,paper,Verification of Combinational Circuits Using Conjunctively Decomposed Implications,H. Shin; Gary D Hachtel,Poster Session 1: Functional and Timing Verification,iwls1997.txt
+6,1997,paper,Functional Simulation Using Binary Decision Diagrams,Christoph Scholl; Rolf Drechsler; Bernd Becker,Poster Session 1: Functional and Timing Verification,iwls1997.txt
+6,1997,paper,CAD-MARK 97: Benchmarking and Analysis of Architectures for CAD Applications,A. Mehrotra; Shaz Qadeer; Rajeev K Ranjan; R. Katz,Poster Session 1: Functional and Timing Verification,iwls1997.txt
+6,1997,paper,Approximate Timing Analysis Under the XBD0 Model,Yuji Kukimoto; Wilsin Gosti; A. Saldanha; Robert K. Brayton,Poster Session 1: Functional and Timing Verification,iwls1997.txt
+6,1997,paper,CLP-Based Gate-Level Timing Verification with Delay Correlation,S.M. Aourid; E. Cerny,Poster Session 1: Functional and Timing Verification,iwls1997.txt
+6,1997,session,Session 2: Timing Analysis and Optimization,,,iwls1997.txt
+6,1997,paper,Statistical Delay Calculation,Michel R Berkelaar,Session 2: Timing Analysis and Optimization,iwls1997.txt
+6,1997,paper,Hierarchical Timing Analysis Under the XBD0 Model,Yuji Kukimoto; Robert K. Brayton,Session 2: Timing Analysis and Optimization,iwls1997.txt
+6,1997,paper,Retiming of Edge-Triggered Circuits with Multiple Clocks and Load Enables,C. Legl; P. Vanbekbergen; A. Wang,Session 2: Timing Analysis and Optimization,iwls1997.txt
+6,1997,paper,Delay Fault Testing of Asynchronous Sequential Circuits,Michael Kishinevsky; Alex Kondratyev; Luciano Lavagno; A. Saldanha; Alexander Taubin,Session 2: Timing Analysis and Optimization,iwls1997.txt
+6,1997,session,Session 3: Pass Transistor Logic (and more),,,iwls1997.txt
+6,1997,paper,Domino Logic Synthesis and Technology Mapping,Mukul R. Prasad; D. Kirkpatrick; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 3: Pass Transistor Logic (and more),iwls1997.txt
+6,1997,paper,On Synthesizing Pass Transistor Networks,P. Buch; Amit Narayan; A.R. Newton; Alberto L. Sangiovanni-Vincentelli,Session 3: Pass Transistor Logic (and more),iwls1997.txt
+6,1997,paper,Decision Diagrams and Pass Transistor Logic Synthesis,Valeria Bertacco; Shin-ichi Minato; Peter Verplaetse; Luca Benini; Giovanni De Micheli,Session 3: Pass Transistor Logic (and more),iwls1997.txt
+6,1997,paper,Projective Solutions to Boolean Equations and the Boolean Matching Problem,M. Escobar; Fabio Somenzi,Session 3: Pass Transistor Logic (and more),iwls1997.txt
+6,1997,session,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",,,iwls1997.txt
+6,1997,paper,Multiport Register File Using Wave Pipelining,K. Takano; T. Sasaki; N. Oba; H. Kobayashi; T. Nakamura,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,Performance Optimization by Path Selection,Severine Cremoux; T. Mommier; J.L. Guntzel; Nadine Azemard-Crestani; Daniel P Auvergne,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,Technology Dependent Timing Optimization,Hamid Savoj; Antun Domic,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,Evaluation of Path Mapping for Delay Optimization,Yutaka Tamiya,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,Telescoping Units; A New Paradigm for Performance Optimization of VLSI Designs,Luca Benini; Giovanni De Micheli; E. Macii; M. Poncino,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,A Divide and Conquer Strategy for Hazard Free 2-Level Logic Synthesis,Jeroen Rutten; M.A. Kolsteren,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,Performance Analysis of an Arbiter Using Probabilistic Time Petri Nets,M. Escalante; Luciano Lavagno; N. Dimopoulos,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,"Synthesis of Externally Synchronous, Internally Asynchronous Circuits",B. Tabbara; Luciano Lavagno; Alberto L. Sangiovanni-Vincentelli,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,Using Gate Sizing to Reduce Glitch Power,Etienne Jacobs; Michel R Berkelaar,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,Trace Driven Logic Synthesis-Application to Power Minimization,L Carloni; P. C. McGeer; A. Saldanha; Alberto L. Sangiovanni-Vincentelli,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,On-Going Research on Address Bus Encoding for Low Power: A Status Report,Luca Benini; Giovanni De Micheli; E. Macii; M. Poncino; Stefano Quer; D. Sciuto; C. Silvano,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,paper,Rewiring for Power Optimization,P. Buch; C. Lennard; A.R. Newton,"Poster Session 3: Timing Optimization, Asynchronous Synthesis and Low Power Issues",iwls1997.txt
+6,1997,session,Session 4: Combinational Synthesis Techniques,,,iwls1997.txt
+6,1997,paper,Improvements in Technology Independent Optimization of Logic Circuits,Hamid Savoj,Session 4: Combinational Synthesis Techniques,iwls1997.txt
+6,1997,paper,Layout Driven Delay Optimization With Logic Re-Synthesis,T. Ishioka; M. Murofushi; M. Murakata,Session 4: Combinational Synthesis Techniques,iwls1997.txt
+6,1997,paper,An Integrated Placement and Synthesis Approach for Timing Closure of Power PC Microprocessors,S. Hojat; P. Villarrubia,Session 4: Combinational Synthesis Techniques,iwls1997.txt
+6,1997,paper,An Exact Solution to Simultaneous Technology Mapping and Linear Placement Problem for Trees,J. Lou; A. Salek; Massoud Pedram,Session 4: Combinational Synthesis Techniques,iwls1997.txt
+6,1997,panel,Panel: Synthesis tools for deep submicron designs: requirements and prospects,Massoud Pedram (moderator),Session 4: Combinational Synthesis Techniques,iwls1997.txt
+6,1997,session,Session 5: BDDs,,,iwls1997.txt
+6,1997,paper,Minimization of BDDs by Evolutionary Algorithms,Rolf Drechsler; N. Goeckel,Session 5: BDDs,iwls1997.txt
+6,1997,paper,Partitioned BDDs vs. Other BDD Models,B. Bollig; Ingo Wegener,Session 5: BDDs,iwls1997.txt
+6,1997,paper,Canonical TBDDs and Their Application to Combinational Verification,Evgueni I. Goldberg; Yuji Kukimoto; Robert K. Brayton,Session 5: BDDs,iwls1997.txt
+6,1997,paper,Speeding Up Variable Reordering of OBDDs,Christoph Meinel; Anna Slobodova,Session 5: BDDs,iwls1997.txt
+6,1997,session,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",,,iwls1997.txt
+6,1997,paper,Rid-Grasp Redundancy Identification and Removal Using Grasp,Joonyoung Kim; Joao P Marques Silva; Hamid Savoj; Karem A. Sakallah,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Synthesis for Full Testability of Partitioned Combinational Circuits Using Boolean Differential Calculus,Bernd Steinbach; Z. Zhang,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Coloring Real-Life Graphs,Olivier S Coudert,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Solving Covering Problems Using LPR-Based Lower Bounds,S. Liao; S. Devadas,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Improving Satisfiability Algorithms with Dominance and Partitioning,Joao P Marques Silva; Arlindo L. Oliveira,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,A New Method for Escaping Local Minima in Two-Level Minimization,Evgueni I. Goldberg; Robert K. Brayton,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Secure Implementation of Decision Diagrams,Rolf Drechsler,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Dynamic Reordering in a Breadth-First Manipulation Based BDD Package: Challenges and Solutions,Rajeev K Ranjan; Wilsin Gosti; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Remembrance of Things Past: Locality and Memory in BDDs,S. Manne; D. Grunwald; Fabio Somenzi,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Linear Sifting of Decision Diagrams,Christoph Meinel; Fabio Somenzi; T. Theobald,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Technology Mapping for Storage Elements Based on BDD Matching,J-H Yi; S.H. Hwang,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,paper,Synthesis of Timed Circuits Using BDDs,R. Thacker; Chris Myers,"Poster Session 5: Satisfiability, Covering, BDDs and Applications",iwls1997.txt
+6,1997,session,Session 6: Satisfiability and Covering Techniques,,,iwls1997.txt
+6,1997,paper,Implementing Boolean Satisfiability in Configurable Hardware,P. Zhong; M. Martonosi; S. Malik; P. Ashar,Session 6: Satisfiability and Covering Techniques,iwls1997.txt
+6,1997,paper,A Sat-Based Implication Engine for Efficient Derivation of Indirect Implications,P. Tafertshofer; C. Ebner; A. Ganz; M. Henftling,Session 6: Satisfiability and Covering Techniques,iwls1997.txt
+6,1997,paper,Negative Thinking in Search Methods: Application to Unate Covering,Evgueni I. Goldberg; L Carloni; Tiziano Villa; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 6: Satisfiability and Covering Techniques,iwls1997.txt
+6,1997,paper,On Computing Minimum Size Prime Implicants,Joao P Marques Silva,Session 6: Satisfiability and Covering Techniques,iwls1997.txt
+6,1997,session,Session 7: Sequential Synthesis,,,iwls1997.txt
+6,1997,paper,A Synthesis Procedure for Flexible Autonomous Finite-State Machines,Irith Pomeranz; Subodh M. Reddy,Session 7: Sequential Synthesis,iwls1997.txt
+6,1997,paper,Sequential Circuit Optimization by FSM Transformation,S. Park; K. Choi,Session 7: Sequential Synthesis,iwls1997.txt
+6,1997,paper,A Symbolic Algorithm for Low-Power Sequential Synthesis,Balakrishna Kumthekar; In-Ho Moon; Fabio Somenzi,Session 7: Sequential Synthesis,iwls1997.txt
+6,1997,paper,An Exact Formulation of the BDD Input Encoding Problem,Wilsin Gosti; Tiziano Villa; A. Saldanha; Alberto L. Sangiovanni-Vincentelli,Session 7: Sequential Synthesis,iwls1997.txt
+6,1997,session,Poster Session 7: Combinational and Sequential Synthesis,,,iwls1997.txt
+6,1997,paper,The Library Free Technology Mapping Problem,Andre Inacio Reis; Ricardo Reis; Daniel P Auvergne; Michael Robert,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,A New Method for the Approximate Computation of Observability Relations,A. Kolbl; B. Wurth,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,Optimizing Designs Containing Black Boxes,Tai-Hung Liu; K. Sajid; Adnan Aziz; Vigyan Singhal,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,Partial Extraction of Equivalent States for Optimizing Large Sequential Circuits,Hiroyuki Higuchi; Yusuke Matsunaga,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,Synthesis of Digital Circuits and Its Acceleration Using Genetic Algorithms,F. Burchert; A. Falkenberg; M. Koch; D. Tavangarian,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,Optimization of Sequential Circuits Without Global Resets By Structural Transformations,Q. Wang; S.B.K. Vrudhula,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,Universal Finite State Machines and Environment Modeling,R. Raimi; R. Hojati,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,Sequential Optimization Without State Space Exploration,Robert K. Brayton; A. Mehrotra; Shaz Qadeer; Vigyan Singhal,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,High-Order Temporal Effects in Finite State Machine Analysis,Diana Marculescu; Radu Marculescu; Massoud Pedram,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,Support Minimization Based State Assignment,A. Crews; Forrest Brewer,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,Retiming-Based Factorization for Multi-level Logic Optimization,S. Bommu; Maciej J. Ciesielski; N. O'Neill; Priyank Kalla,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,paper,Theory and Algorithms for Face Hypercube Embedding,Evgueni I. Goldberg; Tiziano Villa; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Poster Session 7: Combinational and Sequential Synthesis,iwls1997.txt
+6,1997,session,Session 8: Decomposition,,,iwls1997.txt
+6,1997,paper,On Bi-Decompositions of Logic Functions,Tsutomu Sasao; Jon Butler,Session 8: Decomposition,iwls1997.txt
+6,1997,paper,The Disjunctive Decomposition of Logic Functions,Maurizio Damiani; Valeria Bertacco,Session 8: Decomposition,iwls1997.txt
+6,1997,paper,Multi-Output Functional Decomposition With Exploitation of Don't Cares,Christoph Scholl,Session 8: Decomposition,iwls1997.txt
+6,1997,paper,An Implicit Approach to Functional Decomposition of Incompletely Specified Boolean Functions,K. Eckl; C. Legl; B. Wurth,Session 8: Decomposition,iwls1997.txt
+6,1997,session,Session 9: Performance Optimization,,,iwls1997.txt
+6,1997,paper,A Gate Sizing Algorithm Using Geometric Programming,D. Kung; Prabhakar Kudva; Andrew J. Sullivan,Session 9: Performance Optimization,iwls1997.txt
+6,1997,paper,Drive Selection for Library Design,R. Haddad; L. P. P. P. van Ginneken; Narendra Shenoy,Session 9: Performance Optimization,iwls1997.txt
+6,1997,paper,Speeding Up Technology-Independent Timing Optimization,R. Aggarwal; Rajeev Murgai; Masahiro Fujita,Session 9: Performance Optimization,iwls1997.txt
+6,1997,paper,Sequential Circuit Optimization Using Precomputation,Soha Hassoun; Carl Ebeling,Session 9: Performance Optimization,iwls1997.txt
+6,1997,session,Session 10: Whitman's Sampler,,,iwls1997.txt
+6,1997,paper,The V++ Systems Design Language,S.T. Cheng; P. C. McGeer; Alberto L. Sangiovanni-Vincentelli; P. Scaglia,Session 10: Whitman's Sampler,iwls1997.txt
+6,1997,paper,Logic Synthesis Techniques for Embedded Control Code Optimization,Jordi Cortadella; Luciano Lavagno; Ellen Sentovich,Session 10: Whitman's Sampler,iwls1997.txt
+6,1997,paper,A Structural Fixpoint Iteration For Sequential Logic Equivalence Checking Based on Retiming,Dominik Stoffel; Wolfgang Kunz,Session 10: Whitman's Sampler,iwls1997.txt
+6,1997,paper,Understanding SPFDs: A New Method for Specifying Flexibility,Robert K. Brayton,Session 10: Whitman's Sampler,iwls1997.txt
+7,1998,session,Session 1: Asynchronous Synthesis and Verification,,,iwls1998.txt
+7,1998,paper,A Symbolic Representation of Asynchronous Networks of Synchronous Processes,Amar Bouali; Robert De Simone,Session 1: Asynchronous Synthesis and Verification,iwls1998.txt
+7,1998,paper,Hiding Memory Elements in Induced Hierarchical Verification of Speed-Independent Circuits,Peter A Beerel; Vida Vakilotojar,Session 1: Asynchronous Synthesis and Verification,iwls1998.txt
+7,1998,paper,Parity-OBDDs - a BDD Structure for Probabilistic Verification,Harald Sack; Christoph Meinel,Session 1: Asynchronous Synthesis and Verification,iwls1998.txt
+7,1998,paper,Satisfiability-Based Algorithms for 0-1 Integer Programming,Vasco M Manquinho; Joao P Marques Silva; Arlindo L. Oliveira; Karem A. Sakallah,Session 1: Asynchronous Synthesis and Verification,iwls1998.txt
+7,1998,session,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",,,iwls1998.txt
+7,1998,paper,VHDL Based Formal Verification Of Risc Pipelined Processor Infinity: A Case Study,Fahim Rahim-Sarwary; Rajesh K Bawa; Amara Amara,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,On the Efficiency of Learning Techniques for Combinational Equivalence Checking,C. A. J. van Eijk; Geert Janssen,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,Automatic Partitioning for Efficient Combinational Verification,Rajarshi Mukherjee; Jawahar Jain; Koichiro Takayama; Masahiro Fujita,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,Sequential Logic Optimization with Symbolic and ATPG-Based Techniques,Luis A Entrena; Jose A Espejo; Enrique San Millan; Silvia Chiusano; Fulvio Corno,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,Storage Correspondence for Large Sequential Circuits,Vamsi Boppana; Rajarshi Mukherjee; Masahiro Fujita,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,MINIMALIST: An Environment for the Synthesis and Verification of Burst-Mode Asynchronous Machines,Robert M Fuhrer; Steven M Nowick; Michael Theobald; Niraj K Jha; Luis Plana,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,Towards Multi-level Synthesis for Asynchronous Logic,Jeroen Rutten; Michel R Berkelaar,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,Optimal design of synchronous circuits using software pipelining techniques,Francois R Boyer; Mostapha Aboulhamid; Yvon Savaria; Imed E Bennour,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,Control Synthesis for Long Datapath Architectures,Darren C Cronquist; Carl Ebeling,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,Sequential Synthesis: A Game-theoretic Perspective,Sriram C Krishnan; Robert K. Brayton,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,paper,CRC Benchmarks,Alan J Coppola,"Poster Session 1: Verification, Asynchronous and Sequential Synthesis",iwls1998.txt
+7,1998,session,Session 2: Retiming and Sequential Synthesis,,,iwls1998.txt
+7,1998,paper,How Powerful is Retiming?,Hai Zhou; Vigyan Singhal; Adnan Aziz,Session 2: Retiming and Sequential Synthesis,iwls1998.txt
+7,1998,paper,An Integrated Retiming and Resynthesis Approach to Performance Optimization,Peichen Pan; Ananth Gopalakrishnan,Session 2: Retiming and Sequential Synthesis,iwls1998.txt
+7,1998,paper,Combining logic synthesis and retiming,Harm Arts,Session 2: Retiming and Sequential Synthesis,iwls1998.txt
+7,1998,paper,Exact Optimal State Minimization for 2-Level Output Logic,Robert M Fuhrer; Steven M Nowick,Session 2: Retiming and Sequential Synthesis,iwls1998.txt
+7,1998,session,Session 3: Dynamic and PTL synthesis,,,iwls1998.txt
+7,1998,paper,Dynamic Logic Synthesis using Alternating Dynamic and Static Gates,Tyler Thorp; Gin Yee; Carl Sechen,Session 3: Dynamic and PTL synthesis,iwls1998.txt
+7,1998,paper,Buffer Minimization in Pass Transistor Logic,Hai Zhou; Adnan Aziz,Session 3: Dynamic and PTL synthesis,iwls1998.txt
+7,1998,paper,Simultaneous PTL Buffer Insertion and Sizing for Minimizing Elmore Delay,I-Min Liu; Tai-Hung Liu; Hai Zhou; Adnan Aziz,Session 3: Dynamic and PTL synthesis,iwls1998.txt
+7,1998,paper,Area-Oriented Synthesis for Pass-Transistor Logic,Rajat Chaudhry; Tai-Hung Liu; Jeffrey L Burns; Adnan Aziz,Session 3: Dynamic and PTL synthesis,iwls1998.txt
+7,1998,session,Poster Session 2: Optimization and Technology Mapping,,,iwls1998.txt
+7,1998,paper,Exact Circuit Synthesis,Rolf Drechsler; Wolfgang Guenther,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,paper,Solving Dichotomy-based Constrained Encoding With Twin Graph Coloring,Olivier S Coudert,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,paper,Cover Homology,Alan J Coppola,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,paper,Improved Logic Synthesis Using Boolean Transforms,James Jacob; Vishwani D Agrawal,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,paper,Managing Dual Logical and Physical Hierarchies for Post-Layout Resynthesis and Optimization,David E. Wallace,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,paper,Systematic Logic Design,Sandor Vincze,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,paper,Performance Optimization for MUX-Based FPGAs after Technology Mapping,Luis A Entrena; Jose A Espejo; Enrique San Millan; Emilio Olias,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,paper,Efficient Logic Synthesis for FPGAs and PLDs with Information Relationship Measures,Lech Jozwiak,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,paper,Performance Driven Synthesis for Pass-Transistor Logic Circuits,Tai-Hung Liu; Jeffrey L Burns; Adnan Aziz,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,paper,On Accelerating Pattern Matching for Technology Mapping,Yusuke Matsunaga,Poster Session 2: Optimization and Technology Mapping,iwls1998.txt
+7,1998,session,Session 4: Verification of Sequential Networks,,,iwls1998.txt
+7,1998,paper,Efficient Coverage Directed State Space Search,Malay K Ganai; Adnan Aziz,Session 4: Verification of Sequential Networks,iwls1998.txt
+7,1998,paper,Structural Methods Applied to the Symbolic Analysis of Petri Nets,Enric Pastor; Jordi Cortadella,Session 4: Verification of Sequential Networks,iwls1998.txt
+7,1998,paper,Symbolic Reachability Analysis of Large Finite State Machines Using Don't Cares,Youpyo Hong; Peter A Beerel,Session 4: Verification of Sequential Networks,iwls1998.txt
+7,1998,paper,Using combinational verification for sequential circuits,Rajeev K Ranjan,Session 4: Verification of Sequential Networks,iwls1998.txt
+7,1998,session,BOF Session,,,iwls1998.txt
+7,1998,talk,Design of Experiments in Logic Synthesis,Franc Brglez (coordinator),BOF Session,iwls1998.txt
+7,1998,session,Session 5: BDDs,,,iwls1998.txt
+7,1998,paper,BDD Package Benchmarking using Entropy-Signature Invariant Mutant Circuit Classes,Justin E Harlow; Franc Brglez,Session 5: BDDs,iwls1998.txt
+7,1998,paper,Sample Method for Minimization of OBDDs,Anna Slobodova; Christoph Meinel,Session 5: BDDs,iwls1998.txt
+7,1998,paper,Preventing OBDD blow-ups via domain transformations guided by high-level specifications,Evgueni I. Goldberg; Yuji Kukimoto; Robert K. Brayton,Session 5: BDDs,iwls1998.txt
+7,1998,paper,Optimizing Pseudo-Symmetric Binary Decision Diagrams using Multiple Symmetries,Wei Wang; Malgorzata Chrzanowska-Jeske,Session 5: BDDs,iwls1998.txt
+7,1998,session,Poster Session 3: BDDs and Low Power Synthesis,,,iwls1998.txt
+7,1998,paper,Fast Exact Minimization of BDDs,Rolf Drechsler; Nicole Drechsler; Wolfgang Guenther,Poster Session 3: BDDs and Low Power Synthesis,iwls1998.txt
+7,1998,paper,Synthesis of Fully Testable High Speed Circuits Derived from Decision Diagrams,Harry Hengster; Bernd Becker,Poster Session 3: BDDs and Low Power Synthesis,iwls1998.txt
+7,1998,paper,Binary Decision Diagrams and the Multiple Variable Order Problem,Christian Stangier; Gianpiero Cabodi; Stefano Quer; Christoph Meinel; Harald Sack; Anna Slobodova,Poster Session 3: BDDs and Low Power Synthesis,iwls1998.txt
+7,1998,paper,Don't Care FDD Minimization by Interpolation,Zeljko Zilic,Poster Session 3: BDDs and Low Power Synthesis,iwls1998.txt
+7,1998,paper,Long and Short Path Sizing for Delay - Power Performance Management,Nadine Azemard-Crestani; Daniel P Auvergne; Severine Cremoux,Poster Session 3: BDDs and Low Power Synthesis,iwls1998.txt
+7,1998,paper,A Novel Spatial Technique for the Complexity Estimation in Synthesis,Elie Torbey; John Knight,Poster Session 3: BDDs and Low Power Synthesis,iwls1998.txt
+7,1998,paper,Low Power PLAs,Reginaldo N Tavares; Michel R Berkelaar; Jochen A Jess,Poster Session 3: BDDs and Low Power Synthesis,iwls1998.txt
+7,1998,session,"Session 7: Analysis: Power, Timing and Testability",,,iwls1998.txt
+7,1998,paper,A Linear Programming Approach for the Estimation of an Upper Bound on the Maximum Power of CMOS Circuits,Etienne Jacobs; Michel R Berkelaar,"Session 7: Analysis: Power, Timing and Testability",iwls1998.txt
+7,1998,paper,Efficient computation of Timed Transition Relations,Stefano Quer; Gianpiero Cabodi; Paolo E Camurati; Luciano Lavagno,"Session 7: Analysis: Power, Timing and Testability",iwls1998.txt
+7,1998,paper,Delay Characterization of Combinational Modules,Yuji Kukimoto; Robert K. Brayton,"Session 7: Analysis: Power, Timing and Testability",iwls1998.txt
+7,1998,paper,An Exact Solution to the Minimum-Size Test Pattern Problem,Paulo F Flores; Horacio C. Neto; Joao P Marques Silva,"Session 7: Analysis: Power, Timing and Testability",iwls1998.txt
+7,1998,session,Session 8: Decomposition and Optimization,,,iwls1998.txt
+7,1998,paper,DECOMPOS: An Integrated System for Functional Decomposition,Tsutomu Sasao,Session 8: Decomposition and Optimization,iwls1998.txt
+7,1998,paper,Finding complex disjunctive decompositions of logic functions,Maurizio Damiani; Valeria Bertacco,Session 8: Decomposition and Optimization,iwls1998.txt
+7,1998,paper,Multi-level Logic Optimization Based on Wave Synthesis of Permissible Mutation Functions (WASP),Andrej Zemva; Franc Brglez; Baldomir Zajc,Session 8: Decomposition and Optimization,iwls1998.txt
+7,1998,paper,Implementation and Use of SPFDs,Robert K. Brayton; Subarnarekha Sinha,Session 8: Decomposition and Optimization,iwls1998.txt
+7,1998,session,"Session 9: Synthesis, Physical Design and Evolution",,,iwls1998.txt
+7,1998,paper,Incremental Timing Optimization for Physical Design by Interacting Logic Restructuring and Layout,Mike Lee,"Session 9: Synthesis, Physical Design and Evolution",iwls1998.txt
+7,1998,paper,Layout-oriented Synthesis of PTL Circuits based on BDDs,F Ferrandi,"Session 9: Synthesis, Physical Design and Evolution",iwls1998.txt
+7,1998,paper,Wireplanning in Logic Synthesis,Wilsin Gosti; Amit Narayan; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,"Session 9: Synthesis, Physical Design and Evolution",iwls1998.txt
+7,1998,paper,Efficient Graph Coloring by Evolutionary Algorithms,Nicole Drechsler; Wolfgang Guenther; Rolf Drechsler,"Session 9: Synthesis, Physical Design and Evolution",iwls1998.txt
+8,1999,session,Session 1: Buffering and Fanout Optimization,,,iwls1999.txt
+8,1999,paper,On The Global Fanout Optimization Problem,Rajeev Murgai,Session 1: Buffering and Fanout Optimization,iwls1999.txt
+8,1999,paper,Buffering Large Networks by Lagrangian Relaxation,I-Min Liu,Session 1: Buffering and Fanout Optimization,iwls1999.txt
+8,1999,paper,Fanout Optimization Using a Gain-based Delay Model,Peyman Rezvani; Amir H Ajami; Massoud Pedram; Hamid Savoj,Session 1: Buffering and Fanout Optimization,iwls1999.txt
+8,1999,session,Poster Session 1,,,iwls1999.txt
+8,1999,paper,Logic synthesis based on the structure of an ordered DD,Mitchell A. Thornton,Poster Session 1,iwls1999.txt
+8,1999,paper,Stochastic Cycle Period Analysis in Timed Circuits,Eric Mercer,Poster Session 1,iwls1999.txt
+8,1999,paper,Clan-Based Structural Circuit Decomposition,Soha Hassoun,Poster Session 1,iwls1999.txt
+8,1999,paper,Functional Decomposition for FPGA-based designs...,Henry Selvaraj,Poster Session 1,iwls1999.txt
+8,1999,paper,Functional Decompositions using an Automatic Test Pattern Generator and a Logic Simulator,Tsutomu Sasao; Seiji Kajihara,Poster Session 1,iwls1999.txt
+8,1999,paper,Parallel Technology Mapping for LUT-based FPGA using Partitioning,Laurent Lemarchand,Poster Session 1,iwls1999.txt
+8,1999,paper,Covering Strategies for Library Free Technology Mapping,Andre Inacio Reis; Ricardo Reis,Poster Session 1,iwls1999.txt
+8,1999,paper,New Heuristic Algorithms for the logic minimization,Muhammad Ayyaz,Poster Session 1,iwls1999.txt
+8,1999,session,Session 2: BDD construction and minimization,,,iwls1999.txt
+8,1999,paper,Complexity of OBDD Construction,Jawahar Jain,Session 2: BDD construction and minimization,iwls1999.txt
+8,1999,paper,Algorithmic Considerations for OBDD Reordering,Christoph Meinel,Session 2: BDD construction and minimization,iwls1999.txt
+8,1999,paper,Solving the Multiple Variable Order Problem for Binary Decision Diagrams by Use of Dynamic Reordering Techniques,Christoph Scholl,Session 2: BDD construction and minimization,iwls1999.txt
+8,1999,session,Session 3: Asynchronous circuits,,,iwls1999.txt
+8,1999,paper,Towards a language-based design flow for asynchronous circuits,Ivan Blunno; Luciano Lavagno,Session 3: Asynchronous circuits,iwls1999.txt
+8,1999,paper,Direct Synthesis of Timed Asynchronous Circuits,Sung Tae Jung,Session 3: Asynchronous circuits,iwls1999.txt
+8,1999,paper,Relative timing based verification of timed circuits and systems,Hoshik Kim,Session 3: Asynchronous circuits,iwls1999.txt
+8,1999,session,Poster Session 2,,,iwls1999.txt
+8,1999,paper,Synthesis of Hardware from Affine Recurrence Equations,Jason Crop,Poster Session 2,iwls1999.txt
+8,1999,paper,Lazy Group Sifting for Efficient State Traversal,Hiroyuki Higuchi; Fabio Somenzi,Poster Session 2,iwls1999.txt
+8,1999,paper,Generating Regular Arrays Using Symmetry Chain,Wei Wang,Poster Session 2,iwls1999.txt
+8,1999,paper,A formal design environment for Sonet/SDH ASICs,Werner Haas,Poster Session 2,iwls1999.txt
+8,1999,paper,Usefulness of Recursive and Component Reuse in Synthesising VHDL Designs,Azeddien Sllame,Poster Session 2,iwls1999.txt
+8,1999,paper,Formal verification of high-level designs in VHDL,Shahid Ikram,Poster Session 2,iwls1999.txt
+8,1999,paper,A datapath design advisor for high-performance designs,Vivek Tiwari,Poster Session 2,iwls1999.txt
+8,1999,paper,Programming environment for manipulation of state machines,Oliver Kraus,Poster Session 2,iwls1999.txt
+8,1999,paper,Synthesis of Dynamic Digital Controllers And the Case for Natural Logic,Charles Moeller,Poster Session 2,iwls1999.txt
+8,1999,session,Session 4: Formal Verification,,,iwls1999.txt
+8,1999,paper,Incremental CTL Model Checking,Jae-Young Jang; In-Ho Moon; Gary D Hachtel,Session 4: Formal Verification,iwls1999.txt
+8,1999,paper,Least Fixed Point MBM: Improved Technique for Approximate Reachability,In-Ho Moon,Session 4: Formal Verification,iwls1999.txt
+8,1999,paper,Finding Maximal Symmetric Groups of Variables in Incompletely Specified Boolean Functions,Chih-Wei (Jim) Chang,Session 4: Formal Verification,iwls1999.txt
+8,1999,panel,Panel: Logic synthesis - where is the next impact?,Narendra Shenoy (organizer),Session 4: Formal Verification,iwls1999.txt
+8,1999,session,Session 5: BDD applications,,,iwls1999.txt
+8,1999,paper,BDD decomposition for efficient logic synthesis,Congguang Yang,Session 5: BDD applications,iwls1999.txt
+8,1999,paper,Composition of Reduced Ordered Binary Decision Diagrams,Elena Dubrova,Session 5: BDD applications,iwls1999.txt
+8,1999,paper,Evaluation of OBDD Heuristics via the Internet,Christoph Meinel,Session 5: BDD applications,iwls1999.txt
+8,1999,session,Poster Session 3,,,iwls1999.txt
+8,1999,paper,Accurate interconnect timing analysis needs a frequency-domain simulation,F Huret,Poster Session 3,iwls1999.txt
+8,1999,paper,Yet Another Decision Diagrams: theoretical properties of a layout-friendly functional representation,Luca Macchiarulo; Malgorzata Marek-Sadowska,Poster Session 3,iwls1999.txt
+8,1999,paper,Slack Equalization Algorithm: Precise Slack Distribution for Low-Level Synthesis and Optimization,Chunhong Chen; Majid Sarrafzadeh,Poster Session 3,iwls1999.txt
+8,1999,paper,Synthesis of Two-level Dynamic CMOS Circuits,Amar Mukherjee; Ajit Pal,Poster Session 3,iwls1999.txt
+8,1999,paper,Post-layout management of delay-power constraints,Nadine Azemard-Crestani,Poster Session 3,iwls1999.txt
+8,1999,paper,Synthesis for mixed CMOS/PTL logic: preliminary results,Congguang Yang,Poster Session 3,iwls1999.txt
+8,1999,paper,Accurate power estimation taking into account transition probabilities,Arlindo L. Oliveira,Poster Session 3,iwls1999.txt
+8,1999,paper,On The Complexity of Minimum-delay Gate Resizing Under Load-dependent Delay Model,Rajeev Murgai,Poster Session 3,iwls1999.txt
+8,1999,session,Session 6: Performance optimization,,,iwls1999.txt
+8,1999,paper,Complexity of performance optimization under rise and fall parameters,Rajeev Murgai,Session 6: Performance optimization,iwls1999.txt
+8,1999,paper,Delay-constrained Area Recovery Via Layout-driven Buffer Optimization,Rajeev Murgai,Session 6: Performance optimization,iwls1999.txt
+8,1999,paper,Performance Optimization Using A Network Flow Algorithm,Yutaka Tamiya,Session 6: Performance optimization,iwls1999.txt
+8,1999,session,Session 7: Satisfiability and covering,,,iwls1999.txt
+8,1999,paper,Algorithms for Satisfiability in Combinational Circuits Based on Backtrack Search and Recursive Learning,Joao P Marques Silva; Luis Guerra E Silva,Session 7: Satisfiability and covering,iwls1999.txt
+8,1999,paper,Incremental boolean satisfiability and its application to delay fault testing,Joonyoung Kim,Session 7: Satisfiability and covering,iwls1999.txt
+8,1999,paper,The Making of AURA II,Tiziano Villa,Session 7: Satisfiability and covering,iwls1999.txt
+8,1999,session,Session 8: On Boolean node creation,,,iwls1999.txt
+8,1999,paper,A Fast Algorithm for Three-Level Logic Optimization,Elena Dubrova,Session 8: On Boolean node creation,iwls1999.txt
+8,1999,paper,On the Generation of Multiplexer Circuits for Pass Transistor Logic,Christoph Scholl,Session 8: On Boolean node creation,iwls1999.txt
+8,1999,paper,An Efficient Method for Generating Kernels on Implicit Cube Set Representations,Hiroshi Sawada,Session 8: On Boolean node creation,iwls1999.txt
+8,1999,session,Session 9: Logic optimization,,,iwls1999.txt
+8,1999,paper,Logic Optimization Using Regularity Extraction,Thomas Kutzschebauch,Session 9: Logic optimization,iwls1999.txt
+8,1999,paper,SPFD-based Wire Removal in a Network of PLAs,Sunil P. Khatri; Subarnarekha Sinha; Andreas Kuehlmann; Robert K. Brayton; Alberto L. Sangiovanni-Vincentelli,Session 9: Logic optimization,iwls1999.txt
+8,1999,paper,Experiments on Flexibilities for Logic and Routing Optimization in FPGAs,Balakrishna Kumthekar,Session 9: Logic optimization,iwls1999.txt
+8,1999,session,Session 10: Performance and power optimization,,,iwls1999.txt
+8,1999,paper,A Robust Solution to the Timing Convergence Problem in High-Performance Design,Narendra Shenoy,Session 10: Performance and power optimization,iwls1999.txt
+8,1999,paper,Gate Sizing Using a Statistical Delay Model,Etienne Jacobs,Session 10: Performance and power optimization,iwls1999.txt
+8,1999,paper,Reducing Power in Pass Transistor Circuits,Reginaldo N Tavares,Session 10: Performance and power optimization,iwls1999.txt
 9,2000,session,Session 1: Flexibility in Logic,Hamid Savoj,,iwls2000.txt
-9,2000,paper,Don't Care Wires in Logical/Physical Design,Philip Chong; Yunjian Jiang; Sunil P. Khatri; Fan Mo; Subarna Sinha; Robert K. Brayton,Session 1: Flexibility in Logic,iwls2000.txt
+9,2000,paper,Don't Care Wires in Logical/Physical Design,Philip Chong; Yunjian Jiang; Sunil P. Khatri; Fan Mo; Subarnarekha Sinha; Robert K. Brayton,Session 1: Flexibility in Logic,iwls2000.txt
 9,2000,paper,Synthesis by Language Equation Solving,Nina Yevtushenko; Tiziano Villa; Robert K. Brayton; Alex Petrenko; Alberto L. Sangiovanni-Vincentelli,Session 1: Flexibility in Logic,iwls2000.txt
 9,2000,paper,Don't Cares and Multi-Valued Logic Minimization,Yunjian Jiang; Robert K. Brayton,Session 1: Flexibility in Logic,iwls2000.txt
 9,2000,session,Poster session 1: BDDs,,,iwls2000.txt
@@ -13,7 +534,7 @@ iwls,year,kind,title,people,session,programme
 9,2000,session,Session 2: Factorization and Decomposition,Diana Marculescu,,iwls2000.txt
 9,2000,paper,Semi-Algebraic Methods for Multi-Valued Logic,Minxi Gao; Robert K. Brayton,Session 2: Factorization and Decomposition,iwls2000.txt
 9,2000,paper,Structure-Aware Functional Decomposition in Logic Synthesis,Victor N. Kravets; Karem A. Sakallah,Session 2: Factorization and Decomposition,iwls2000.txt
-9,2000,paper,Logic Circuits Based on or-Binary Decision Diagrams,Reginaldo Tavares; Michel Berkelaar,Session 2: Factorization and Decomposition,iwls2000.txt
+9,2000,paper,Logic Circuits Based on or-Binary Decision Diagrams,Reginaldo N Tavares; Michel R Berkelaar,Session 2: Factorization and Decomposition,iwls2000.txt
 9,2000,session,Session 3: Technology Mapping and FPGAs,Masahiro Fujita,,iwls2000.txt
 9,2000,paper,ACTion: Combining Logic Synthesis and Technology Mapping for MUX based FPGAs,Wolfgang Guenther; Rolf Drechsler,Session 3: Technology Mapping and FPGAs,iwls2000.txt
 9,2000,paper,A New Expansion of Symmetric Functions and Their Application to Non-Disjoint Functional Decompositions for LUT Type FPGAs,Tsutomu Sasao,Session 3: Technology Mapping and FPGAs,iwls2000.txt
@@ -28,8 +549,8 @@ iwls,year,kind,title,people,session,programme
 9,2000,paper,Streaming BDD Manipulation Algorithm,Shin-ichi Minato,Session 4: BDDs - I,iwls2000.txt
 9,2000,paper,Efficient Dynamic Minimization of Word-Level DDs based on Lower Bound Computation,Wolfgang Guenther; Rolf Drechsler; Stefan Hoereth,Session 4: BDDs - I,iwls2000.txt
 9,2000,paper,Minimization of Free BDDs using Evolutionary Techniques,Wolfgang Guenther,Session 4: BDDs - I,iwls2000.txt
-9,2000,session,Session 5: SAT and Equivalence Checking,Steven M. Nowick,,iwls2000.txt
-9,2000,paper,On-the-Fly Compression of Logical Circuits,Malay K. Ganai; Andreas Kuehlmann,Session 5: SAT and Equivalence Checking,iwls2000.txt
+9,2000,session,Session 5: SAT and Equivalence Checking,Steven M Nowick,,iwls2000.txt
+9,2000,paper,On-the-Fly Compression of Logical Circuits,Malay K Ganai; Andreas Kuehlmann,Session 5: SAT and Equivalence Checking,iwls2000.txt
 9,2000,paper,Improving SAT: Stack-Based Incremental Satisfiability,Joonyoung Kim; Jesse Whittemore; Karem A. Sakallah,Session 5: SAT and Equivalence Checking,iwls2000.txt
 9,2000,paper,Using SAT in Combinational Equivalence Checking,Evgueni I. Goldberg; Mukul R. Prasad; Robert K. Brayton,Session 5: SAT and Equivalence Checking,iwls2000.txt
 9,2000,session,Poster session 3: Power,,,iwls2000.txt
@@ -39,10 +560,10 @@ iwls,year,kind,title,people,session,programme
 9,2000,paper,Complexity Issues in Gate Duplication,Ankur Srivastava; Ryan Kastner; Majid Sarrafzadeh,Poster session 3: Power,iwls2000.txt
 9,2000,session,Session 6: Power,Soha Hassoun,,iwls2000.txt
 9,2000,paper,Low Power Optimization Technique for BDD Mapped Circuits,Per Lindgren; Mikael Kerttu; Mitchell A. Thornton,Session 6: Power,iwls2000.txt
-9,2000,paper,Minimizing Leakage Power in CMOS Circuits Operating in Stand-By Mode,Srinath R. Naidu; Michel Berkelaar,Session 6: Power,iwls2000.txt
+9,2000,paper,Minimizing Leakage Power in CMOS Circuits Operating in Stand-By Mode,Srinath R. Naidu; Michel R Berkelaar,Session 6: Power,iwls2000.txt
 9,2000,paper,On The Complexity Of Power Estimation Problems,Ana T. Freitas; Horacio C. Neto; Arlindo L. Oliveira,Session 6: Power,iwls2000.txt
 9,2000,session,Session 7: Novel Circuits,Luciano Lavagno,,iwls2000.txt
-9,2000,paper,Transformations for the Synthesis of Asynchronous Distributed Control,Michael Theobald; Steven M. Nowick,Session 7: Novel Circuits,iwls2000.txt
+9,2000,paper,Transformations for the Synthesis of Asynchronous Distributed Control,Michael Theobald; Steven M Nowick,Session 7: Novel Circuits,iwls2000.txt
 9,2000,paper,Synthesis and Simulation of Phased Logic Systems,Robert B. Reese; Cherrice Traver,Session 7: Novel Circuits,iwls2000.txt
 9,2000,paper,A Comparison of Logical Efficiency of Reversible and Conventional Gates,Pawel Kerntopf,Session 7: Novel Circuits,iwls2000.txt
 9,2000,session,Poster session 4: Logic,,,iwls2000.txt
@@ -50,14 +571,14 @@ iwls,year,kind,title,people,session,programme
 9,2000,paper,"Logic Synthesis of a 100MHz Quadrature Decoder using Natural Logic, a Cool Runner CPLD and Free EDA Software",Charles Moeller,Poster session 4: Logic,iwls2000.txt
 9,2000,paper,Using Reconfigurable Hardware to Automated Visual Inspection of Commercial Ham Samples,Miguel Ángel Vega Rodríguez; Juan Manuel Sánchez Pérez; Juan Antonio Gómez Pulido,Poster session 4: Logic,iwls2000.txt
 9,2000,paper,Multi-Level Logic Optimization Using Node Complementation,Kenshu Seto; Hiroaki Yoshida; Makoto Ikeda; Kunihiro Asada,Poster session 4: Logic,iwls2000.txt
-9,2000,paper,Improving the Accuracy of Statistical Delay Calculation,Etienne Jacobs; Michel Berkelaar,Poster session 4: Logic,iwls2000.txt
-9,2000,session,Session 8: Layout,Michel Berkelaar,,iwls2000.txt
+9,2000,paper,Improving the Accuracy of Statistical Delay Calculation,Etienne Jacobs; Michel R Berkelaar,Poster session 4: Logic,iwls2000.txt
+9,2000,session,Session 8: Layout,Michel R Berkelaar,,iwls2000.txt
 9,2000,paper,Regularity Driven Logic Synthesis,Thomas Kutzschebauch; Leon Stok,Session 8: Layout,iwls2000.txt
 9,2000,paper,Layout-driven Area Constrained Timing Optimization by Net Buffering,Rajeev Murgai,Session 8: Layout,iwls2000.txt
 9,2000,paper,A Stochastic Model for Interconnection Complexity based on Rent's Rule,Peter Verplaetse; Dirk Stroobandt; Jan Van Campenhout,Session 8: Layout,iwls2000.txt
 9,2000,session,Session 9: Delay,Leon Stok,,iwls2000.txt
 9,2000,paper,An Exact Gate Assignment Algorithm for Tree Circuits Under Rise and Fall Delays,Arlindo L. Oliveira; Rajeev Murgai,Session 9: Delay,iwls2000.txt
-9,2000,paper,Sources and Quantification of Delay Variations in a 250nm CMOS Digital Cell Library,Michel Berkelaar; Etienne Jacobs; Josep Maria Puig,Session 9: Delay,iwls2000.txt
+9,2000,paper,Sources and Quantification of Delay Variations in a 250nm CMOS Digital Cell Library,Michel R Berkelaar; Etienne Jacobs; Josep Maria Puig,Session 9: Delay,iwls2000.txt
 9,2000,session,Session 10: BDDs - II,Robert K. Brayton,,iwls2000.txt
 9,2000,paper,Representation of Multiple-Valued Functions with Mod-p Decision Diagrams,Harald Sack; Elena Dubrova; Christoph Meinel,Session 10: BDDs - II,iwls2000.txt
 9,2000,paper,WWW.BDD-PORTAL.ORG,Christoph Meinel; Arno Wagner,Session 10: BDDs - II,iwls2000.txt
@@ -81,8 +602,8 @@ iwls,year,kind,title,people,session,programme
 10,2001,paper,Pass Transistor Threshold Gates. Application to WOS Filters,M. J. Avedillo; J. M. Quintana; R. Jimenez-Naharro,Session 4: Design Experiences,iwls2001.txt
 10,2001,session,Session 5: Posters,,,iwls2001.txt
 10,2001,paper,Advances in BDD reduction using Parallel Genetic Algorithms,Umberto Souza da Costa; Anamaria Martins Moreira; David Boris Paul Deharbe,Session 5: Posters,iwls2001.txt
-10,2001,paper,Regularity and Symmetry as a Base for Efficient Realization of Reversible Logic Circuits,Marek Perkowski; Pawel Kerntopf; Andrzej Buller; Malgorzata Chrzanowska-Jeske; Alan Mishchenko; Xiaoyu Song; Anas Al-Rabadi; Lech Jozwiak; Alan Coppola; Bart Massey,Session 5: Posters,iwls2001.txt
-10,2001,paper,Delay Bound Determination for Timing Closure on CMOS Circuit,Nadine Azemard; M. Aline; Philippe Maurine; Daniel Auvergne,Session 5: Posters,iwls2001.txt
+10,2001,paper,Regularity and Symmetry as a Base for Efficient Realization of Reversible Logic Circuits,Marek Perkowski; Pawel Kerntopf; Andrzej Buller; Malgorzata Chrzanowska-Jeske; Alan Mishchenko; Xiaoyu Song; Anas Al-Rabadi; Lech Jozwiak; Alan J Coppola; Bart Massey,Session 5: Posters,iwls2001.txt
+10,2001,paper,Delay Bound Determination for Timing Closure on CMOS Circuit,Nadine Azemard-Crestani; M. Aline; Philippe Maurine; Daniel P Auvergne,Session 5: Posters,iwls2001.txt
 10,2001,paper,Reduction of Switching Noise in Low-Power CMOS Digital Circuits by Gate-level Optimization,A.J. Acosta; P. Parra; J. Juan; M. Valencia; R. Jiménez,Session 5: Posters,iwls2001.txt
 10,2001,paper,Solution of Parallel Language Equations for Logic Synthesis,Nina Yevtushenko; Tiziano Villa; Robert K. Brayton; Alex Petrenko; Alberto L. Sangiovanni-Vincentelli,Session 5: Posters,iwls2001.txt
 10,2001,paper,Synthesis of a Solution to the Yale Shooting Problem via Natural Logic With Implications for a General Solution to the Frame Problem,Charles Moeller,Session 5: Posters,iwls2001.txt
@@ -90,12 +611,12 @@ iwls,year,kind,title,people,session,programme
 10,2001,paper,Compatible Observability Don't Cares Revisited,Robert K. Brayton,Session 6: On Multi-Valued Logic & Don't Cares,iwls2001.txt
 10,2001,paper,An implicit method for multi-valued network encoding,Jie-Hong Roland Jiang; Yunjian Jiang; Robert K. Brayton,Session 6: On Multi-Valued Logic & Don't Cares,iwls2001.txt
 10,2001,paper,Minimization of Multiple-Valued Functions in Post Algebra,Elena Dubrova; Yunjian Jiang; Robert K. Brayton,Session 6: On Multi-Valued Logic & Don't Cares,iwls2001.txt
-10,2001,paper,MVSIS,Minxi Gao; Jie-Hong Roland Jiang; Yunjian Jiang; Yinghua Li; Subarna Sinha; Robert K. Brayton,Session 6: On Multi-Valued Logic & Don't Cares,iwls2001.txt
+10,2001,paper,MVSIS,Minxi Gao; Jie-Hong Roland Jiang; Yunjian Jiang; Yinghua Li; Subarnarekha Sinha; Robert K. Brayton,Session 6: On Multi-Valued Logic & Don't Cares,iwls2001.txt
 10,2001,panel,Panel: Synthesis for Nanotechnology/Nanoelectronics,Seth Copen Goldstein; Shalom Wind,Session 6: On Multi-Valued Logic & Don't Cares,iwls2001.txt
 10,2001,session,Session 7: SPFDs,,,iwls2001.txt
-10,2001,paper,Sequential SPFDs,Subarna Sinha; Andreas Kuehlmann; Robert K. Brayton,Session 7: SPFDs,iwls2001.txt
+10,2001,paper,Sequential SPFDs,Subarnarekha Sinha; Andreas Kuehlmann; Robert K. Brayton,Session 7: SPFDs,iwls2001.txt
 10,2001,paper,Theory and Algorithm for SPFD-Based Global Rewiring,Jason Cong; Wangning Long,Session 7: SPFDs,iwls2001.txt
-10,2001,paper,Improved Robust SPFD Computations,Subarna Sinha; Robert K. Brayton,Session 7: SPFDs,iwls2001.txt
+10,2001,paper,Improved Robust SPFD Computations,Subarnarekha Sinha; Robert K. Brayton,Session 7: SPFDs,iwls2001.txt
 10,2001,session,Session 8: Posters,,,iwls2001.txt
 10,2001,paper,Automatic Extraction of Behavior from Structure,Priya Raghavan; Jacob A. Abraham; Daniel G. Saab,Session 8: Posters,iwls2001.txt
 10,2001,paper,High Level Power Estimation based on a functional analysis for Embedded DSP Software,Johann Laurent; Nathalie Julien; Eric Senn; Eric Martin,Session 8: Posters,iwls2001.txt
@@ -115,7 +636,7 @@ iwls,year,kind,title,people,session,programme
 10,2001,session,Session 11: Posters,,,iwls2001.txt
 10,2001,paper,Logic-Timing Simulation using the Degradation Delay Model,J. Juan-Chico; M.J. Bellido; P. Ruiz-de-Clavijo; C.J. Jimenez; C. Baena; M. Valencia,Session 11: Posters,iwls2001.txt
 10,2001,paper,Symbolic Algebraic Multi-Terminal Binary Decision Diagrams with Applications to RTL Verification,Priyank Kalla; Zhihong Zeng; Maciej J. Ciesielski,Session 11: Posters,iwls2001.txt
-10,2001,paper,Efficient and Effective Redundancy Removal for Million-Gate Circuits,Michel Berkelaar; Koen van Eijk,Session 11: Posters,iwls2001.txt
+10,2001,paper,Efficient and Effective Redundancy Removal for Million-Gate Circuits,Michel R Berkelaar; C. A. J. van Eijk,Session 11: Posters,iwls2001.txt
 10,2001,paper,Multi-Valued Multi-Level Network Decomposition,Minxi Gao; Robert K. Brayton,Session 11: Posters,iwls2001.txt
 10,2001,paper,A Redesign Method Based on Evaluating Quantified Boolean Formulae,Masao Kubo; Masahiro Fujita,Session 11: Posters,iwls2001.txt
 10,2001,paper,Standard Cell Partition Size Variance and its Effect on Physical Design,Theodore W. Manikas; Gerald R. Kane,Session 11: Posters,iwls2001.txt
@@ -137,7 +658,7 @@ iwls,year,kind,title,people,session,programme
 11,2002,session,Session 1: Structured Logic Synthesis,Leon Stok,,iwls2002.txt
 11,2002,paper,Metrics for Structural Logic Synthesis,Prabhakar Kudva; Andrew J. Sullivan; W. Dougherty,Session 1: Structured Logic Synthesis,iwls2002.txt
 11,2002,paper,Regular Fabrics In Deep Sub-Micron Integrated-Circuit Design,Fan Mo; Robert K. Brayton,Session 1: Structured Logic Synthesis,iwls2002.txt
-11,2002,paper,Topologically Constrained Logic Synthesis,Subarna Sinha; Alan Mishchenko; Robert K. Brayton,Session 1: Structured Logic Synthesis,iwls2002.txt
+11,2002,paper,Topologically Constrained Logic Synthesis,Subarnarekha Sinha; Alan Mishchenko; Robert K. Brayton,Session 1: Structured Logic Synthesis,iwls2002.txt
 11,2002,session,Poster Session 1,,,iwls2002.txt
 11,2002,paper,Optical Realizations of Reversible Logic,Anas Al-Rabadi; Lee W. Casperson,Poster Session 1,iwls2002.txt
 11,2002,paper,Partitioning Effects on Estimated Wire Length for Mixed Macro and Standard Cell Placement,Theodore W. Manikas; Gerald R. Kane,Poster Session 1,iwls2002.txt
@@ -174,7 +695,7 @@ iwls,year,kind,title,people,session,programme
 11,2002,paper,Simplifying Constraint Solving in Random Simulation Generation,Jun Yuan; Ken Albin; Adnan Aziz; Carl Pixley,Poster Session 2,iwls2002.txt
 11,2002,paper,Synthesis of QDI Asynchronous Circuits from DTL-Style Petri-Net,Anh Vu Dinh Duc; Laurent Fesquet; Marc Renaudin,Poster Session 2,iwls2002.txt
 11,2002,paper,Logic Synthesis of Reversible Wave Cascades,Alan Mishchenko; Marek Perkowski,Poster Session 2,iwls2002.txt
-11,2002,session,"Session 4: Custom, PTL and Dynamic Circuits",Michel Berkelaar,,iwls2002.txt
+11,2002,session,"Session 4: Custom, PTL and Dynamic Circuits",Michel R Berkelaar,,iwls2002.txt
 11,2002,paper,Timing Analysis for Full-Custom Circuits Using Symbolic DC Formulations,Hui-Yuan Song; R. Iris Bahar; Joel Grodstein,"Session 4: Custom, PTL and Dynamic Circuits",iwls2002.txt
 11,2002,paper,Efficient Layout Synthesis Algorithm for PassTransistor Logic Circuits,Rupesh S. Shelar; Sachin S. Sapatnekar,"Session 4: Custom, PTL and Dynamic Circuits",iwls2002.txt
 11,2002,paper,A Constructive Matching Algorithm for Library-Based Domino Technology Mapping,Xinning Wang; Prashant Sawkar; Barbara Chappell,"Session 4: Custom, PTL and Dynamic Circuits",iwls2002.txt
@@ -206,7 +727,7 @@ iwls,year,kind,title,people,session,programme
 11,2002,paper,Implicit Test of Regularity for Not Completely Specified Boolean Functions,Anna Bernasconi; Valentina Ciriani; Fabrizio Luccio; Linda Pagli,Session 7: Don't Cares and Logic Optimization,iwls2002.txt
 11,2002,session,Poster Session 4,,,iwls2002.txt
 11,2002,paper,A Method for Synthesizing Boolean Constraints,Jun Yuan; Kurt Shultz; John Havlicek; Ken Albin; Adnan Aziz,Poster Session 4,iwls2002.txt
-11,2002,paper,Resynthesis and Peephole Transformations for the Optimization of Large-Scale Asynchronous Systems,Tiberiu Chelcea; Steven M. Nowick,Poster Session 4,iwls2002.txt
+11,2002,paper,Resynthesis and Peephole Transformations for the Optimization of Large-Scale Asynchronous Systems,Tiberiu Chelcea; Steven M Nowick,Poster Session 4,iwls2002.txt
 11,2002,paper,Comparing Transistor-Level Implementations of 4-Input Logic Functions,Felipe R. Schneider; Vinicius P. Correia; Renato Perez Ribas; Andre Inacio Reis,Poster Session 4,iwls2002.txt
 11,2002,paper,Net Buffering In The Presence Of Multiple Timing Views,Rajeev Murgai,Poster Session 4,iwls2002.txt
 11,2002,session,Session 8: SAT and BDD's,Karem A. Sakallah,,iwls2002.txt
@@ -222,12 +743,12 @@ iwls,year,kind,title,people,session,programme
 11,2002,paper,Optimized Power-Delay Curve Generation for Standard Cell ICs,Miodrag Vujkovic; Carl Sechen,Session 10: Power Issues,iwls2002.txt
 11,2002,paper,Runtime Mechanisms for Leakage Current Reduction in CMOS VLSI Circuits,Afshin Abdollahi; Farzan Fallah; Massoud Pedram,Session 10: Power Issues,iwls2002.txt
 12,2003,session,Layout-Aware Synthesis,Victor N. Kravets,,iwls2003.txt
-12,2003,paper,Layout Driven Synthesis of Data Path Circuits using Arithmetic Reasoning,Ingmar Neumann; Dominik Stoffel; Michel Berkelaar; Wolfgang Kunz,Layout-Aware Synthesis,iwls2003.txt
+12,2003,paper,Layout Driven Synthesis of Data Path Circuits using Arithmetic Reasoning,Ingmar Neumann; Dominik Stoffel; Michel R Berkelaar; Wolfgang Kunz,Layout-Aware Synthesis,iwls2003.txt
 12,2003,paper,Checkerboard: A Regular Structure and Its Synthesis,Fan Mo; Robert K. Brayton,Layout-Aware Synthesis,iwls2003.txt
 12,2003,paper,A Fast Kernel Placement Algorithm for Placement-Aware Logic Synthesis,Satrajit Chatterjee; Robert K. Brayton,Layout-Aware Synthesis,iwls2003.txt
 12,2003,session,Poster Session 1,,,iwls2003.txt
 12,2003,paper,Roth-Karp Decomposition Combining Functional and Structural Techniques,Andres Martinelli; Rene Krenz; Elena Dubrova,Poster Session 1,iwls2003.txt
-12,2003,paper,Metric Definition for Circuit Speed Optimization,X. Michel; A. Verle; Philippe Maurine; Nadine Azemard; Daniel Auvergne,Poster Session 1,iwls2003.txt
+12,2003,paper,Metric Definition for Circuit Speed Optimization,X. Michel; A. Verle; Philippe Maurine; Nadine Azemard-Crestani; Daniel P Auvergne,Poster Session 1,iwls2003.txt
 12,2003,paper,Synthesis of a Single-Dual-Single Wrapper for a Generalized Synchronous Variable Computation Time Arithmetic Unit,E. Kim; Hiroshi Saito; J. Lee; D. Lee; Hiroshi Nakamura; Takashi Nanya,Poster Session 1,iwls2003.txt
 12,2003,paper,Recursive Multi-level Circuit Clustering for Minimum Delay,M. Dehkordi; Stephen D. Brown,Poster Session 1,iwls2003.txt
 12,2003,paper,Power-Aware Issue Queue Design for Speculative Instructions,Tali Moreshet; R. Iris Bahar,Poster Session 1,iwls2003.txt
@@ -283,12 +804,12 @@ iwls,year,kind,title,people,session,programme
 12,2003,session,Focus Group Presentations,Etienne Jacobs,,iwls2003.txt
 12,2003,talk,Looking Back at the IWLS 1997 Focus Groups,Leon Stok,Focus Group Presentations,iwls2003.txt
 12,2003,talk,Benchmark Activity Presentation,Prabhakar Kudva; Igor L. Markov,Focus Group Presentations,iwls2003.txt
-12,2003,session,New Ideas in Synthesis,Michel Berkelaar,,iwls2003.txt
+12,2003,session,New Ideas in Synthesis,Michel R Berkelaar,,iwls2003.txt
 12,2003,paper,An Information Theoretic Approach to Logic Evaluation,Yunjian Jiang; Robert K. Brayton,New Ideas in Synthesis,iwls2003.txt
 12,2003,paper,On Sub-optimality and Scalability of Logic Synthesis Tools,Igor L. Markov; Jarrod A. Roy,New Ideas in Synthesis,iwls2003.txt
-12,2003,paper,Logic Styles for High Performance and Low Power,D. Samanta; A. Pal,New Ideas in Synthesis,iwls2003.txt
+12,2003,paper,Logic Styles for High Performance and Low Power,D. Samanta; Ajit Pal,New Ideas in Synthesis,iwls2003.txt
 12,2003,paper,Dynamic Fault-Tolerance Management in Failure-Prone and Battery-Powered Systems,P. Stanley-Marbell; Diana Marculescu,New Ideas in Synthesis,iwls2003.txt
-13,2004,session,Power and Area Driven Logic Synthesis,Michel Berkelaar,,iwls2004.txt
+13,2004,session,Power and Area Driven Logic Synthesis,Michel R Berkelaar,,iwls2004.txt
 13,2004,paper,Accurate Keeper Sizing using ADD-based Models of Subthreshold Leakage,Saswat Bohidar; Kundan Nepal; R. Iris Bahar,Power and Area Driven Logic Synthesis,iwls2004.txt
 13,2004,paper,Topology Dependent Synthesis for Reduced Leakage,Prabhakar Kudva; Leon Sigal; Hans Jacobson,Power and Area Driven Logic Synthesis,iwls2004.txt
 13,2004,paper,Heuristics for Area Minimization in LUT-Based FPGA Technology Mapping,Valavan Manohararajah; Stephen D. Brown; Zvonko G. Vranesic,Power and Area Driven Logic Synthesis,iwls2004.txt
@@ -301,7 +822,7 @@ iwls,year,kind,title,people,session,programme
 13,2004,paper,Enhanced Multi-Level Clustering for Combinational Circuits,Wei-Zhi Ye; Tzong-Shing Liu; Ting-Chi Wang,Poster Session 1,iwls2004.txt
 13,2004,paper,Design of an Application-Specific PLD Architecture,Jae-Jin Lee; Gi-Yong Song,Poster Session 1,iwls2004.txt
 13,2004,paper,Modeling and Synthesis of Multi-rail Multi-protocol QDI Circuits,Vivian Bregier; Bertrand Folco; Laurent Fesquet; Marc Renaudin,Poster Session 1,iwls2004.txt
-13,2004,paper,Automatic Layout Synthesis Based Performance Optimization,Alexis Landrault; Nadine Azemard; Philippe Maurine; Michael Robert; Daniel Auvergne,Poster Session 1,iwls2004.txt
+13,2004,paper,Automatic Layout Synthesis Based Performance Optimization,Alexis Landrault; Nadine Azemard-Crestani; Philippe Maurine; Michael Robert; Daniel P Auvergne,Poster Session 1,iwls2004.txt
 13,2004,paper,Fault Localization in Reversible Circuits Is Easier than for Classical Circuits,Kavitha Ramasamy; Radhika Tagare; Edward Perkins; Marek Perkowski,Poster Session 1,iwls2004.txt
 13,2004,paper,Clockless Implementation Structure and Methodology for DSM Implementation,Yinghua Li; Alex Kondratyev; Robert K. Brayton,Poster Session 1,iwls2004.txt
 13,2004,paper,Addressing the Effects of Reconvergence on Placement-Coupled Logic Replication,Milos Hrkic; John Lillis,Poster Session 1,iwls2004.txt
@@ -359,7 +880,7 @@ iwls,year,kind,title,people,session,programme
 13,2004,session,Advances in Logic Synthesis,Elena Dubrova,,iwls2004.txt
 13,2004,paper,Fast Computation of Generalized Symmetries in Boolean Functions,Jin S. Zhang; Malgorzata Chrzanowska-Jeske; Alan Mishchenko; Jerry R. Burch,Advances in Logic Synthesis,iwls2004.txt
 13,2004,paper,Optimization Methods in Look-Up Table Rings,Tsutomu Sasao; Masaki Kusano; Munehiro Matsuura,Advances in Logic Synthesis,iwls2004.txt
-13,2004,paper,Comparing Two Rewiring Models,Subarna Sinha; Xinning Wang; Robert K. Brayton,Advances in Logic Synthesis,iwls2004.txt
+13,2004,paper,Comparing Two Rewiring Models,Subarnarekha Sinha; Xinning Wang; Robert K. Brayton,Advances in Logic Synthesis,iwls2004.txt
 13,2004,paper,Timing Analysis of Cyclic Combinational Circuits,Marc D. Riedel; Jehoshua Bruck,Advances in Logic Synthesis,iwls2004.txt
 13,2004,paper,On Breakable Cyclic Definitions,Jie-Hong Roland Jiang; Alan Mishchenko; Robert K. Brayton,Advances in Logic Synthesis,iwls2004.txt
 13,2004,session,Emerging Topics in Synthesis,Stephen A. Edwards,,iwls2004.txt
@@ -394,12 +915,12 @@ iwls,year,kind,title,people,session,programme
 14,2005,paper,Robust Synthesis of Asynchronous Burst-Mode Machines,Gennette Gill; Montek Singh,Poster Session 1,iwls2005.txt
 14,2005,session,Logic Synthesis,Sunil P. Khatri,,iwls2005.txt
 14,2005,paper,Synthesis Methodology for Built-In At-Speed Testing,Yinghua Li; Alex Kondratyev; Robert K. Brayton,Logic Synthesis,iwls2005.txt
-14,2005,paper,Don't-care Computation Using k-clause Approximation,K. McMillan,Logic Synthesis,iwls2005.txt
-14,2005,paper,Simulation and Satisfiability in Logic Synthesis,Jin S. Zhang; Subarna Sinha; Alan Mishchenko; Robert K. Brayton; Malgorzata Chrzanowska-Jeske,Logic Synthesis,iwls2005.txt
+14,2005,paper,Don't-care Computation Using k-clause Approximation,K. L. McMillan,Logic Synthesis,iwls2005.txt
+14,2005,paper,Simulation and Satisfiability in Logic Synthesis,Jin S. Zhang; Subarnarekha Sinha; Alan Mishchenko; Robert K. Brayton; Malgorzata Chrzanowska-Jeske,Logic Synthesis,iwls2005.txt
 14,2005,paper,How Hard is Two-Level Logic Minimization: An Addendum to Garey & Johnson,C. Umans; Tiziano Villa; Alberto L. Sangiovanni-Vincentelli,Logic Synthesis,iwls2005.txt
 14,2005,paper,"Integrating Logic Synthesis, Technology Mapping, and Retiming",Alan Mishchenko; Satrajit Chatterjee; Jie-Hong Roland Jiang; Robert K. Brayton,Logic Synthesis,iwls2005.txt
 14,2005,session,"Power, Reliability and Fault Tolerance",Diana Marculescu,,iwls2005.txt
-14,2005,paper,A Code Placement Technique for Improving the Performance of Processors with Defective Caches,T. Ishihara; Farzan Fallah,"Power, Reliability and Fault Tolerance",iwls2005.txt
+14,2005,paper,A Code Placement Technique for Improving the Performance of Processors with Defective Caches,Tohru Ishihara; Farzan Fallah,"Power, Reliability and Fault Tolerance",iwls2005.txt
 14,2005,paper,Kauffman Networks: From Nature to Electronics,Elena Dubrova; Maxim Teslenko,"Power, Reliability and Fault Tolerance",iwls2005.txt
 14,2005,paper,Techniques for Fault Reduction in Out-of-Order Microprocessors,B. Gojman; V. Stojanovic; R. Iris Bahar; Richard Weiss,"Power, Reliability and Fault Tolerance",iwls2005.txt
 14,2005,session,IWLS Benchmark Effort,Christoph Albrecht,,iwls2005.txt
@@ -415,7 +936,7 @@ iwls,year,kind,title,people,session,programme
 14,2005,paper,An Improved Approach for Alternative Wires Identification,Y.-C. Chen; Chun-Yao Wang,Poster Session 2,iwls2005.txt
 14,2005,paper,Exact Lower Bound for the Number of Switches in Series to Implement a Combinational Logic Cell,Felipe R. Schneider; Renato Perez Ribas; Sachin S. Sapatnekar; Andre Inacio Reis,Poster Session 2,iwls2005.txt
 14,2005,paper,Predictive Reachability Using a Sample-based Approach,Debashis Sahoo; Jawahar Jain; Subramanian Iyer; David L. Dill; E. Allen Emerson,Poster Session 2,iwls2005.txt
-14,2005,paper,Optimization Protocol Based on Low Power Metrics,A. Verle; Alexis Landrault; Philippe Maurine; Nadine Azemard,Poster Session 2,iwls2005.txt
+14,2005,paper,Optimization Protocol Based on Low Power Metrics,A. Verle; Alexis Landrault; Philippe Maurine; Nadine Azemard-Crestani,Poster Session 2,iwls2005.txt
 14,2005,paper,GUIDO: Hybrid Verification Through Distance-Guided Simulation,S. Shyam; Valeria Bertacco,Poster Session 2,iwls2005.txt
 14,2005,paper,Efficient Stochastic Pruning for Variability-Driven Dual-Vth Leakage Optimization,Azadeh Davoodi; Ankur Srivastava,Poster Session 2,iwls2005.txt
 14,2005,paper,Boolean Operations on Decomposed Functions,Stephen Plaza; Valeria Bertacco,Poster Session 2,iwls2005.txt
@@ -449,7 +970,7 @@ iwls,year,kind,title,people,session,programme
 14,2005,paper,Gate Sizing Using Incremental Parameterized Statistical Timing Analysis,Matthew Guthaus; N. Venkateswaran; C. Visweswariah; V. Zolotov,Physical Design and Timing Analysis,iwls2005.txt
 14,2005,paper,Computing Clock Skew Schedules Under Normal Process Variation,Aaron P. Hurst; Robert K. Brayton,Physical Design and Timing Analysis,iwls2005.txt
 14,2005,paper,Variability Driven Buffer Insertion Considering Correlations,Azadeh Davoodi; Ankur Srivastava,Physical Design and Timing Analysis,iwls2005.txt
-15,2006,session,Synthesis,Michel Berkelaar,,iwls2006.txt
+15,2006,session,Synthesis,Michel R Berkelaar,,iwls2006.txt
 15,2006,paper,Factor Cuts,Satrajit Chatterjee; Alan Mishchenko; Robert K. Brayton,Synthesis,iwls2006.txt
 15,2006,paper,Integrated Logic Synthesis Using Simulated Annealing,Petra Farm; Elena Dubrova; Andreas Kuehlmann,Synthesis,iwls2006.txt
 15,2006,paper,Scalable Logic Synthesis using a Simple Circuit Structure,Alan Mishchenko; Robert K. Brayton,Synthesis,iwls2006.txt
@@ -537,18 +1058,18 @@ iwls,year,kind,title,people,session,programme
 16,2007,paper,The Synthesis of Stochastic Logic for Nanoscale Computation,Weikang Qian; John Backes; Marc D. Riedel,Synthesis for Reliable and Not So Reliable Circuits,iwls2007.txt
 16,2007,paper,Probabilistic Decision Diagrams for Exact Probabilistic Analysis,Afshin Abdollahi,Synthesis for Reliable and Not So Reliable Circuits,iwls2007.txt
 16,2007,paper,Enhancing Design Robustness With Reliability-Aware Resynthesis and Logic Simulation,Smita Krishnaswamy; Stephen Plaza; Igor L. Markov; John P. Hayes,Synthesis for Reliable and Not So Reliable Circuits,iwls2007.txt
-16,2007,paper,Optimization for Timing-Robust Asynchronous Circuits Based on Eager Evaluation,Cheoljoo Jeong; Steven M. Nowick,Synthesis for Reliable and Not So Reliable Circuits,iwls2007.txt
+16,2007,paper,Optimization for Timing-Robust Asynchronous Circuits Based on Eager Evaluation,Cheoljoo Jeong; Steven M Nowick,Synthesis for Reliable and Not So Reliable Circuits,iwls2007.txt
 16,2007,session,Poster Session II,,,iwls2007.txt
 16,2007,paper,Interdependency Study of Process and Design Parameter Scaling for Power Optimization of Nano-CMOS Circuits Under Process Variation,Saraju Mohanty; Elias Kougianos; Dhruva Ghai; Priyadarsan Patra,Poster Session II,iwls2007.txt
 16,2007,paper,Escaping Local Minima in Logic Synthesis,Evgueni I. Goldberg,Poster Session II,iwls2007.txt
-16,2007,paper,A Non-ILP Based Threshold Logic Synthesis Methodology,Tejaswi Gowda; Sarma Vrudhula; Goran Konjevod,Poster Session II,iwls2007.txt
+16,2007,paper,A Non-ILP Based Threshold Logic Synthesis Methodology,Tejaswi Gowda; S.B.K. Vrudhula; Goran Konjevod,Poster Session II,iwls2007.txt
 16,2007,paper,Benchmarking Method and Designs Targeting Logic Synthesis for FPGAs,Joachim Pistorius; Mike Hutton; Alan Mishchenko; Robert K. Brayton,Poster Session II,iwls2007.txt
 16,2007,paper,"Design, Synthesis and Evaluation of Heterogeneous FPGA With Mixed LUTs and Macro-Gates",Yu Hu; Satyaki Das; Lei He,Poster Session II,iwls2007.txt
 16,2007,paper,New Full Adder Cells for Sub-threshold Operations,Sreehari Veeramachaneni; Mayank Agarwal; Siddartha K; Rajashekhar Reddy M; Sri Harish Reddy M; Srinivas Mandalika,Poster Session II,iwls2007.txt
 16,2007,paper,Multiplexer Optimization for High-Level Synthesis of Static Single Assignment Form Programs,Philip Brisk; Majid Sarrafzadeh,Poster Session II,iwls2007.txt
 16,2007,paper,"A Hardware Approach for Approximate, Efficient Logarithm and Antilogarithm Computations",Suganth Paul; Nikhil Jayakumar; Sunil P. Khatri,Poster Session II,iwls2007.txt
 16,2007,paper,A Robust Window-based Multi-node Minimization Technique using Boolean Relations,Jeff Cobb; Kanupriya Gulati; Sunil P. Khatri,Poster Session II,iwls2007.txt
-16,2007,paper,A Simple Approach to Partition a Set of Logic Input Variables,Reginaldo Tavares; Ricardo Reis,Poster Session II,iwls2007.txt
+16,2007,paper,A Simple Approach to Partition a Set of Logic Input Variables,Reginaldo N Tavares; Ricardo Reis,Poster Session II,iwls2007.txt
 16,2007,session,Verification Advances,Christian Stangier,,iwls2007.txt
 16,2007,paper,Symmetry Detection for Large Multi-output Functions,Donald Chai; Andreas Kuehlmann,Verification Advances,iwls2007.txt
 16,2007,paper,Automated Extraction of Inductive Invariants to Aid Model Checking,Michael L. Case; Alan Mishchenko; Robert K. Brayton,Verification Advances,iwls2007.txt
@@ -682,7 +1203,7 @@ iwls,year,kind,title,people,session,programme
 19,2010,paper,Reduction of Interpolants for Logic Synthesis,John Backes; Marc D. Riedel,Session 1 - Logic Synthesis Optimizations,iwls2010.txt
 19,2010,paper,An Approach for Dynamic Selection of Synthesis Transformations based on Markov Decision Processes,Tobias Welp; Andreas Kuehlmann,Session 1 - Logic Synthesis Optimizations,iwls2010.txt
 19,2010,paper,It Is Better to Run Iterative Resynthesis on Parts of the Circuit,Petr Fišer; Jan Schmidt,Session 1 - Logic Synthesis Optimizations,iwls2010.txt
-19,2010,session,"Session 2 - Reliability, Variability and Emerging Technologies",Steven M. Nowick,,iwls2010.txt
+19,2010,session,"Session 2 - Reliability, Variability and Emerging Technologies",Steven M Nowick,,iwls2010.txt
 19,2010,paper,Application-Aware Diagnosis of Runtime Hardware Faults,Andrea Pellegrini; Valeria Bertacco,"Session 2 - Reliability, Variability and Emerging Technologies",iwls2010.txt
 19,2010,paper,Circuit Level Dynamic Behavior Analysis through Timed Ternary Decision Diagram,Lu Wan; Deming Chen,"Session 2 - Reliability, Variability and Emerging Technologies",iwls2010.txt
 19,2010,paper,SyReC: A Programming Language for Synthesis of Reversible Circuits,Robert Wille; Sebastian Offermann; Rolf Drechsler,"Session 2 - Reliability, Variability and Emerging Technologies",iwls2010.txt
@@ -707,7 +1228,7 @@ iwls,year,kind,title,people,session,programme
 19,2010,invited,Approaches for the Design of Reliable Systems and their Associated Power Costs,Steven Burns,Special Session I - Design for Reliability,iwls2010.txt
 19,2010,invited,Computing with Stochastic Processors: Revisiting the Correctness Contract Between Software and Hardware,Rakesh Kumar,Special Session I - Design for Reliability,iwls2010.txt
 19,2010,session,Session 4 - Synthesis and Design Flow,Dirk Stroobandt,,iwls2010.txt
-19,2010,paper,A Delay-Insensitive Bus-Invert Encoding Scheme,Melinda Agyekum; Steven M. Nowick,Session 4 - Synthesis and Design Flow,iwls2010.txt
+19,2010,paper,A Delay-Insensitive Bus-Invert Encoding Scheme,Melinda Agyekum; Steven M Nowick,Session 4 - Synthesis and Design Flow,iwls2010.txt
 19,2010,paper,SPIRE: A Retiming-based Global Physical-Synthesis Transformation System,David A. Papa; Smita Krishnaswamy; Igor L. Markov,Session 4 - Synthesis and Design Flow,iwls2010.txt
 19,2010,paper,Generating Efficient Libraries for Use in FPGA Resynthesis Algorithms,Andrew Kennings; Alan Mishchenko; Kristofer Vorwerk; Val Pevzner; Arun Kundu,Session 4 - Synthesis and Design Flow,iwls2010.txt
 19,2010,session,Special Session II - Structured ASICs,Philip Brisk,,iwls2010.txt
@@ -721,7 +1242,7 @@ iwls,year,kind,title,people,session,programme
 19,2010,session,Invited Talk II,Philip Brisk,,iwls2010.txt
 19,2010,invited,Logic on a Biological Substrate - Reverse Engineering the Brain,Lou Scheffer,Invited Talk II,iwls2010.txt
 19,2010,session,Session 6 - Tackling Design Challenges,Marc D. Riedel,,iwls2010.txt
-19,2010,paper,Practical Completion Detection for 2-of-N Delay-Insensitive Codes,Marco Cannizzaro; Weiwei Jiang; Steven M. Nowick,Session 6 - Tackling Design Challenges,iwls2010.txt
+19,2010,paper,Practical Completion Detection for 2-of-N Delay-Insensitive Codes,Marco Cannizzaro; Weiwei Jiang; Steven M Nowick,Session 6 - Tackling Design Challenges,iwls2010.txt
 19,2010,paper,An NLFSR Re-Synthesis Algorithm for Delay Optimization,Jean-Michel Chabloz; Shohreh Sharif; Elena Dubrova,Session 6 - Tackling Design Challenges,iwls2010.txt
 19,2010,paper,Improved Synthesis of Compressor Trees on FPGAs by a Hybrid and Systematic Design Approach,Hadi Parandeh-Afshar; Arkosnato Neogy; Philip Brisk; Paolo Ienne,Session 6 - Tackling Design Challenges,iwls2010.txt
 19,2010,session,Session 7 - Boolean Functions and Cubes,Alan Mishchenko,,iwls2010.txt
@@ -855,7 +1376,7 @@ iwls,year,kind,title,people,session,programme
 23,2014,paper,On the Average Number of Variables to Represent Incompletely Specified Index Generation Functions,Tsutomu Sasao,Session 1 - Logic Representation and Optimization,iwls2014.txt
 23,2014,session,Session 2 - High-Level Synthesis and Arithmetic,Robert K. Brayton,,iwls2014.txt
 23,2014,paper,Efficient Static Performance Analysis of Acyclic Asynchronous Pipelines,Yi-Hsiang Lai; Chi-Chuan Chuang; Jie-Hong Roland Jiang,Session 2 - High-Level Synthesis and Arithmetic,iwls2014.txt
-23,2014,paper,On the Multiplierless Design of Correctly Rounded Multiple Constant Divisions,Levent Aksoy; Paulo Flores; José Monteiro,Session 2 - High-Level Synthesis and Arithmetic,iwls2014.txt
+23,2014,paper,On the Multiplierless Design of Correctly Rounded Multiple Constant Divisions,Levent Aksoy; Paulo F Flores; José Monteiro,Session 2 - High-Level Synthesis and Arithmetic,iwls2014.txt
 23,2014,paper,Data Reuse Buffer Synthesis for Nonrectangular Domains,Wim Meeus; Dirk Stroobandt,Session 2 - High-Level Synthesis and Arithmetic,iwls2014.txt
 23,2014,session,Keynote I,Shobha Vasudevan,,iwls2014.txt
 23,2014,keynote,SAT Modulo Monotonic Theories,Alan J. Hu,Keynote I,iwls2014.txt
@@ -1048,7 +1569,7 @@ iwls,year,kind,title,people,session,programme
 28,2019,paper,Improving Logic Optimization in Sequential circuits using Majority-inverter Graphs,Walter Lau Neto; Xifan Tang; Max Austin; Luca Gaetano Amaru; Pierre-Emmanuel Gaillardon,Session 4: Advances in Majority and Threshold Logic Synthesis,iwls2019.txt
 28,2019,session,Session 5: Circuit and Design Considerations in Synthesis,,,iwls2019.txt
 28,2019,paper,Automated Timing Constraint Generation for Pulse Gate Circuits,David McCarthy; Merritt Miller; Forrest Brewer,Session 5: Circuit and Design Considerations in Synthesis,iwls2019.txt
-28,2019,paper,Automatic Conversion from Flip-flop to 3-phase Latch-based Designs,Huimei Cheng; Yichen Gu; Peter Beerel,Session 5: Circuit and Design Considerations in Synthesis,iwls2019.txt
+28,2019,paper,Automatic Conversion from Flip-flop to 3-phase Latch-based Designs,Huimei Cheng; Yichen Gu; Peter A Beerel,Session 5: Circuit and Design Considerations in Synthesis,iwls2019.txt
 28,2019,keynote,"Algebra, Proofs and Multipliers",Armin Biere,Session 5: Circuit and Design Considerations in Synthesis,iwls2019.txt
 28,2019,session,Session 6: More Multipliers!,,,iwls2019.txt
 28,2019,paper,GenMul: Generating Architecturally Complex Multipliers to Challenge Formal Verification Tools,Alireza Mahzoon; Daniel Grosse; Rolf Drechsler,Session 6: More Multipliers!,iwls2019.txt
@@ -1060,34 +1581,37 @@ iwls,year,kind,title,people,session,programme
 29,2020,keynote,Accelerator Synthesis for Agile Hardware Specialization: A New Dawn,Zhiru Zhang,Keynote 1,iwls2020.txt
 29,2020,session,"Session 1: To SAT solve, or not to SAT solve",Vinicius Callegaro,,iwls2020.txt
 29,2020,paper,Determining the Multiplicative Complexity of Boolean Functions using SAT,Mathias Soeken,"Session 1: To SAT solve, or not to SAT solve",iwls2020.txt
-29,2020,paper,SAT-based Exact Physical Design for Field-coupled Nanocomputing Technologies,Marcel Walter,"Session 1: To SAT solve, or not to SAT solve",iwls2020.txt
-29,2020,paper,Simulation-Guided Boolean Resubstitution,Siang-Yun Lee,"Session 1: To SAT solve, or not to SAT solve",iwls2020.txt
+29,2020,paper,SAT-based Exact Physical Design for Field-coupled Nanocomputing Technologies,Marcel Walter; Winston Haaswijk; Robert Wille; Frank Sill Torres; Rolf Drechsler,"Session 1: To SAT solve, or not to SAT solve",iwls2020.txt
+29,2020,paper,Simulation-Guided Boolean Resubstitution,Siang-Yun Lee; Heinz Riener; Alan Mishchenko; Robert K. Brayton; Giovanni De Micheli,"Session 1: To SAT solve, or not to SAT solve",iwls2020.txt
 29,2020,session,Programming Contest Session,Gai Liu,,iwls2020.txt
 29,2020,talk,Programming Contest: Machine Learning + Logic Synthesis,Alan Mishchenko; Satrajit Chatterjee; Gai Liu,Programming Contest Session,iwls2020.txt
 29,2020,session,Special Session: The Challenges of Automating the Design Flow of Superconducting Electronic Circuits,Tsung-Yi Ho,,iwls2020.txt
+29,2020,invited,The Challenges of Automating the Design Flow of Superconducting Electronic Circuits,Jamil Kawa,Special Session: The Challenges of Automating the Design Flow of Superconducting Electronic Circuits,iwls2020.txt
+29,2020,invited,AQFP Superconducting-based Deep Learning Acceleration,Yanzhi Wang,Special Session: The Challenges of Automating the Design Flow of Superconducting Electronic Circuits,iwls2020.txt
+29,2020,invited,Energy-Efficient Superconductor Digital Circuit Technology for High-Performance Computing,Nobuyuki Yoshikawa,Special Session: The Challenges of Automating the Design Flow of Superconducting Electronic Circuits,iwls2020.txt
 29,2020,session,Keynote 2,Luca Gaetano Amaru,,iwls2020.txt
 29,2020,keynote,Recent Topics and Future Perspectives on BDD/ZDD-Based Discrete Structure Manipulation,Shin-ichi Minato,Keynote 2,iwls2020.txt
 29,2020,session,Session 2: Approximate synthesis and fault equivalence identification,Jie-Hong Roland Jiang,,iwls2020.txt
-29,2020,paper,A Low-Cost FSM-based Bit-Stream Generator for Low-Discrepancy Stochastic Computing,Sina Asadi,Session 2: Approximate synthesis and fault equivalence identification,iwls2020.txt
-29,2020,paper,Exploring Target Function Approximation for Stochastic Circuit Minimization,Chen Wang,Session 2: Approximate synthesis and fault equivalence identification,iwls2020.txt
-29,2020,paper,SAT-Based Sequential Fault Equivalence Identification in Functional Safety Verification,Ai Quoc Dao,Session 2: Approximate synthesis and fault equivalence identification,iwls2020.txt
+29,2020,paper,A Low-Cost FSM-based Bit-Stream Generator for Low-Discrepancy Stochastic Computing,Sina Asadi; M. Hassan Najafi,Session 2: Approximate synthesis and fault equivalence identification,iwls2020.txt
+29,2020,paper,Exploring Target Function Approximation for Stochastic Circuit Minimization,Chen Wang; Weihua Xiao; John P. Hayes; Weikang Qian,Session 2: Approximate synthesis and fault equivalence identification,iwls2020.txt
+29,2020,paper,SAT-Based Sequential Fault Equivalence Identification in Functional Safety Verification,Ai Quoc Dao; Mark Po-Hung Lin; Alan Mishchenko,Session 2: Approximate synthesis and fault equivalence identification,iwls2020.txt
 29,2020,session,Session 3: Optimize your functions: new heuristic and exact methods,Alan Mishchenko,,iwls2020.txt
-29,2020,paper,Auto-tuning framework for BDD packages,Yukio Miyasaka,Session 3: Optimize your functions: new heuristic and exact methods,iwls2020.txt
+29,2020,paper,Auto-tuning framework for BDD packages,Yukio Miyasaka; Masahiro Fujita,Session 3: Optimize your functions: new heuristic and exact methods,iwls2020.txt
 29,2020,paper,Practical Multi-armed Bandits in Boolean Optimization,Cunxi Yu,Session 3: Optimize your functions: new heuristic and exact methods,iwls2020.txt
 29,2020,paper,Reduction Methods of Variables for Large-Scale Classification Functions,Tsutomu Sasao,Session 3: Optimize your functions: new heuristic and exact methods,iwls2020.txt
 29,2020,session,Session 4: Compress and secure your data: Synthesis can help,Zhufei Chu,,iwls2020.txt
-29,2020,paper,Design Optimization for Faster Fp256 Elliptic Curve Cryptography,Kento Ikeda,Session 4: Compress and secure your data: Synthesis can help,iwls2020.txt
-29,2020,paper,Lossless compression via two-level logic minimization: a case study using Chess endgame data,Dave Gomboc,Session 4: Compress and secure your data: Synthesis can help,iwls2020.txt
+29,2020,paper,Design Optimization for Faster Fp256 Elliptic Curve Cryptography,Kento Ikeda; Makoto Ikeda,Session 4: Compress and secure your data: Synthesis can help,iwls2020.txt
+29,2020,paper,Lossless compression via two-level logic minimization: a case study using Chess endgame data,Dave Gomboc; Christian R. Shelton,Session 4: Compress and secure your data: Synthesis can help,iwls2020.txt
 29,2020,session,Keynote 3,Pierre-Emmanuel Gaillardon,,iwls2020.txt
 29,2020,keynote,Logic Synthesis for optimizing the performance of SW-based Homomorphic calculations,Olivier Heron,Keynote 3,iwls2020.txt
 29,2020,session,Session 5: XORs are fun!,Petr Fišer,,iwls2020.txt
-29,2020,paper,Symbolic Uniform Sampling with XOR Circuits,Yen-Ting Lin,Session 5: XORs are fun!,iwls2020.txt
-29,2020,paper,Three-Input Gates for Logic Synthesis,Dewmini Sudara Marakkalage,Session 5: XORs are fun!,iwls2020.txt
-29,2020,paper,XMG-based Logic Synthesis for Emerging Reconfigurable Nanotechnologies,Shubham Rai,Session 5: XORs are fun!,iwls2020.txt
+29,2020,paper,Symbolic Uniform Sampling with XOR Circuits,Yen-Ting Lin; Jie-Hong Roland Jiang; Victor N. Kravets,Session 5: XORs are fun!,iwls2020.txt
+29,2020,paper,Three-Input Gates for Logic Synthesis,Dewmini Sudara Marakkalage; Eleonora Testa; Heinz Riener; Alan Mishchenko; Mathias Soeken; Giovanni De Micheli,Session 5: XORs are fun!,iwls2020.txt
+29,2020,paper,XMG-based Logic Synthesis for Emerging Reconfigurable Nanotechnologies,Shubham Rai; Heinz Riener; Giovanni De Micheli; Akash Kumar,Session 5: XORs are fun!,iwls2020.txt
 29,2020,session,Updates on the EPFL logic synthesis and ECO benchmarks,Giulia Meuli,,iwls2020.txt
 29,2020,session,Session 6: Predict and design your critical paths,Mathias Soeken,,iwls2020.txt
-29,2020,paper,EaSyOpt: Predicting Post Place and Route Critical Paths for Early Synthesis Optimization,Walter Lau Neto,Session 6: Predict and design your critical paths,iwls2020.txt
-29,2020,paper,Variation-Tolerant Voltage Over-Scalable Design with Critical Path Isolation and Bit-Width Scaling,Yutaka Masuda,Session 6: Predict and design your critical paths,iwls2020.txt
+29,2020,paper,EaSyOpt: Predicting Post Place and Route Critical Paths for Early Synthesis Optimization,Walter Lau Neto; Matheus Trevisan Moreira; Luca Gaetano Amaru; Cunxi Yu; Pierre-Emmanuel Gaillardon,Session 6: Predict and design your critical paths,iwls2020.txt
+29,2020,paper,Variation-Tolerant Voltage Over-Scalable Design with Critical Path Isolation and Bit-Width Scaling,Yutaka Masuda; Jun Nagayama; TaiYu Cheng; Tohru Ishihara; Yoichi Momiyama; Masanori Hashimoto,Session 6: Predict and design your critical paths,iwls2020.txt
 30,2021,session,Keynote 1,Luca Gaetano Amaru,,iwls2021.txt
 30,2021,keynote,"QED and Symbolic QED: Dramatic Advances in Hardware Verification, Debug, and Security",Subhasish Mitra,Keynote 1,iwls2021.txt
 30,2021,session,Session 1: Logic Synthesis & Optimization,Alan Mishchenko,,iwls2021.txt

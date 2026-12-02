@@ -1,0 +1,75 @@
+# IWLS 1999 (8th), Granlibakken, Tahoe City, California, USA, June 27-30, 1999
+# source: https://www.logic-synthesis.com/IWLS1999pro.html (programme kept on the site of Tsutomu Sasao; fetched 2026-12-02)
+# The page prints the days (Sunday June 27 - Wednesday June 30) and "IWLS99"; the banquet is at
+# Granlibakken. No session chairs are printed. Focus groups I-III have no names and are left out.
+# GAP: many items name only one person, probably the presenter, so co-authors may be missing.
+# Affiliations left out.
+@session Session 1: Buffering and Fanout Optimization |
+On The Global Fanout Optimization Problem | Rajeev Murgai
+Buffering Large Networks by Lagrangian Relaxation | I-Min Liu
+Fanout Optimization Using a Gain-based Delay Model | Peyman Rezvani; Amir H Ajami; Massoud Pedram; Hamid Savoj
+@session Poster Session 1 |
+Logic synthesis based on the structure of an ordered DD | M. A. Thornton
+Stochastic Cycle Period Analysis in Timed Circuits | Eric Mercer
+Clan-Based Structural Circuit Decomposition | Soha Hassoun
+Functional Decomposition for FPGA-based designs... | Henry Selvaraj
+Functional Decompositions using an Automatic Test Pattern Generator and a Logic Simulator | Tsutomu Sasao; Seiji Kajihara
+Parallel Technology Mapping for LUT-based FPGA using Partitioning | Laurent Lemarchand
+Covering Strategies for Library Free Technology Mapping | Andre Reis; Ricardo Reis
+New Heuristic Algorithms for the logic minimization | Muhammad Ayyaz
+@session Session 2: BDD construction and minimization |
+Complexity of OBDD Construction | Jawahar Jain
+Algorithmic Considerations for OBDD Reordering | Christoph Meinel
+Solving the Multiple Variable Order Problem for Binary Decision Diagrams by Use of Dynamic Reordering Techniques | Christoph Scholl
+@session Session 3: Asynchronous circuits |
+Towards a language-based design flow for asynchronous circuits | Ivan Blunno; Luciano Lavagno
+Direct Synthesis of Timed Asynchronous Circuits | Sung Tae Jung
+Relative timing based verification of timed circuits and systems | Hoshik Kim
+@session Poster Session 2 |
+Synthesis of Hardware from Affine Recurrence Equations | Jason Crop
+Lazy Group Sifting for Efficient State Traversal | Hiroyuki Higuchi; Fabio Somenzi
+Generating Regular Arrays Using Symmetry Chain | Wei Wang
+A formal design environment for Sonet/SDH ASICs | Werner Haas
+Usefulness of Recursive and Component Reuse in Synthesising VHDL Designs | Azeddien Sllame
+Formal verification of high-level designs in VHDL | Shahid Ikram
+A datapath design advisor for high-performance designs | Vivek Tiwari
+Programming environment for manipulation of state machines | Oliver Kraus
+Synthesis of Dynamic Digital Controllers And the Case for Natural Logic | Charles Moeller
+@session Session 4: Formal Verification |
+Incremental CTL Model Checking | Jae-Young Jang; In-Ho Moon; Gary D Hachtel
+Least Fixed Point MBM: Improved Technique for Approximate Reachability | In-Ho Moon
+Finding Maximal Symmetric Groups of Variables in Incompletely Specified Boolean Functions | Chih-Wei Chang
+@panel Panel: Logic synthesis - where is the next impact? | Narendra Shenoy [organizer]
+@session Session 5: BDD applications |
+BDD decomposition for efficient logic synthesis | Congguang Yang
+Composition of Reduced Ordered Binary Decision Diagrams | Elena Dubrova
+Evaluation of OBDD Heuristics via the Internet | Christoph Meinel
+@session Poster Session 3 |
+Accurate interconnect timing analysis needs a frequency-domain simulation | F Huret
+Yet Another Decision Diagrams: theoretical properties of a layout-friendly functional representation | Luca Macchiarulo; Malgorzata Marek-Sadowska
+Slack Equalization Algorithm: Precise Slack Distribution for Low-Level Synthesis and Optimization | Chunhong Chen; Majid Sarrafzadeh
+Synthesis of Two-level Dynamic CMOS Circuits | Amar Mukherjee; Ajit Pal
+Post-layout management of delay-power constraints | Nadine Azemard
+Synthesis for mixed CMOS/PTL logic: preliminary results | Congguang Yang
+Accurate power estimation taking into account transition probabilities | Arlindo Oliveira
+On The Complexity of Minimum-delay Gate Resizing Under Load-dependent Delay Model | Rajeev Murgai
+@session Session 6: Performance optimization |
+Complexity of performance optimization under rise and fall parameters | Rajeev Murgai
+Delay-constrained Area Recovery Via Layout-driven Buffer Optimization | Rajeev Murgai
+Performance Optimization Using A Network Flow Algorithm | Yutaka Tamiya
+@session Session 7: Satisfiability and covering |
+Algorithms for Satisfiability in Combinational Circuits Based on Backtrack Search and Recursive Learning | Joao P Marques-Silva; Luis Guerra E Silva
+Incremental boolean satisfiability and its application to delay fault testing | Joonyoung Kim
+The Making of AURA II | Tiziano Villa
+@session Session 8: On Boolean node creation |
+A Fast Algorithm for Three-Level Logic Optimization | Elena Dubrova
+On the Generation of Multiplexer Circuits for Pass Transistor Logic | Christoph Scholl
+An Efficient Method for Generating Kernels on Implicit Cube Set Representations | Hiroshi Sawada
+@session Session 9: Logic optimization |
+Logic Optimization Using Regularity Extraction | Thomas Kutzschebauch
+SPFD-based Wire Removal in a Network of PLAs | Sunil P Khatri; Subarnarekha Sinha; Andreas Kuehlmann; Robert K Brayton; Alberto Sangiovanni-Vincentelli
+Experiments on Flexibilities for Logic and Routing Optimization in FPGAs | Balakrishna Kumthekar
+@session Session 10: Performance and power optimization |
+A Robust Solution to the Timing Convergence Problem in High-Performance Design | Narendra Shenoy
+Gate Sizing Using a Statistical Delay Model | Etienne Jacobs
+Reducing Power in Pass Transistor Circuits | Reginaldo Tavares
