@@ -1,0 +1,66 @@
+# IWLS 2000 (9th)
+# source: https://www.iwls.org/iwls2000/program.html (fetched 2026-12-02)
+# The page is in Latin-1; accented names were restored (Gómez, Sánchez, Ocaña, João, José).
+# The page writes "Hamid Savoy"; the same chair is "Hamid Savoj" in IWLS 2003 (corrected).
+@session Session 1: Flexibility in Logic | Hamid Savoj
+Don't Care Wires in Logical/Physical Design | Philip Chong; Yunjian Jiang; Sunil Khatri; Fan Mo; Subarna Sinha; Robert Brayton
+Synthesis by Language Equation Solving | Nina Yevtushenko; Tiziano Villa; Robert Brayton; Alex Petrenko; Alberto Sangiovanni-Vincentelli
+Don't Cares and Multi-Valued Logic Minimization | Yunjian Jiang; Robert K. Brayton
+@session Poster session 1: BDDs |
+Analysis of Composition Complexity, and How to Obtain Smaller Canonical Graphs | Jawahar Jain; Kartik Mohanram; Dinos Moundanos; Ingo Wegener; Yuan Lu
+BDD Variable Ordering Using Window-based Sampling | Yuan Lu; Jawahar Jain; Koichiro Takayama
+Identifying Stuck-at Faults with Vertex Precedent BDDs | Andre Reis; Alex Prado; Marcelo Lubaszewski
+Adjusting a Genetic Methodology for the ROBDD Optimization | Juan A. Gómez Pulido; Juan M. Sánchez Pérez; Andrés Caro Lindo; Gabriel Ocaña Fuertes; Miguel A. Vega Rodríguez
+Optimizing Partitioning of Transition Relations by Using High-Level Information | Christian Stangier; Ulrich Holtmann; Christoph Meinel
+The FLaSH Project: Resource-Aware Synthesis of Declarative Specifications | Alan Mycroft; Richard Sharp
+@session Session 2: Factorization and Decomposition | Diana Marculescu
+Semi-Algebraic Methods for Multi-Valued Logic | Minxi Gao; Robert K. Brayton
+Structure-Aware Functional Decomposition in Logic Synthesis | Victor N. Kravets; Karem A. Sakallah
+Logic Circuits Based on or-Binary Decision Diagrams | Reginaldo Tavares; Michel Berkelaar
+@session Session 3: Technology Mapping and FPGAs | Masahiro Fujita
+ACTion: Combining Logic Synthesis and Technology Mapping for MUX based FPGAs | Wolfgang Guenther; Rolf Drechsler
+A New Expansion of Symmetric Functions and Their Application to Non-Disjoint Functional Decompositions for LUT Type FPGAs | Tsutomu Sasao
+A Layout-driven Logic Decomposition Model | Shigeru Yamashita; Hiroshi Sawada; Akira Nagoya
+@session Poster session 2: Boolean reasoning |
+An Experimental Evaluation of Conflict Diagnosis and Recursive Learning in Boolean Satisfiability | Fadi A. Aloul; Karem A. Sakallah
+Permutation Independent Comparision of Pseudo Boolean Functions | Riccardo Forth; Paul Molitor
+Efficient Verification of the PCI Local Bus using Boolean Satisfiability | Fadi A. Aloul; Karem A. Sakallah
+Block Compatibility Approach for Column Minimization Problem in Functional Decomposition | Muthukumar Venkatesan; Robert Bignall; Henry Selvaraj
+A Sufficient Condition for Detecting AND-OR-AND-Type Logic | Elena Dubrova; Mikael Millberg; Andrew J. Sullivan
+@session Session 4: BDDs - I | Shin-ichi Minato
+Streaming BDD Manipulation Algorithm | Shin-ichi Minato
+Efficient Dynamic Minimization of Word-Level DDs based on Lower Bound Computation | Wolfgang Guenther; Rolf Drechsler; Stefan Hoereth
+Minimization of Free BDDs using Evolutionary Techniques | Wolfgang Guenther
+@session Session 5: SAT and Equivalence Checking | Steven Nowick
+On-the-Fly Compression of Logical Circuits | Malay K. Ganai; Andreas Kuehlmann
+Improving SAT: Stack-Based Incremental Satisfiability | Joonyoung Kim; Jesse Whittemore; Karem Sakallah
+Using SAT in Combinational Equivalence Checking | Evgueni I. Goldberg; Mukul R. Prasad; Robert K. Brayton
+@session Poster session 3: Power |
+Accurate Power Estimation Using Circuit Partitioning | Ana T. Freitas; Arlindo L. Oliveira; Horacio C. Neto
+Accurate Modeling of Capacitance and Power in Logic Level Circuits | João Baptista Martins; Ricardo Reis; José Monteiro
+Reducing Power Consumption by Using CMOS Complex Gates | Andre Reis
+Complexity Issues in Gate Duplication | Ankur Srivastava; Ryan Kastner; Majid Sarrafzadeh
+@session Session 6: Power | Soha Hassoun
+Low Power Optimization Technique for BDD Mapped Circuits | Per Lindgren; Mikael Kerttu; Mitch Thornton
+Minimizing Leakage Power in CMOS Circuits Operating in Stand-By Mode | Srinath R. Naidu; Michel Berkelaar
+On The Complexity Of Power Estimation Problems | Ana T. Freitas; Horacio C. Neto; Arlindo L. Oliveira
+@session Session 7: Novel Circuits | Luciano Lavagno
+Transformations for the Synthesis of Asynchronous Distributed Control | Michael Theobald; Steven M. Nowick
+Synthesis and Simulation of Phased Logic Systems | Robert B. Reese; Cherrice Traver
+A Comparison of Logical Efficiency of Reversible and Conventional Gates | Pawel Kerntopf
+@session Poster session 4: Logic |
+Layout-driven Logic Optimization | Robert Carragher; Rajeev Murgai; Supratik Chakraborty; Mukul R. Prasad; Ankur Srivastava; Navin Vemuri
+Logic Synthesis of a 100MHz Quadrature Decoder using Natural Logic, a Cool Runner CPLD and Free EDA Software | Charles Moeller
+Using Reconfigurable Hardware to Automated Visual Inspection of Commercial Ham Samples | Miguel Ángel Vega Rodríguez; Juan Manuel Sánchez Pérez; Juan Antonio Gómez Pulido
+Multi-Level Logic Optimization Using Node Complementation | Kenshu Seto; Hiroaki Yoshida; Makoto Ikeda; Kunihiro Asada
+Improving the Accuracy of Statistical Delay Calculation | Etienne Jacobs; Michel Berkelaar
+@session Session 8: Layout | Michel Berkelaar
+Regularity Driven Logic Synthesis | Thomas Kutzschebauch; Leon Stok
+Layout-driven Area Constrained Timing Optimization by Net Buffering | Rajeev Murgai
+A Stochastic Model for Interconnection Complexity based on Rent's Rule | Peter Verplaetse; Dirk Stroobandt; Jan Van Campenhout
+@session Session 9: Delay | Leon Stok
+An Exact Gate Assignment Algorithm for Tree Circuits Under Rise and Fall Delays | Arlindo Oliveira; Rajeev Murgai
+Sources and Quantification of Delay Variations in a 250nm CMOS Digital Cell Library | Michel Berkelaar; Etienne Jacobs; Josep Maria Puig
+@session Session 10: BDDs - II | Robert Brayton
+Representation of Multiple-Valued Functions with Mod-p Decision Diagrams | Harald Sack; Elena Dubrova; Christoph Meinel
+WWW.BDD-PORTAL.ORG | Christoph Meinel; Arno Wagner

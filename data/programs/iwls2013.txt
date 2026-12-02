@@ -1,0 +1,36 @@
+# IWLS 2013 (22nd)
+# source: https://www.iwls.org/iwls2013/program.html (fetched 2026-12-02)
+# Affiliations left out.
+@session Keynote I | Ilya Wagner
+@keynote Cross-Layer Resilient Design for Extreme Scaling and Beyond | David Pan
+@session Session 1 - Formal Methods and Applications I | Shobha Vasudevan
+A Circuit Approach to LTL Model Checking | Koen Claessen; Niklas Een; Baruch Sterin
+k-Liveness With Disjunctive Stabilization: A Communication Fabric Case Study | Sayak Ray; Robert Brayton
+QF_BV Property Directed Reachability with Mixed Type Atomic Reasoning Units | Tobias Welp; Andreas Kuehlmann
+@session Special Session - Reconfigurable Computing | Paolo Ienne
+@invited Efficient Circuit Specialization for Dynamic Reconfiguration of FPGAs | Karel Bruneel
+@invited Innovation in Reconfigurable, Application Specific Systems | Steven Wallach
+@session Session 2 - Logic Synthesis and Optimization I | Philip Brisk
+Faster Logic Manipulation for Large Designs | Alan Mishchenko; Robert Brayton
+Fast Boolean Matching for Small Practical Functions | Zheng Huang; Lingli Wang; Yakov Nasikovskiy; Alan Mishchenko
+Threshold Logic Synthesis Using Functional Composition Paradigm | Augusto Silva; Mayler Martins; Renato Ribas; Andre Reis
+@session Session 3 - Test, Verification and Reliability | Alan Mishchenko
+Online and Operand-Aware Detection of Failures by Utilizing False Alarm Vectors | Amir Yazdanbakhsh; David Palframan; Azadeh Davoodi; Nam Sung Kim; Mikko Lipasti
+Automatic Test Pattern Generation for Delay Defects Using Timed Characteristic Functions | Shin-Yann Ho; Shuo-Ren Lin; Ko-Lung Yuan; Chien-Yen Kuo; Jie-Hong Roland Jiang; Chien-Mo Li
+ArChIVED: High Performance Validation of Microprocessors Using Event Digests | Chang-Hong Hsu; Debapriya Chatterjee; Ronny Morad; Raviv Gal; Valeria Bertacco
+@session Keynote II | Dirk Stroobandt
+@keynote When Logic Synthesis Met Physical Synthesis | Chuck Alpert
+@session Session 4 - Formal Methods and Applications II | Shobha Vasudevan
+A Toolbox for Counter-Example Analysis and Optimization | Alan Mishchenko; Niklas Een; Robert Brayton
+Enhancing Iterative Layering with SAT Solvers | Ana Petkovska; David Novo; Ajay Kumar Verma; Alan Mishchenko; Paolo Ienne
+Word-Level Abstraction from Bit-Level Circuits using Groebner Bases | Tim Pruss; Priyank Kalla; Florian Enescu
+@session Session 5 - Stochastic and Trusted Computing | Michael Orshansky
+Sequential Logic to Transform Probabilities | Naman Saraf; Kia Bazargan
+Autocorrelation Study for Finite-State Machine-based Stochastic Computing Elements | Cong Ma; Peng Li; David J. Lilja
+Designing Trusted Circuits from Finite State Machines | Carson Dunbar; Gang Qu
+@session Session 6 - Logic Synthesis and Optimization II | Ilya Wagner
+A new method for factoring read-polarity-once Boolean functions | Vinicius Callegaro; Mayler Martins; Renato Ribas; Andre Reis
+A Structural Algorithm to Minimize Switch Count in CMOS Logic Gates | Vinicius Possani; Vinicius Callegaro; André Reis; Renato Ribas; Felipe Marques; Leomar Da Rosa Junior
+@session Session 7 - Index Generation Functions | Gang Qu
+An Efficient Implementation of The Index Generation Functions | Yusuke Matsunaga
+Cyclic Row-Shift Decompositions for Incompletely Specified Index Generation Functions | Tsutomu Sasao

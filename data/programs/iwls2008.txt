@@ -1,0 +1,54 @@
+# IWLS 2008 (17th)
+# source: https://www.iwls.org/iwls2008/program.html (fetched 2026-12-02)
+# The programme names no session chairs.
+# Page typos corrected: "Victor Shi" -> "Victor Shih" (as in the other 2008 paper), "Resynthes" -> "Resynthesis".
+@session Timing Estimation and Optimization |
+Global Delay Optimization using Structural Choices | Alan Mishchenko; Robert Brayton; Stephen Jang
+A Network-Flow Based Cell Sizing Algorithm | Shantanu Dutt; Huan Ren
+Performance Estimation with Automatic False-Path Detection for System-Level Designs | Daisuke Ando; Tasuku Nishihara; Takeshi Matsumoto; Masahiro Fujita
+@session Arithmetic and Cryptographic Circuit Synthesis |
+NLFSR Re-Synthesis for High Throughput | Elena Dubrova
+Integrating Common Sub-expression Elimination with Algebraic Methods for Polynomial System Synthesis | Sivaram Gopalakrishnan; Priyank Kalla
+XP^2: A New Compact Representation for Manipulating Arithmetic Circuits | Ajay Verma; Philip Brisk; Paolo Ienne
+@session Poster Session |
+Structural Metrics for Congestion Driven Logic Synthesis | Andrew Ling; Jianwen Zhu; Stephen Brown
+Equivalence-checking for Reversible Circuits | Shigeru Yamashita; Igor Markov
+SynECO: Technology Remapping With Incremental Constrained Placement and Exact Timing Estimation | Anuj Kumar; Azadeh Davoodi
+A Parallel and Randomized Algorithm for Large-Scale Discrete Dual-Vt Assignment and Continuous Gate Sizing | Tai-Hsuan Wu; Lin Xie; Azadeh Davoodi
+A new algorithm to solve synchronous FSM equations | Nina Yevtushenko; Svetlana Tikhomirova; Tiziano Villa
+The Synthesis of Stochastic Logic to Perform Multivariate Polynomial Arithmetic | Weikang Qian; Marc Riedel
+Subthreshold and Gate Leakage Estimation in Complex Gates | Paulo Butzen; Leomar da Rosa; Erasmo Chiappetta Filho; Dionatan Moura; Andre Reis; Renato Ribas
+Performance Estimation and Slack Matching for Pipelined Asynchronous Architectures with Choice | Gennette Gill; Vishal Gupta; Montek Singh
+Power Study of a 1000-Core Processor | Fuat Keceli; Tali Moreshet; Uzi Vishkin
+@invited Software and System Synthesis for Venture-Backed Success | Juan-Antonio Carballo
+@session Sequential Synthesis and Resynthesis |
+Scalable and Scalably-Verifiable Sequential Synthesis | Alan Mishchenko; Michael Case; Robert Brayton; Stephen Jang
+Retiming and Resynthesis with Sweep Are Complete for Sequential Transformation | Nikolaos Liveris; Hai Zhou
+FPGA Area Reduction by Multi-Output Function Based Sequential Resynthesis | Yu Hu; Victor Shih; Rupak Majumdar; Lei He
+@session Satisfiability and Decomposition |
+The Analysis of Cyclic Circuits with Boolean Satisfiability | John Backes; Brian Fett; Marc Riedel
+Low-latency SAT Solving on Multicore Processors with Priority Scheduling and XOR Partitioning | Stephen Plaza; Igor Markov; Valeria Bertacco
+Boolean Factoring and Decomposition of Logic Networks | Alan Mishchenko; Robert Brayton; Satrajit Chatterjee
+@session Programming Competition |
+@talk Global Flow Optimization in OAGear | Tobias Welp; Nathan Kitchen
+@talk Mapping and Resynthesis for LUT-based FPGAs with an Efficient SAT-Based Boolean Matching | Victor Shih; Yu Hu; Lei He; Rupak Majumdar
+@talk Truss: A User-Friendly Platform for Industrial-Scale EDA Research | Donald Chai
+@invited A Simple DNA Gate Motif for Synthesizing Large-scale Circuits | Lulu Qian
+@session Potpourri (I) |
+Synthesis with External Don't-Cares Using Shannon Entropy and Craig Interpolation | Kai-hui Chang; Valeria Bertacco; Igor Markov; Alan Mishchenko
+Efficient Symmetry-based Circuit Rewiring for Placement Optimization | Donald Chai; Andreas Kuehlmann
+On-the-fly modeling for synthesizing multi-clock SVA | Jiang Long; Andrew Seawright; Paparao Kavalipati
+@session Boolean Matching and Technology Mapping |
+Boolean Matching for Incompletely Specified Functions Using Satisfy Counts | Afshin Abdollahi
+On the Decreasing Significance of Large Standard Cells in Technology Mapping | Jae-sun Seo; Igor Markov; Dennis Sylvester; David Blaauw
+Templates and Algorithms for Fault Tolerant Boolean Matching in FPGAs | Yu Hu; Zhe Feng; Rupak Majumdar; Lei He
+@invited The Power of Procrastination | Jorge Cham
+@invited Genetic Design Automation: Progress and Future Research Directions | Chris Myers
+@session Potpourri (II) |
+Module Locking in Biochemical Synthesis | Brian Fett; Marc Riedel
+Correct-by-construction Microarchitectural Pipelining | Timothy Kam; Michael Kishinevsky; Jordi Cortadella; Marc Galceran
+On the Numbers of Variables to Represent Sparse Logic Functions | Tsutomu Sasao
+@session Verification |
+Recording Synthesis History for Sequential Verification | Alan Mishchenko; Robert Brayton
+Hardware-Accelerated Formal Verification | Hiroaki Yoshida; Satoshi Morishita; Masahiro Fujita
+Cut-Based Inductive Invariant Computation | Michael Case; Alan Mishchenko; Robert Brayton

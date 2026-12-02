@@ -1,0 +1,53 @@
+# IWLS 2025 (34th)
+# source: https://www.iwls.org/iwls2025/program.php (fetched 2026-12-02)
+# Paper numbers left out. Page typo "Frational" -> "Fractional".
+@session Keynote 1 | Tiziano Villa
+@keynote Tsetlin Machines: Towards Energy-Efficient and Explainable AI via Logic and Expediency in Learning | Alex Yakovlev
+@session Session 1: Approximate Logic Synthesis | Petr Fišer
+QUADOL: A Quality-Driven Approximate Logic Synthesis Method Exploiting Dual-Output LUTs for Modern FPGAs | Jian Shi; Xuan Wang; Chang Meng; Weikang Qian
+Simulation-Guided Approximate Logic Synthesis Under the Maximum Error Constraint | Chang Meng; Weikang Qian; Giovanni De Micheli
+@session Session 2: Core Logic Optimization Techniques | Zhufei Chu
+Ashenhurst-Curtis Decomposition Using Don't Cares | Benjamin Hien; Marcel Walter; Alessandro Tempia Calvino; Alan Mishchenko; Robert Wille
+Scalable Framework for Redundancy Analysis and Logic Optimization | Yukio Miyasaka; Alan Mishchenko; John Wawrzynek
+Versatile Rewiring and Concurrent Resynthesis for High-Quality Customized Optimization | Jiun-Hao Chen; Jie-Hong Roland Jiang; Alan Mishchenko
+Search-Space Exploration Guided by Functional AIG Classification | Benjamin Ihme; Siang-Yun Lee; Heinz Riener
+@session Keynote 2 | Anna Bernasconi
+@keynote High-Level Synthesis: Transforming the Design of Heterogeneous System-on-Chips | Marcello Dusini; Gianluca Rigano; David Vincenzoni
+@session Session 3: Synthesis and Verification for Logic-in-Memory | Cunxi Yu
+veriSiM: Formal Verification of Spice Netlists for MAGIC-Based Logic-in-Memory | Chandan Kumar Jha; Simranjeet Singh; Khushboo Qayyum; Ankit Bende; Muhammad Hassan; Vikas Rana; Farhad Merchant; Rolf Drechsler
+High-Quality Iterative Logic Compiler for In-Memory SIMD Computation with Tight Coupling of Synthesis and Scheduling | Xingyue Qian; Chenyang Lv; Zhezhi He; Weikang Qian
+@session Poster Session 1 |
+CCubes: a quasi-polynomial, exact Boolean minimizer | Adrian Dusa; Paul Irofti
+A Design of Compressor Trees for LLM Module | Tsutomu Sasao; Alan Mishchenko
+A Didactic Diagnosis Tool to Catalog Errors in Sum-Of-Products | Leonardo Droves Silveira; Renato Peralta; Jordi Cortadella; Andre Reis
+Minecraft and Roblox as tools to teach Digital Circuit Design: an analysis of the state of the art | Marcelo Almeida da Silva; Renato Peralta; Alcides Costa; Andre Reis
+@session Session 4: Advanced Logic Synthesis Methods | Winston Haaswijk
+Promise: Property Mining for Sequential Synthesis | Jiahui Xu; Jordi Cortadella; Lana Josipovic
+GradMap: A Gradient-Descent Approach to Load-Dependent Technology Mapping | Hsin-Ying Tsai; Chung-Kai Wu; Chih-Cheng Hsu; Jie-Hong Roland Jiang
+Molecular Dynamics In Mapped Networks For Placement-Aware Resynthesis | Andrea Costamagna; Chang Meng; Giovanni De Micheli
+Boolean Reasoning Guided Ungrouping | Giulia Meuli; Eleonora Testa; Elena Teica; Alan Vaz; Vishal F. Aralikatti; Abhishek Kumar; Brian Lockyear; Luca Amaru
+@session Keynote 3 | Valentina Ciriani
+@keynote Stronger Together: Bridging Logic Synthesis and Side-Channel Analysis | Elena Dubrova
+@session Session 5: Design of Advanced Multipliers | Jie-Hong Roland Jiang
+HiPeR-SM: High Performance Reconfigurable Scalar Multiplier over NIST-P256 and CURVE25519 | Rushikesh Kawale; Sonali Shukla; Makoto Ikeda; Masahiro Fujita; Virendra Singh
+Explicit Sign-Magnitude Encoders Enable Power-Efficient Multipliers | Felix Arnold; Maxence Bouvier; Ryan Amaudruz; Renzo Andri; Lukas Cavigelli
+@session Session 6: Machine Learning for Logic Synthesis and Verification | Chandan Kumar Jha
+Circuit Learning for Multi-Output Boolean Functions | Jiun-Hao Chen; Jie-Hong Roland Jiang
+ReVEAL: Reverse Engineering of Multiplier Architectures via Graph Learning for Computer Algebra Verification | Chen Chen; Daniela Kaufmann; Chenhui Deng; Hongce Zhang; Cunxi Yu
+ML-Inspired Logic Synthesis: Improving Multiplier Circuits | Yukio Miyasaka; Walter Lau Neto; Eleonora Testa; Anika Prasad; Michael Shuster; Reto Zimmermann; Patrick Vuillod; Alan Mishchenko; John Wawrzynek; Luca Amaru
+GNN-NPN: Efficient NPN Classification for Large Functions using Graph Neural Network | Chengdi Cao; Hanyu Wang; Wan-Hsuan Lin; Jason Cong
+@session Session 7: Analysis and Synthesis for FPGA | Chang Meng
+Statistical Method to Estimate the Number of LUTs to Realize Sparse Logic Functions | Tsutomu Sasao
+FPGA Synthesis of ABM and EFORK Methods to Emulate Fractional Order Chaotic Oscillators | Ramon Ulises Almada Prieto; Gilberto Enrico Vazquez Alcaraz; Opeyemi Micheal Afolabi; Jose Cruz Nunez Perez
+@session Programming Contest Award | Alan Mishchenko
+@session Poster Session 2 |
+Approximate Maximum Common Subgraph Search in Large Digital Circuits via Smart Heuristic | Paolo Bernardi; Lorenzo Cardone; Stefano Quer
+Faster and Better: AIG Depth Reduction for Timing Optimization | Siang-Yun Lee; Heinz Riener
+Efficient Timing Optimization for Logic Synthesis | Felipe Marranghello; Walter Lau Neto; Patrick Vuillod; Luca Amaru
+Neuralis: Verilog design analysis and correction using LLMs | Alcides Costa; Leonardo Droves Silveira; Renato Peralta; Andre Reis
+Revisiting a Classic Algorithm for Automatic Generation of Standard Cells | Andrews Rodrigues; Paulo Butzen; Felipe Bortolon; Andre Reis
+@session Session 8: Logic Synthesis and Analysis for Specialized Targets | Giulia Meuli
+Application of Logic Synthesis to Accelerate SAT-solving | Jan Kimr; Petr Fišer
+A Comprehensive Multibit Optimization Algorithm | Xuchu Hu; Reto Zimmermann; Sandeep Kumar; Luca Gaetano Amaru
+Scalable Constant Division: Truth Table Compression Approach | Danila Gorodecky
+XOR Identification in And-Inverter Graphs Using Functional Analysis | Yu-Hao Ko; Jie-Hong Roland Jiang; Thomas Li

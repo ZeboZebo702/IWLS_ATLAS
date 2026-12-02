@@ -1,0 +1,41 @@
+# IWLS 2016 (25th)
+# source: https://www.iwls.org/iwls2016/program.php (fetched 2026-12-02)
+# Affiliations left out.
+@talk EPFL benchmark update at IWLS 2016 | Mathias Soeken; Luca Amaru; Pierre-Emmanuel Gaillardon; Giovanni De Micheli
+@session Special Session on Emerging Technologies | Robert Wille
+@invited Biochemistry Synthesis on Digital Microfluidic Biochips | Krishnendu Chakrabarty
+@invited Photonic Design Automation: Old Wine in New Bottle? | Priyank Kalla
+@invited Reversible Circuits: Application and Design Challenges | Rolf Drechsler
+@session Session 1 - SAT-Based Approaches | Weikang Qian
+Fast Generation of Lexicographic Satisfiable Assignments: Enabling Canonicity in SAT-based Applications | Ana Petkovska; Alan Mishchenko; Mathias Soeken; Giovanni De Micheli; Robert Brayton; Paolo Ienne
+Progressive Generation of Canonical Sums of Products Using a SAT Solver | Ana Petkovska; Alan Mishchenko; David Novo; Muhsen Owaida; Paolo Ienne
+SAT-based Functional Dependency Computation | Mathias Soeken; Pascal Raiola; Baruch Sterin; Matthias Sauer
+@session Session 2 - Word-Level Abstraction and Sequential Optimization | Mathias Soeken
+Identifying Transparent Logic in Gate-Level Circuits | Yu-Yun Dai; Robert Brayton
+Uninterpreted Function Abstraction and Refinement for Word-level Model Checking | Yen-Sheng Ho; Alan Mishchenko; Robert Brayton
+Analysis of Incomplete Circuits using Dependency Quantified Boolean Formulas | Ralf Wimmer; Karina Wimmer; Christoph Scholl; Bernd Becker
+@session Poster Session | Andre Reis
+Physical Design Factors that contribute to Routing Congestion in Monolithic 3D Integrated Circuits | Yosef Borga; Daniel Limbrick; Sung Kyu Lim
+A Fast Analytic Approach to the Collapsing and Verification of Threshold Logic Circuits | Nian-Ze Lee; Jie-Hong Roland Jiang
+Criticality and Sensitivity Analysis for Incremental Performance Optimization of Asynchronous Pipelines | Chun-Hong Shih; Jie-Hong Roland Jiang
+SystemCDG - AI Based Coverage Driven Stimuli Generation for SystemC | Jannis Stoppe; Arved Friedemann; Rolf Drechsler
+Graphene Logic Synthesis using a Constructive Approach | Mayler Martins
+Patent Interpretation using Boolean Logic and Venn Diagrams | Simone Reis; Andre Reis; Jordi Carrabina; Pompeu Casanovas
+@session Session 3 - Asynchronous Circuits | Alan Mishchenko
+Hybrid Synchronous-Asynchronous Tool Flow for Emerging VLSI Design | Filipp Akopyan; Carlos Tadeo Ortega Otero; Rajit Manohar
+Fluid Pipelines: Elastic Circuitry without Throughput Penalty | Rafael Trapani Possignolo; Elnaz Ebrahimi; Haven Skinner; Jose Renau
+@session Keynote 1 | Rolf Drechsler
+@keynote Amorphous Data-parallelism | Keshav Pingali
+@session Session 4 - Technology Mapping | Victor Kravets
+LUT Mapping and Optimization for Majority-Inverter Graphs | Winston Haaswijk; Mathias Soeken; Luca Amarú; Pierre-Emmanuel Gaillardon; Giovanni De Micheli
+Inversion Minimization in Majority-Inverter Graphs | Eleonora Testa; Mathias Soeken; Luca Amarú; Pierre-Emmanuel Gaillardon; Giovanni De Micheli
+Versatile SAT-based Remapping for Standard Cells | Alan Mishchenko; Robert Brayton; Thierry Besson; Sriram Govindarajan; Harm Arts; Paul van Besouw
+@session Session 5 - Map Reduce / Circuit Testing | Dirk Stroobandt
+Boosting the Performance of MapReduce Applications via Distributed Accelerators on a Chip-Multiprocessor | Abraham Addisie; Rawan Abdel-Khalek; Ritesh Parikh; Valeria Bertacco
+Approximate Identification of Sink Strongly-Connected Components for the Generation of Close-to-Functional Broadside Tests | Irith Pomeranz
+@session Keynote 2 | Jie-Hong Roland Jiang
+@keynote Design Automation Challenges in Neuromorphic Systems | Rajit Manohar
+@session Session 6 - Stochastic and Statistical Methods | Mihir Choudhury
+A Branch-and-Bound-Based Minterm Assignment Algorithm for Synthesizing Stochastic Circuit | Xuesong Peng; Weikang Qian
+A Deterministic Approach to Stochastic Computation | Devon Jenson; Marc Riedel
+Decomposition of Index Generation Functions Using a Monte Carlo Method | Tsutomu Sasao; Jon Butler

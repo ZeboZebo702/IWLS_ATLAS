@@ -1,0 +1,47 @@
+# IWLS 2011 (20th)
+# source: https://www.iwls.org/iwls2011/program.html (fetched 2026-12-02)
+# Page typos corrected: "Andreas Kuehlman" -> Kuehlmann, "Sreehar Veeramachaneni" -> Sreehari,
+# "Tsutomo Sasao" -> Tsutomu. Affiliations left out.
+@session Session 1 - Algorithms and Methodologies for Logic Synthesis | Valeria Bertacco
+Synthesis of GPC-based Compressor Trees Targeting Delay and Power Aware Implementation on FPGAs | Taeko Matsunaga; Shinji Kimura; Yusuke Matsunaga
+Synthesis of Parallel Binary Machines | Elena Dubrova
+Logical-Depth-Oriented Reversible Logic Synthesis | Mona Arabzadeh; Morteza Saheb Zamani; Mehdi Sedighi; Mehdi Saeedi
+@session Session 2 - Validation, Debug and Test | Alan Mishchenko
+Improving At-speed Testability at Early Design Stages | Kai-hui Chang; Hong-Zu Chou; Igor L. Markov
+Formally Enhanced Verification at Runtime to Ensure NoC Functional Correctness | Ritesh Parikh; Rawan Abdel-Khalek; Valeria Bertacco
+Simulation-based Signal Selection for State Restoration in Silicon Debug | Debapriya Chatterjee; Valeria Bertacco
+@session Poster Session | Ali Irturk
+Post-Mapping Optimization based on Boolean Satisfiability | Tobias Welp; Andreas Kuehlmann; Smita Krishnaswamy
+Extensions of Cartesian Genetic Programming for Optimization of Combinational Circuits | Zdenek Vasicek; Lukas Sekanina
+An Improved Sum Computation Block for adders with High Sparseness | Chetan Vudadha; Sai Phaneendra; Syed Ershad Ahmed; Sreehari Veeramachaneni; Moorthy Muthukrishnan; M. B. Srinivas
+Symmetry in Reversible Functions and Circuits | Pawel Kerntopf; Marek Szyprowski
+@session Invited Talk I | Ilya Wagner
+@invited Post-Silicon Validation and Debug | Rand Gray
+@session Session 3 - Logic Optimization by Balancing, Rewriting & Rewiring | Marc Riedel
+Delay Optimization Using SOP Balancing | Alan Mishchenko; Robert K. Brayton; Stephen Jang; Victor Kravets
+AIG Rewriting Using 5-Input Cuts | Nan Li; Elena Dubrova
+A Rewiring Algorithm for Threshold Logic Circuits | Pin-Yi Kuo; Chun-Yao Wang; Ching-Yi Huang
+@session Session 4 - Design and Analysis for Reliability | Elena Dubrova
+Cardio: Adaptive CMPs for Reliability through Dynamic Introspective Operation | Andrea Pellegrini; Valeria Bertacco
+A Robust CODC-based Heuristic to Extract Observability Don't Care Set | Taiga Takata; Yusuke Matsunaga
+Proving Stabilization Using Liveness to Safety Conversion | Sayak Ray; Robert Brayton
+@session Invited Talk II | Ryan Kastner
+@invited Security through Synthesis: Towards Trustworthiness as a Hardware Design Constraint (Rather than an Afterthought) | Tim Sherwood
+@session Special Session - Novel Applications of Reconfigurable Logic Circuits | Andrea Pellegrini
+@invited CoRAM: An FPGA Architecture for Computing | James Hoe
+@invited Using Reconfigurable Logic to Simulate Computer Systems | Derek Chiou
+@invited Compound circuits in multi-accelerator architectures: how to balance between flexibility & specialization | Sami Yehia
+@session Session 5 - Functional and Physical Optimization | Igor Markov
+Applying Verification Intent for Design Customization via Property Mining under Constrained Testbenches | Chih-Neng Chung; Chia-Wei Chang; Kai-Hui Chang; Sy-Yen Kuo
+Routing Wire Optimization through Generic Synthesis on FPGA Carry Chains | Hadi Parandeh-Afshar; Grace Zgheib; Philip Brisk; Paolo Ienne
+How Much Randomness Makes a Tool Randomized? | Petr Fiser; Jan Schmidt
+@session Invited Talk III | Philip Brisk
+@invited A Response to Technological Change: Incorporating Semantics into Software Translation | Scott Baden
+@session Session 6 - Data Structures and Representations for Logic Synthesis | Philip Brisk
+Linear Decomposition of Logic Functions: Theory and Applications | Tsutomu Sasao
+Resolution Proofs as a Data Structure For Logic Synthesis | John Backes; Marc D. Riedel
+An Improved Encoding Technique for Gate Level Information Flow Tracking | Wei Hu; Jason Oberg; Ali Irturk; Mohit Tiwari; Tim Sherwood; Dejun Mu; Ryan Kastner
+@session Session 7 - Faster Verification | Ilya Wagner
+Efficient Implementation of Property-Directed Reachability | Niklas Een; Alan Mishchenko; Robert Brayton
+The Benefits of Concurrency in Model Checking | Baruch Sterin; Niklas Een; Alan Mishchenko; Robert Brayton
+Improving Design Verifiability by Early RTL Coverability Analysis | Kai-Hui Chang; Chia-Wei Chang; Jie-Hong R. Jiang; Chien-Nan Liu

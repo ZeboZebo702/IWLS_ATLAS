@@ -1,0 +1,78 @@
+# IWLS 2001 (10th)
+# source: https://www.iwls.org/iwls2001/technicalProgram.html (fetched 2026-12-02)
+# The programme names no session chairs. Names written "Surname, Initial." are turned
+# around ("Acosta, A.J." -> "A.J. Acosta"). Page typos: "Jie-Hone Jiang" -> Jie-Hong,
+# "Sapatneker" -> Sapatnekar.
+@session Session 1: Retiming |
+Characterization of Feasible Retimings | Philip Chong; Robert K. Brayton
+Retiming on Flexible Circuit Structures | Jason Baumgartner; Andreas Kuehlmann
+Accurate Timing Model Based Retiming and its Integration into Placement | Ingmar Neumann; Wolfgang Kunz
+@session Session 2: Posters |
+Approaches for Scheduling of Adiabatic Logic | Laszlo Varga; Ferenc Kovacs; Gabor Hosszu
+An ADD-Based Symbolic Analysis of Leakage Current in CMOS Circuits | Hui-Yuan Song; R. Iris Bahar; Joel Grodstein
+A Transaction-Based Unified Simulation/Emulation Architecture for Functional Verification | Murali Kudlugi; Soha Hassoun; Charles Selvidge; Duaine Pryor
+Bi-Decomposition of Multi-Valued Relations | Alan Mishchenko; Bernd Steinbach; Marek Perkowski
+Wordlength-Compatible Data-Path Synthesis of Numerical Computation-Intensive Algorithms | Suhrid A. Wadekar; Alice C. Parker
+Microprocessor Design Verification Using Structural Transformations | Sae Hwan Kim; John P. Hayes
+@session Session 3: Mapping & Decomposition |
+Layout-driven Timing Optimization by Generalized DeMorgan Transform | Supratik Chakraborty; Rajeev Murgai
+Efficient Canonical Form for Boolean Matching of Complex Functions in Large Libraries | Jovanka Ciric; Carl Sechen
+Unate Decomposition of Boolean Functions | James Jacob; Alan Mishchenko
+@session Session 4: Design Experiences |
+Arithmetic Logic Circuits using Self-Timed Bit-Level Dataflow and Early Evaluation | Robert B. Reese; Mitch A. Thornton; Cherrice Traver
+Pass Transistor Threshold Gates. Application to WOS Filters | M. J. Avedillo; J. M. Quintana; R. Jimenez-Naharro
+@session Session 5: Posters |
+Advances in BDD reduction using Parallel Genetic Algorithms | Umberto Souza da Costa; Anamaria Martins Moreira; David Boris Paul Deharbe
+Regularity and Symmetry as a Base for Efficient Realization of Reversible Logic Circuits | Marek Perkowski; Pawel Kerntopf; Andrzej Buller; Malgorzata Chrzanowska-Jeske; Alan Mishchenko; Xiaoyu Song; Anas Al-Rabadi; Lech Jozwiak; Alan Coppola; Bart Massey
+Delay Bound Determination for Timing Closure on CMOS Circuit | N. Azemard; M. Aline; P. Maurine; D. Auvergne
+Reduction of Switching Noise in Low-Power CMOS Digital Circuits by Gate-level Optimization | A.J. Acosta; P. Parra; J. Juan; M. Valencia; R. Jiménez
+Solution of Parallel Language Equations for Logic Synthesis | Nina Yevtushenko; Tiziano Villa; Robert Brayton; Alex Petrenko; Alberto Sangiovanni-Vincentelli
+Synthesis of a Solution to the Yale Shooting Problem via Natural Logic With Implications for a General Solution to the Frame Problem | Charles Moeller
+@session Session 6: On Multi-Valued Logic & Don't Cares |
+Compatible Observability Don't Cares Revisited | Robert K. Brayton
+An implicit method for multi-valued network encoding | Jie-Hong Jiang; Yunjian Jiang; Robert K. Brayton
+Minimization of Multiple-Valued Functions in Post Algebra | Elena Dubrova; Yunjian Jiang; Robert Brayton
+MVSIS | M. Gao; J.-H. Jiang; Y. Jiang; Y. Li; S. Sinha; R. Brayton
+@panel Panel: Synthesis for Nanotechnology/Nanoelectronics | Seth Goldstein; Shalom Wind
+@session Session 7: SPFDs |
+Sequential SPFDs | S. Sinha; A. Kuehlmann; R. K. Brayton
+Theory and Algorithm for SPFD-Based Global Rewiring | Jason Cong; Wangning Long
+Improved Robust SPFD Computations | S. Sinha; R. K. Brayton
+@session Session 8: Posters |
+Automatic Extraction of Behavior from Structure | Priya Raghavan; Jacob A. Abraham; Daniel G. Saab
+High Level Power Estimation based on a functional analysis for Embedded DSP Software | Johann Laurent; Nathalie Julien; Eric Senn; Eric Martin
+Nonlinear Transformations of Decision Diagrams | Pawel Kerntopf
+Exact Algorithm for Modifying Buffer Trees Using Buffer Duplication in a Delay Optimization Perspective | Ankur Srivastava; Majid Sarrafzadeh
+Speedup of Delay-Insensitive Digital Systems Using NULL Cycle Reduction | S. C. Smith; R. F. DeMara; J. S. Yuan; M. Hagedorn; D. Ferguson
+High Probability High Density State Traversal | Chien-Pang Lu; Wen-Chien Liu; Yirng-An Chen
+@session Session 9: Re-wiring |
+Integration of Logic Synthesis and Layout Processes by Generating Multiple Choices of Circuit Transformation | Hiroaki Yoshida; Motohiro Sera; Masao Kubo; Masahiro Fujita
+Xwire: Efficient Single Wire Addition And Removal Beyond Redundancy | Chih-Wei (Jim) Chang; Malgorzata Marek-Sadowska
+Recognizing Input Equivalence in Digital Logic | David E. Wallace
+@session Session 10: Synthesis & Optimization |
+Concurrent Extraction of Partial Kernels with Timing Consideration | Peyman Rezvani; Massoud Pedram
+Multi-Domain Communication Scheduling For FPGA-based Logic Emulation | Murali Kudlugi; Russell Tessier
+A Cascade Realization of Multiple-Output Function for Reconfigurable Hardware | Tsutomu Sasao; Munehiro Matsuura; Yukihiro Iguchi
+A Case Study in IP Functional Customization: The UART 16550 | Jiong Xie; Soha Hassoun
+@session Session 11: Posters |
+Logic-Timing Simulation using the Degradation Delay Model | J. Juan-Chico; M.J. Bellido; P. Ruiz-de-Clavijo; C.J. Jimenez; C. Baena; M. Valencia
+Symbolic Algebraic Multi-Terminal Binary Decision Diagrams with Applications to RTL Verification | Priyank Kalla; Zhihong Zeng; Maciej J. Ciesielski
+Efficient and Effective Redundancy Removal for Million-Gate Circuits | Michel Berkelaar; Koen van Eijk
+Multi-Valued Multi-Level Network Decomposition | Minxi Gao; Robert Brayton
+A Redesign Method Based on Evaluating Quantified Boolean Formulae | Masao Kubo; Masahiro Fujita
+Standard Cell Partition Size Variance and its Effect on Physical Design | Theodore W. Manikas; Gerald R. Kane
+@session Session 12: Verification and Testing |
+Verification of Integer Multipliers on the Arithmetic Bit Level | Dominik Stoffel; Wolfgang Kunz
+ART: A Functional Test Program Generation Tool | Farzan Fallah; Koichiro Takayama
+MINCE: A Static Global Variable-Ordering for SAT and BDD | Fadi A. Aloul; Igor L. Markov; Karem A. Sakallah
+Coverage-Directed Generation of Biased Random Inputs for Functional Validation of Sequential Circuits | S. Tasiran; F. Fallah; D.G. Chinnery; S.J. Weber; K. Keutzer
+@session Session 13: BDDs |
+Backtrack Search Using ZBDDs | Fadi A. Aloul; Maher N. Mneimneh; Karem A. Sakallah
+BDD Decomposition for the Synthesis of High Performance PTL Circuits | Rupesh S. Shelar; Sachin S. Sapatnekar
+Heuristics for Mod2-OBDD Minimization | Christoph Meinel; Harald Sack
+Design of a Pointerless BDD Package | Geert Janssen
+Hierarchical Image Computation with Dynamic Conjunction Scheduling | Christoph Meinel; Christian Stangier
+@session Session 14: Power and Timing Analysis |
+A Path-based Method for Statistical Delay Calculation Dealing with Correlations Due to Reconverging Paths | Etienne Jacobs
+An Impulse-train Approach to Statistical Timing Analysis | Srinath R. Naidu
+ALBORZ: Address Level Bus Power Optimization | Yazdan Aghaghiri; Farzan Fallah; Massoud Pedram

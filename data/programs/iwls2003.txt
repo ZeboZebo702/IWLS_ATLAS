@@ -1,0 +1,72 @@
+# IWLS 2003 (12th)
+# source: https://www.iwls.org/iwls2003/program.html (fetched 2026-12-02)
+# Typos of the page corrected: "I. Makov" -> "I. Markov" (with K. Patel and J. Hayes, as in 2004);
+# "T, Matsumoto" and "M, Fujita" -> "T. Matsumoto", "M. Fujita".
+# "N. Azmard" -> "N. Azemard" (Nadine Azemard, as in 2004).
+@session Layout-Aware Synthesis | Victor Kravets
+Layout Driven Synthesis of Data Path Circuits using Arithmetic Reasoning | I. Neumann; D. Stoffel; M. Berkelaar; W. Kunz
+Checkerboard: A Regular Structure and Its Synthesis | F. Mo; R. Brayton
+A Fast Kernel Placement Algorithm for Placement-Aware Logic Synthesis | S. Chatterjee; R. Brayton
+@session Poster Session 1 |
+Roth-Karp Decomposition Combining Functional and Structural Techniques | A. Martinelli; R. Krenz; E. Dubrova
+Metric Definition for Circuit Speed Optimization | X. Michel; A. Verle; P. Maurine; N. Azemard; D. Auvergne
+Synthesis of a Single-Dual-Single Wrapper for a Generalized Synchronous Variable Computation Time Arithmetic Unit | E. Kim; H. Saito; J. Lee; D. Lee; H. Nakamura; T. Nanya
+Recursive Multi-level Circuit Clustering for Minimum Delay | M. Dehkordi; S. Brown
+Power-Aware Issue Queue Design for Speculative Instructions | T. Moreshet; I. Bahar
+Depth-Bounded Communication Complexity for Distributed Computation | R. Jiang; R. Brayton
+Evaluating Circuit Reliability Under Probabilistic Gate-Level Fault Models | K. Patel; I. Markov; J. Hayes
+BDD-Based Boolean Satisfiability using Search Space Pruning | S. Gopalakrishnan; V. Durairaj; P. Kalla
+Debug Methodology for Arithmetic Circuits based on Architecture Library Mapping | M. Kubo; T. Matsumoto; M. Fujita
+Function-driven Linearly Independent Expansions of Boolean Functions and Their Application to Synthesis of Reversible Circuits | P. Kerntopf; M. A. Perkowski
+An Integrated Framework for Efficient Verification and Validation | N. Shekhar; P. Kalla
+Bit-Level Systolic Array-based Genetic Accelerator | G.-Y. Song; J.-J. Lee
+@session Advances in Logic Synthesis | Hamid Savoj
+Cyclic Combinational Circuits: Analysis for Synthesis | M. Riedel; J. Bruck
+Optimal Parallel-Prefix Adders using a Dynamic Programming Algorithm | J. Liu; S. Zhou; H. Zhu; K.-T. Tseng; C. K. Cheng
+Fast Multi-level Logic Optimization using Local Transformations | P. Farm; E. Dubrova
+Structural Detection of Symmetries in Boolean Functions | G. Wang; A. Kuehlmann; A. Sangiovanni-Vincentelli
+@session Sequential Optimization and Analysis | Leon Stok
+REVERSE: Efficient Sequential Verification for Retiming | M. Mneimneh; K. Sakallah
+A Safe and Complete Gate-Level Register Retiming Algorithm | B. van Antwerpen; M. Hutton; G. Baeckler; R. Yuan
+Compositionally Progressive Solutions of Synchronous Language Equations | N. Yevtushenko; T. Villa; R. Brayton; A. Petrenko; A. Sangiovanni-Vincentelli
+Applying Implication-based Multi-Cycle Path Analysis to Industrial Designs | H. Higuchi
+@session Poster Session 2 |
+Memory Efficient and Fast Boolean Matching for Large Functions Using Rectangle Representation | M. Hutter; M. Scheppler
+Folded Logic Decomposition | D. Wu; J. Zhu
+Modified Reconstructability Analysis to Implement a Novel Multi-Level Boolean Circuit Decomposition | A. Al-Rabadi
+On the Use of Autocorrelation Coefficients in the Identification of Three-Level Decompositions | J. Rice; J. Muzio
+High-Level Synthesis of Asynchronous Systems using Transformational Approaches | D. Yoo; D. Lee
+Non-Crossing Ordered BDD for Physical Synthesis of Regular Circuit Structure | A. Cao; C. Koh
+Minimization of Average Path Length in BDDs by Variable Reordering | S. Nagayama; A. Mishchenko; T. Sasao; J. Butler
+Mapping Logic for Multiplexer-Based FPGAs | E. S. Vadlamani; M. B. Srinivas; R. Dasari; S. K. Kotikalapudi
+Multi-Valued Optimization on Post Logic Networks | Y. Li; R. Brayton
+Asymptotically Optimal Regular Synthesis of Quantum Networks | D. Maslov; G. Dueck
+A Comparison of Generators for Testing Sequential Circuits Using BIST | J. Zhong; J. Muzio
+@session Verification | Mukul Prasad
+Efficient Symbolic Model Checking using Partitioned-OBDDs | S. Iyer; C. Stangier; D. Sahoo; A. Narayan; J. Jain
+Equivalence Checking of Dissimilar Circuits | E. Goldberg; Y. Novikov
+Equivalence Checking of C-based Hardware Descriptions by Using Symbolic Simulation and Program Slicer | T. Matsumoto; H. Saito; M. Fujita
+Retargetable Code Generation Based on Finite State Machine and Boolean Satisfiability | K. Seto; M. Fujita; K. Asada
+@session SAT, Multi-valued Analysis and Non-determinism | Karem Sakallah
+CAMA: A Multi-Valued Satisfiability Solver | C. Liu; A. Kuehlmann; M. Moskewicz
+Learning Schemes in 0-1 ILP | D. Chai; A. Kuehlmann
+Exploring Multi-Valued Minimization Using Binary Methods | A. Mishchenko; R. Brayton; T. Sasao
+A Theory of Non-Deterministic Networks | R. Brayton; A. Mishchenko
+@panel Panel: Faults and Uncertainty: Do We Need a Totally New Approach to Properly Address These Problems? | Iris Bahar [moderator]; Radu Marculescu; Sani Nassif; Eric Rotenberg; Lou Scheffer
+@session Asynchronous Synthesis | Robert Brayton
+A Concurrent Model for De-Synchronization | J. Cortadella; A. Kondratyev; L. Lavagno; C. Sotiriou
+Early Output Logic using Anti-Tokens | C. Brej; J. Garside
+Verification of Timed Circuits with Symbolic Delays | R. Clariso; J. Cortadella
+@session Frontiers in Synthesis | Alan Mishchenko
+@invited Introduction to Reversible Logic | I. L. Markov
+Templates for Toffoli Network Synthesis | D. Maslov; G. Dueck; D. M. Miller
+Scalable Simplification of Reversible Logic Circuits | V. Shende; A. Prasad; K. Patel; I. L. Markov; J. Hayes
+A Probabilistic-based Design Methodology for Nano-scale Computer Architecture | J. Chen; R. Mundy; I. Bahar
+@session Focus Group Presentations | Etienne Jacobs
+@talk Looking Back at the IWLS 1997 Focus Groups | L. Stok
+@talk Benchmark Activity Presentation | P. Kudva; I. L. Markov
+@session New Ideas in Synthesis | Michel Berkelaar
+An Information Theoretic Approach to Logic Evaluation | Y. Jiang; R. Brayton
+On Sub-optimality and Scalability of Logic Synthesis Tools | I. L. Markov; J. Roy
+Logic Styles for High Performance and Low Power | D. Samanta; A. Pal
+Dynamic Fault-Tolerance Management in Failure-Prone and Battery-Powered Systems | P. Stanley-Marbell; D. Marculescu

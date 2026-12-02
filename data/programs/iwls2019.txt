@@ -1,0 +1,36 @@
+# IWLS 2019 (28th)
+# source: https://www.iwls.org/iwls2019/program.php (fetched 2026-12-02)
+# Affiliations left out. Session chairs are "TBD" on the page. The two poster
+# sessions list the same five posters; they are kept once.
+@keynote Logic Synthesis Challenges in EDA Industry | Patrick Vuillod
+@session Session 1: New Bounds and Minimum Circuits for Logic Optimization |
+The Complexity of Self-Dual Monotone 7-Input Functions | Eleonora Testa; Winston Haaswijk; Mathias Soeken; Giovanni De Micheli
+An Improved Bounds on the Number of Variables to Represent Index Generation Functions using Linear Decompositions | Tsutomu Sasao
+Enumeration of Minimum Circuit Structures | Siang-Yun Lee; Jie-Hong R. Jiang; Alan Mishchenko; Robert Brayton
+@session Session 2: Specialized Optimization: QBF and IIG Functions |
+Quantifier Localization for DQBF | Aile Ge-Ernst; Christoph Scholl; Ralf Wimmer
+On Irreducible Index Generation Functions | Tsutomu Sasao; Kyu Matsuura; Yukihiro Iguchi
+@session Poster Session |
+Efficiently mapping applications to heterogeneous systems | Hiwot Kassa; Tarunesh Verma; Todd Austin; Valeria Bertacco
+Parallel Combinational Equivalence Checking | Vinicius Possani; Alan Mishchenko; Renato Ribas; Andre Reis
+fiction: An Open Source Framework for the Design of Field-coupled Nanocomputing Circuits | Marcel Walter; Robert Wille; Frank Sill Torres; Daniel Große; Rolf Drechsler
+A Simple BDD Package without Variable Reordering and Its Application to Logic Optimization with Permissible Functions | Yukio Miyasaka; Alan Mishchenko; Masahiro Fujita
+Defect-Tolerance CMOL Mapping Optimization Based on Defective Cell Reuse | Yinshui Xia; Xiaojing Zha
+@session Session 3: Synthesis for Quantum and Approximate Computing |
+ROS: Resource constrained oracle synthesis for quantum computers | Giulia Meuli; Mathias Soeken; Martin Roetteler; Giovanni De Micheli
+Automatic Preparation of Uniform Quantum States Utilizing Boolean Functions | Fereshte Mozafari; Mathias Soeken; Giovanni De Micheli
+Advanced Ordering Search for Multi-Level Approximate Logic Synthesis | Chang Meng; Paul Weng; Sanbao Su; Weikang Qian
+@keynote How Designing Machine Learning Hardware Can Go Wrong, and What To Do About It | Bryan Bowyer
+@session Session 4: Advances in Majority and Threshold Logic Synthesis |
+Searching Parallel Separating Hyperplanes for Effective Threshold Logic Function Compression | Siang-Yun Lee; Nian-Ze Lee; Jie-Hong Roland Jiang
+Improving Logic Optimization in Sequential circuits using Majority-inverter Graphs | Walter Lau Neto; Xifan Tang; Max Austin; Luca Amaru; Pierre-Emmanuel Gaillardon
+@session Session 5: Circuit and Design Considerations in Synthesis |
+Automated Timing Constraint Generation for Pulse Gate Circuits | David McCarthy; Merritt Miller; Forrest Brewer
+Automatic Conversion from Flip-flop to 3-phase Latch-based Designs | Huimei Cheng; Yichen Gu; Peter Beerel
+@keynote Algebra, Proofs and Multipliers | Armin Biere
+@session Session 6: More Multipliers! |
+GenMul: Generating Architecturally Complex Multipliers to Challenge Formal Verification Tools | Alireza Mahzoon; Daniel Grosse; Rolf Drechsler
+Searching for best Karatsuba recurrences | Cagdas Calik; Morris Dworkin; Nathan Dykas; Rene Peralta
+@session Session 7: Dataflow Optimization and CNN Based Synthesis |
+Performance Optimization of Dataflow Circuits | Lana Josipovic; Andrea Guerrieri; Paolo Ienne; Jordi Cortadella
+Towards a Novel Logic Synthesis Framework Supervised by Convolutional Neural Network | Max Austin; Walter Lau Neto; Luca Amaru; Xifan Tang; Pierre-Emmanuel Gaillardon

@@ -1,0 +1,35 @@
+# IWLS 2018 (27th)
+# source: https://www.iwls.org/iwls2018/program.php (fetched 2026-12-02)
+# Affiliations left out. Page typo "Yinshui Xiai" -> Yinshui Xia.
+@session Keynote 1 | Pierre-Emmanuel Gaillardon
+@keynote The Circuit Complexity Project at NIST | Rene Peralta
+@session Session 1: Synthesis Packages and Toolkits | Luca Amaru
+Integrating an AIG Package, Simulator, and SAT Solver | Alan Mishchenko; Robert Brayton
+The EPFL Logic Synthesis Libraries | Mathias Soeken; Heinz Riener; Winston Haaswijk; Giovanni De Micheli
+Parallel AIG Rewriting | Vinicius Neves Possani; Yi-Shan Lu; Alan Mishchenko; Keshav Pingali; Renato Perez Ribas; Andre Inacio Reis
+@session Session 2: Quantum Logic, Reversible Logic, and Multi-Level Logic | Dirk Stroobandt
+Estimating Single-Target Gate T-count using Spectral Classification | Giulia Meuli; Mathias Soeken; Martin Roetteler; D. Michael Miller; Matthew Amy; Nathan Wiebe; Giovanni De Micheli
+Reversible Logic Synthesis for Incompletely Specified Functions | He-Teng Zhang; Jie-Hong Roland Jiang
+Exact Multi-Level Logic Benchmark Generation | Walter Lau Neto; Felipe Dos Santos Marranghello; Vinicius Neves Possani; André Inácio Reis; Renato Perez Ribas
+@session Session 3: Arithmetic and Logic | Alan Mishchenko
+Logic Synthesis for Multiple-Output Linear Circuits | Tsutomu Sasao
+A Canonicalization Procedure of Threshold Logic Functions and Its Applications | Siang-Yun Lee; Nian-Ze Lee; Jie-Hong Roland Jiang
+Craig Interpolants in Finite Fields using Algebraic Geometry: Theory and Application | Utkarsh Gupta; Irina Ilioaea; Priyank Kalla; Florian Enescu; Vikas Rao; Arpitha Srinath
+@session IWLS 2018 Programming Contest: All the Best! | Mathias Soeken
+@session Keynote 2 | Giovanni De Micheli
+@keynote Looking Outside CMOS | Antun Domic
+@session Session 4: Decomposition and Rewriting | Vinicius Callegaro
+Support-Reducing Functional Decomposition for FPGA Technology Mapping | Lucas Machado; Jordi Cortadella
+Structural Rewriting in XOR-Majority Graph | Zhufei Chu; Mathias Soeken; Yinshui Xia; Lunyao Wang
+@session Session 5: Verification and Security | Mayur Bubna
+Coverage-Guided CTL Property Enumeration for Understanding Models of Reactive Systems | Gianluca Martino; Heinz Riener; Goerschwin Fey
+SWAN: Hardware Trojan Security With Ambiguous Netlists | Timothy Linscott; Valeria Bertacco; Todd Austin; Opeoluwa Matthews
+@session Keynote 3 | Jie-Hong Roland Jiang
+@keynote MemComputing with Self-Organizing Logic Gates | Massimiliano Di Ventra
+@session Poster Session |
+Patch Function Input Selection Methods for Efficient Multi-Target Rectification | Yusuke Kimura; Amir Masoud Gharehbaghi; Masahiro Fujita
+Resolving Unknown Components in Arithmetic Circuits using Computer Algebra Methods | Vikas Rao; Utkarsh Gupta; Irina-Georgeana Ilioaea; Priyank Kalla; Florian Enescu
+@session Session 6: Random or Not Random | Masahiro Fujita
+Bit-Flip Errors Detection using Random Partial Don't-Care Keys for a Soft-Error-Tolerant TCAM | Infall Syafalni; Tsutomu Sasao; Xiaoqing Wen
+Using Resolution Splitting to Enhance Performance of Deterministic Bit-Stream Computing | M. Hassan Najafi; Sayed Abdolrasoul Faraji; Bingzhe Li; David Lilja; Kia Bazargan
+Fast-Converging, Scalable, Deterministic Bit-Stream Computing using Low-Discrepancy Sequences | M. Hassan Najafi; David Lilja; Marc Riedel

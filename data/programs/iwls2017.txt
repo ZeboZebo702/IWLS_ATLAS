@@ -1,0 +1,42 @@
+# IWLS 2017 (26th)
+# source: https://www.iwls.org/iwls2017/program.php (fetched 2026-12-02; the page says "Preliminary Program")
+# Affiliations left out. Page typo "Luca AMaru" -> Luca Amaru.
+@session Special Session on Advances in Formal Verification | Alan Mishchenko
+@invited Programming Constraint Services with Z3 | Nikolaj Bjorner
+@invited Industrial Scale Formal Verification Using ACL2 Theorem Prover | Anna Slobodova
+@invited Safety across the HW/SW interface - can Formal Methods meet the challenge? | Wolfgang Kunz
+@session Session 1 - Let's Get Warmed Up: Logic Synthesis | Elena Dubrova
+Deep Learning for Logic Optimization | Winston Haaswijk; Edo Collins; Benoit Seguin; Mathias Soeken; Sabine Süsstrunk; Frédéric Kaplan; Giovanni De Micheli
+Exact Synthesis For Logic Synthesis Applications With Complex Constraints | Eleonora Testa; Mathias Soeken; Odysseas Zografos; Francky Catthoor; Giovanni De Micheli
+Anubis: A new benchmark for incremental synthesis | Rafael Trapani Possignolo; Nursultan Kabylkas; Jose Renau
+@session Session 2 - More Synthesis: Engineering Change Order, Synthetic Biology, Stochastic Computing | Luca Amaru
+Sequential Engineering Change Order under Retiming and Resynthesis | Nian-Ze Lee; Victor Kravets; Jie-Hong Roland Jiang
+Synthesis and Optimization of Recombinase-Based Genetic Circuits | Chun-Ning Lai; Jie-Hong Roland Jiang
+Design of Reliable Stochastic Number Generators Using Emerging Devices for Stochastic Computing | Meng Yang; Weikang Qian
+@session Poster Session |
+SAT-Based Optimization with Don't Cares Revisited | Alan Mishchenko; Robert Brayton; Ana Petkovska; Mathias Soeken
+On Affine Equivalence of Logic Functions | Tsutomu Sasao; Masato Maeta
+Cut Generation for Reverse Engineering of Gate-Level Netlists | Baruch Sterin; Mathias Soeken; Giovanni De Micheli; Robert Brayton
+Variable Reordering in Binary Decision Diagrams | Chuan Jiang; Junaid Babar; Gianfranco Ciardo; Andrew Miner; Benjamin Smith
+@session IWLS 2017 Programming Contest: "Y Logic Synthesis" | Mathias Soeken
+@talk Programming Contest, 3rd prize (EPFL team) | Winston Haaswijk
+@talk Programming Contest, 2nd prize (NTU team) | Chun-Ning Lai; Kuan-Hua Tu; Nian-Ze Lee; Li-Cheng Chen; Jie-Hong Roland Jiang
+@talk Programming Contest, 1st prize (UFRGS team) | Felipe Marranghello; Jody Matos; Gilson Webber; Vinicius Callegaro; Augusto Neutzling; Andre Reis; Renato Ribas
+@talk Update on the EPFL benchmark best result submissions | Mathias Soeken
+@session Keynote 1 | Pierre-Emmanuel Gaillardon
+@keynote DA Perspectives and Futures: An Update | Andrew B. Kahng
+@session Keynote 2 | Jie-Hong Roland Jiang
+@keynote Machine Learning in Formal Verification | Manish Pandey
+@session Session 3 - Designer's Best Friends: XAIGs, BDDs, and MAJ | Tsutomu Sasao
+On XAIG Rewriting | Ivo Háleček; Petr Fišer; Jan Schmidt
+Functional Decomposition Using Majority | Zhufei Chu; Mathias Soeken; Yinshui Xia; Giovanni De Micheli
+A Divide and Conquer Factoring Algorithm for Read-Once Functions | Vinicius Callegaro; Felipe Marranghello; Mayler Martins; Renato Ribas; Andre Reis; Marek Perkowski
+@session Session 4 - Is Everything Correct?: Verification | Dirk Stroobandt
+Property Directed Reachability with Word Level Abstraction | Yen-Sheng Ho; Alan Mishchenko; Robert Brayton
+Enhancing PDR/IC3 with Localization Abstraction | Yen-Sheng Ho; Alan Mishchenko; Robert Brayton; Niklas Een
+Boolean Grobner Basis Reductions on Datapath Circuits Using the Unate Cube Set Algebra | Utkarsh Gupta; Priyank Kalla; Vikas Rao
+@session Session 5 - Last, not least: High-level, Compilation, and Mapping | Vinicius Callegaro
+Power-Driven Simultaneous Scheduling and Module Selection in HLS using Global Probability Maps | Xiuyan Zhang; Shantanu Dutt
+Advanced Datapath Synthesis using Graph Isomorphism | Cunxi Yu; Mihir Choudhury; David J. Geiger; Andrew Sullivan; Maciej Ciesielski
+SAT-Based Area Recovery in Structural Technology Mapping | Bruno De O. Schmitt; Alan Mishchenko; Robert K. Brayton
+A Compiler for Parallel and Resource-Constrained Programmable in-Memory Computing | Giulia Meuli; Mathias Soeken; Pierre-Emmanuel Gaillardon; Giovanni De Micheli

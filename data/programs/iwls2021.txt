@@ -1,0 +1,44 @@
+# IWLS 2021 (30th), virtual
+# source: https://www.iwls.org/iwls2021/program.php (fetched 2026-12-02)
+# Affiliations left out. Page typos: "Giovanni De Michel" -> De Micheli, "Heinz Riene" -> Riener.
+# Contest team talks name teams, not people, so they are not listed.
+@session Keynote 1 | Luca Amaru
+@keynote QED and Symbolic QED: Dramatic Advances in Hardware Verification, Debug, and Security | Subhasish Mitra
+@session Session 1: Logic Synthesis & Optimization | Alan Mishchenko
+Boolean Rewriting Strikes Back: Reconvergence-Driven Windowing Meets Resynthesis | Heinz Riener; Siang-Yun Lee; Alan Mishchenko; Giovanni De Micheli
+From Logic to Gates: A Versatile Mapping Approach to Restructure Logic | Alessandro Tempia Calvino; Heinz Riener; Shubham Rai; Giovanni De Micheli
+Structure Aware Partitioning for Mixed Logic Synthesis | Ashton Snelgrove; Scott Temple; Pierre-Emmanuel Gaillardon
+Exploring Logic Gates Susceptibility and Circuit Mapping in Reliability Analysis | Matheus Pontes; Rafael Schvittz; Leomar S. Rosa Junior; Paulo F. Butzen
+@session Programming Contest: Presentation and Results | Alan Mishchenko; Satrajit Chatterjee; Gai Liu
+@session Special Session: Machine Learning for Logic Synthesis and Vice-Versa | Cunxi Yu
+@invited Nanosecond Inference Engines for Particle Detectors | Claudionor Coelho; Thea Klaeboe Aarrestad
+@invited Learning-based Techniques for Automatic Logic Optimization | Pierre-Emmanuel Gaillardon
+@invited Logic Synthesis for Hardware Accelerators | Alan Mishchenko
+@session Keynote 2 | Vinicius Callegaro
+@keynote Circuit Learning: A Classical Problem from a Modern Perspective | Jie-Hong Roland Jiang
+@session Session 2: Approximation and Correctness of Logic Design | Gai Liu
+RUCA: RUntime Configurable Approximate Circuits with Self-Correcting Capability | Jingxiao Ma; Sherief Reda
+A method to join the On-set and Off-set of an incompletely boolean function into a single BDD | Renato D. Peralta; João P. Nespolo; Paulo F. Butzen; Mariana L. Kolberg; André I. Reis
+On the Rectification of Finite Field Arithmetic Circuits Using Computer Algebra Techniques | Vikas Rao; Haden Ondricek; Priyank Kalla; Florian Enescu
+Two-Level Approximate Logic Synthesis | Gabriel Ammes; Walter Lau Neto; Paulo F. Butzen; Pierre-Emmanuel Gaillardon; Renato Ribas
+@session Session 3: When Synthesis Meets Machine Learning | Walter Lau Neto
+On A Design of Multi-Layer LUT Networks | Tsutomu Sasao
+Henkin Synthesis: DQBF meets Machine Learning | Priyanka Golia; Subhajit Roy; Kuldeep S. Meel
+Two Methods Based on AIG Constant Propagation to Reduce Neural Network Circuits | Augusto Berndt; Cristina Meinhardt; Andre Reis; Paulo F. Butzen
+Unit Time Modelling of Asynchronous and Pulse-Gate Circuits | David McCarthy; Forrest Brewer
+@session Session 4: Machine Learning for Logic Synthesis | Jody Matos
+A Supervised Learning Approach for Technology Mapping | Walter Lau Neto; Matheus Trevisan Moreira; Yingjie Li; Luca Amaru; Cunxi Yu; Pierre-Emmanuel Gaillardon
+Quantized Neural Network Synthesis for Direct Logic Circuit Implementation | Yu-Shan Huang; Jie-Hong Roland Jiang; Alan Mishchenko
+RL-Guided Runtime-Constrained Heuristic Exploration for Logic Synthesis | Yasasvi V. Peruvemba; Shubham Rai; Kapil Ahuja; Akash Kumar
+@session Keynote 3 | Mathias Soeken
+@keynote Superconducting accelerators: circuits, design and synthesis | Giovanni De Micheli
+@session Session 5: Physical Synthesis and Synthesis for Emerging Technologies | Weikang Qian
+Irredundant Buffer and Splitter Insertion and Scheduling-Based Optimization for AQFP Circuits | Siang-Yun Lee; Heinz Riener; Giovanni De Micheli
+Constraint-based hierarchical placement for FPGAs | Yukio Miyasaka; Alan Mishchenko; John Wawrzynek
+Linear Feedback Shift Register Reseeding for Stochastic Circuit Repairing and Minimization | Chen Wang; Weikang Qian
+Optimizing Adiabatic Quantum-Flux-Parametron (AQFP) Circuits using Exact Methods | Dewmini Sudara Marakkalage; Heinz Riener; Giovanni De Micheli
+@talk EPFL Benchmark Results Update | Alessandro Tempia Calvino; Heinz Riener
+@session Session 6: Formal Methods and Applications | Eleonora Testa
+A Circuit-Based SAT Solver for Logic Synthesis | He-Teng Zhang; Jie-Hong Jiang; Alan Mishchenko
+Compatible Equivalence Checking of X-Valued Circuits | Yu-Neng Wang; Yun-Rong Luo; Po-Chun Chien; Ping-Lun Wang; Hao-Ren Wang; Wan-Hsuan Lin; Jie-Hong Roland Jiang; Chung-Yang Ric Huang
+Polynomial Formal Verification of Prefix Adders | Alireza Mahzoon; Rolf Drechsler

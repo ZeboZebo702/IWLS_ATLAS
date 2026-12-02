@@ -1,0 +1,46 @@
+# IWLS 2023 (32nd)
+# source: https://www.iwls.org/iwls2023/program.php (fetched 2026-12-02)
+# Affiliations and paper numbers left out.
+@session Keynote | Cunxi Yu
+@keynote Design Automation for Quantum Computing: How to (Not) Re-invent the Wheel for an Emerging Technology | Robert Wille
+@session Session 1 - Advancements in Technology Mapping | Alan Mishchenko
+Technology Mapping for Beyond-CMOS Circuitry with Unconventional Cost Functions | Dewmini Marakkalage; Marcel Walter; Siang-Yun Lee; Robert Wille; Giovanni De Micheli
+EasyMap: Improving Technology Mapping via Exploration-Enhanced Heuristics and Adaptive Sequencing | Peiyu Wang; Anqi Lu; Xing Li; Junjie Ye; Lei Chen; Mingxuan Yuan; Jianye Hao; Junchi Yan
+MapBuf: Simultaneous Technology Mapping and Buffer Insertion for HLS Performance Optimization | Hanyu Wang; Carmine Rizzi; Lana Josipović
+@session Session 2 - Advancements in Logic Synthesis | Xiaoqing Xu
+EffiSyn: Efficient Logic Synthesis with Dynamic Scoring and Pruning | Xing Li; Lei Chen; Jiantang Zhang; Weihua Sheng; Mingxuan Yuan
+Maximum Fanout-Free Window Enumeration: Towards the Local Multi-Output Sub-structure Synthesis | Ruofei Tang; Xuliang Zhu; Lei Chen; Xing Li; Xin Huang; Mingxuan Yuan; Weihua Sheng; Jianliang Xu
+Transduction Method for AIG Minimization | Yukio Miyasaka
+DAG-Aware Synthesis Orchestration | Yingjie Li; Mingju Liu; Alan Mishchenko; Cunxi Yu
+@session Special Session 1 - Synthesis and Verification from an Industrial Perspective | Lana Josipović
+@invited Formalization of synthesis tasks to improve chip design | Victor Kravets
+@invited Data Path Verification Challenges in High-Level Verification | Attila Jurecska
+@invited Word level abstraction in synthesis and how it can improve "everything"! | Ankush Sood
+@session Poster Presentation | Stefan Nikolić
+Design Automation for Cryogenic CMOS Circuits | Victor M. van Santen; Marcel Walter; Florian Klemme; Shivendra Singh Parihar; Girish Pahwa; Yogesh Chauhan; Robert Wille; Hussam Amrouch
+Semi-Tensor Product based Circuit Simulation for SAT sweeping | Hongyang Pan; Ruibing Zhang; Yinshui Xia; Lunyao Wang; Zhufei Chu
+A framework for the decomposition of Petri nets and transition systems | Viktor Teren; Jordi Cortadella; Tiziano Villa
+Automated Formal Verification Methodology for MAGIC Design Style Based In-Memory Computing | Chandan Kumar Jha; Khushboo Qayyum; Kemal Çağlar Coşkun; Simranjeet Singh; Muhammad Hassan; Rainer Leupers; Farhad Merchant; Rolf Drechsler
+@session Session 3 - Advancements in Circuit Minimization and Simplification | Siang-Yun Lee
+Circuit Minimization with Exact Synthesis: From QBF Back to SAT | Franz Reichl; Friedrich Slivovsky; Stefan Szeider
+WolFEx: Word-Level Function Extraction and Simplification from Gate-Level Arithmetic Circuits | Kuo-Wei Ho; Tian-Fu Chen; Shao-Ting Chung; Yu-Wei Fan; Che Cheng; Cheng-Han Liu; Jie-Hong Roland Jiang
+Technology Mapping Using Multi-output Library Cells | Alessandro Tempia Calvino; Giovanni De Micheli
+Mapping and Retiming Revisited | Alan Mishchenko; Robert Brayton; Masahiro Fujita
+@session Keynote | Giovanni De Micheli
+@keynote Advanced Logic Synthesis Techniques for High-Performance Industrial Circuit Design | Patrick Vuillod
+@session Session 4 - Logic Optimization | Winston Haaswijk
+Multiplicative Complexity Optimization Based on Boolean-Difference Resubstitution | Sen Liu; Hongyang Pan; Yinshui Xia; Lunyao Wang; Zhufei Chu
+Boolean Decomposition Revisited | Alan Mishchenko; Robert Brayton; Alessandro Tempia Calvino; Giovanni De Micheli
+@session Session 5 - Emerging trends and technologies for synthesis | Christian Pilato
+Thinking Outside the Clock: Physical Design for Field-coupled Nanocomputing with Deep Reinforcement Learning | Simon Hofmann; Marcel Walter; Lorenzo Servadei; Robert Wille
+Customizable On-the-fly Design Space Exploration for Logic Optimization of Emerging Technologies | Siang-Yun Lee; Heinz Riener; Giovanni De Micheli
+Delirious Representations: Enhancing Predictive Systems with Flexible Numeric and Symbolic Domain Integration | Bernhard Gstrein; Armin Biere
+The Combinational-Complexity Game For Symmetric Functions | Andrea Costamagna; Alan Mishchenko; Giovanni De Micheli
+@session Special Session 2 - Synthesis for Hardware Security | Satrajit Chatterjee
+@invited Enhancing Hardware Security and Trust with High-Level Design Methods | Christian Pilato
+@invited A Security-aware and LUT-based CAD Flow for the Physical Synthesis of hASICs | Samuel Pagliarini
+@invited Designing Secure Hardware Using Reconfigurable Field-Effect Transistors | Nima Kavand
+@talk EPFL Benchmark Results Update | Alessandro Tempia Calvino
+@session Session 6 - Verification | Marcel Walter
+Datapath Verification via Word-Level E-Graph Rewriting | Samuel Coward; Emiliano Morini; Bryan Tan; Theo Drane; George Constantinides
+Automatic Inductive Invariant Generation for Scalable Dataflow Circuit Verification | Jiahui Xu; Lana Josipović

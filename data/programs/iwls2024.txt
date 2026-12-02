@@ -1,0 +1,41 @@
+# IWLS 2024 (33rd)
+# source: https://www.iwls.org/iwls2024/program.php (fetched 2026-12-02)
+# Affiliations and paper numbers left out.
+@session Keynote 1 | Lana Josipović
+@keynote Can AI Design and Verify Your Design? | Ziyad Hanna
+@session Session 1: Resubstitution Revisited | Siang-Yun Lee
+Information Graph-Based Resubstitution For Networks of Look-Up Tables | Andrea Costamagna; Alessandro Tempia Calvino; Alan Mishchenko; Giovanni De Micheli
+Post-Mapping Resubstitution For Area-Oriented Optimization | Andrea Costamagna; Alessandro Tempia Calvino; Alan Mishchenko; Giovanni De Micheli
+@session Session 2: New Flavours of Logic Synthesis | Stefan Nikolić
+Randomized transduction for high-effort logic synthesis | Yukio Miyasaka; Alan Mishchenko; John Wawrzynek; Dino Ruic; Xiaoqing Xu
+New Stories on the Structural Bias | Petr Fišer; Jan Schmidt
+Row-Shift Decompositions for Classification Functions: Application to Machine Learning Problems | Tsutomu Sasao
+Practical Boolean Decomposition for Delay-driven LUT Mapping | Alessandro Tempia Calvino; Alan Mishchenko; Giovanni De Micheli; Robert Brayton
+@session Session 3: Respecting Our Boundaries? | Dirk Stroobandt
+Recovering Hierarchical Boundaries in a Flat Netlist | Kuo-Wei Ho; Yu-Wei Fan; Jie-Hong Roland Jiang; Alan Mishchenko; Robert Brayton; Sean Weaver
+To Box or Not to Box: Preserving Special Logic Blocks in Technology-Independent Logic Optimization | Siang-Yun Lee; Heinz Riener
+@session Poster Session | Dirk Stroobandt
+Maelstrom: A Logic Synthesis Technique for Asynchronous Circuits | Karthi Srinivasan; Rajit Manohar
+Logic Synthesis with Generative Deep Neural Networks | Xihan Li; Xing Li; Lei Chen; Xing Zhang; Mingxuan Yuan; Jun Wang
+A Systematic Framework for Opportunistic Pruning of Deep Neural Networks on Edge Devices | Robert Viramontes; Azadeh Davoodi
+@session Special Session: Unconventional Cost Functions for Logic Synthesis | Petr Fišer
+@invited Logic Synthesis for Emerging Nanocircuits | Zhufei Chu
+@invited The Case for Planar Logic Synthesis: Crossing Costs in Nanotech | Marcel Walter
+@session Keynote 2 | Winston Haaswijk
+@keynote Symmetric Is Better: Can We Exploit Regularities in Logic Synthesis? | Valentina Ciriani
+@session Session 4: Verification | Heinz Riener
+SimGen: Simulation Pattern Generation for Efficient Equivalence Checking | Carmine Rizzi; Sarah Brunner; Alan Mishchenko; Lana Josipović
+Elevating Boolean Matching to the Word Level | Jiun-Hao Chen; Hsin-Ying Tsai; Kuo-Wei Ho; Jie-Hong Roland Jiang
+@session Session 5: More Logic Synthesis! | Alan Mishchenko
+Reducing Wire Crossings in Field-Coupled Nanotechnologies | Benjamin Hien; Marcel Walter; Robert Wille
+Insights from Basilisk: Are Open-Source EDA Tools Ready for a Multi-Million-Gate, Linux-Booting RV64 SoC Design? | Philippe Sauter; Thomas Benz; Paul Scheffler; Frank K. Gürkaynak; Luca Benini
+Enabling Scalable Sequential Synthesis and Formal Verification in an Industrial Flow | Eleonora Testa; Dewmini Marakkalage; Michael Quayle; Sudipta Kundu; Abhishek Kumar; Diptanshu Ghosh; Giulia Meuli; Giovanni De Micheli; Luca Amaru
+CRUSH: A Credit-Based Approach for Functional Unit Sharing in Dynamically Scheduled HLS | Jiahui Xu; Lana Josipović
+@talk EPFL Benchmark Results Update | Alessandro Tempia Calvino
+@session Keynote 3 | Giovanni De Micheli
+@keynote Toward Software-to-Atoms Open-Source RISC-V Computing Platforms: Is Open-Source Synthesis Ready for Prime Time? | Luca Benini
+@session Session 6: Machine Learning for Synthesis | Marcel Walter
+Global Crossover: An Evolution Strategy for Logic Synthesis | Hanyu Wang; Chang Meng; Giovanni De Micheli
+On Neural Networks for Automatic Test Pattern Generation | Lizi Zhang; Azadeh Davoodi
+HardCore Generation: Generating Hard UNSAT Problems for Data Augmentation | Joseph Cotnareanu; Zhanguang Zhang; Hui-Ling Zhen; Yingxue Zhang; Mark Coates
+GraSS: Combining Graph Neural Networks with Expert Knowledge for SAT Solver Selection | Zhanguang Zhang; Didier Chetelat; Joseph Cotnareanu; Amur Ghose; Wenyi Xiao; Hui-Ling Zhen; Yingxue Zhang; Jianye Hao; Mark Coates; Mingxuan Yuan

@@ -1,0 +1,67 @@
+# IWLS 2007 (16th)
+# source: https://www.iwls.org/iwls2007/IWLS2007Program.html (fetched 2026-12-02)
+# The page also gives affiliations; only names are kept here.
+@session Latching Values at Right Place and Time | Igor Markov
+Sequential Rewriting and Synthesis | Robert Brayton; Alan Mishchenko
+Minimizing Implementation Costs with End-to-End Retiming | Aaron Hurst; Alan Mishchenko; Robert Brayton
+FIFO Sizing for High-Performance Pipelines | Cristian Soviani; Stephen Edwards
+Fast Synthesis of Clock Gating from Existing Logic | Aaron Hurst
+@invited General-Purpose Computing on GPUs | John Owens
+@session Poster Session I |
+A Comparative Analysis of Gate Leakage and Performance of High-K Nanoscale CMOS Logic Gates | Saraju Mohanty; Elias Kougianos; Rabi Mahapatra
+Generation of Multiple Control Toffoli Network Templates | Gerhard Dueck; Dmitri Maslov
+A Statistic-based Approach to Testability Analysis | Chuang-Chi Chiou; Chun-Yao Wang
+Leakage Behavior in CMOS and PTL Logic Styles for Logical Synthesis Orientation | Paulo Butzen; Rodrigo Mancuso; Felipe Schneider; Leomar da Rosa Junior; Andre Reis; Renato Ribas
+Static Single Assignment Form and the Dominance Relation | Philip Brisk; Majid Sarrafzadeh
+A Dual-Vt Assignment Algorithm in SRAM Array Considering Process-Induced Vt Variations | Azadeh Davoodi; Jungseob Lee
+Optimizing Mixed-Radix Ling Adders using Integer Linear Programming | Yi Zhu; Jianhua Liu; Haikun Zhu; C.K. Cheng
+ExSDG: Unified Dependence Graph Representation of Hardware Design from System Level down to RTL for Formal Analysis and Verification | Tasuku Nishihara; Daisuke Ando; Takeshi Matsumoto; Masahiro Fujita
+Combinational and Sequential Mapping with Priority Cuts | Alan Mishchenko; Sungmin Cho; Satrajit Chatterjee; Robert Brayton
+Efficient MRF-based Noise-immune Sub-threshold Logic Circuit Design | Charu Nagpal; Rajesh Garg; Sunil Khatri
+@session Design Test, Debug, and Correction | Sunil Khatri
+Automatic Error Diagnosis and Correction for RTL Designs | Kai-hui Chang; Ilya Wagner; Valeria Bertacco; Igor Markov
+Automating Post-Silicon Debugging and Repair | Kai-hui Chang; Igor Markov; Valeria Bertacco
+Stimulus Generation for Constrained Random Simulation | Nathan Kitchen; Andreas Kuehlmann
+An Enhanced Sequential Test Generation Framework Based on Boolean Satisfiability | Feijun Zheng; Kwang-Ting Cheng; Xiaolang Yan
+@session Circuit Tradeoffs in Combinational Synthesis | Alan Mishchenko
+Technology Mapping Using a Fixed Delay and Variable Area-Power Model | Xinning Wang; Steven Burns
+Design of a Parallel-Prefix Adder Architecture with Efficient Timing-Area Tradeoff Characteristic | Sabyasachi Das; Sunil Khatri
+Timing-constrained Area Minimization Algorithm for Parallel Prefix Adders | Taeko Matsunaga; Yusuke Matsunaga
+Timing-Driven Synthesis for Fast Barrel Shifters | Sabyasachi Das; Sunil Khatri
+@invited Gene Regulatory Networks | Aniruddha Datta
+@session Synthesis for Reliable and Not So Reliable Circuits | Timothy Kam
+The Synthesis of Stochastic Logic for Nanoscale Computation | Weikang Qian; John Backes; Marc Riedel
+Probabilistic Decision Diagrams for Exact Probabilistic Analysis | Afshin Abdollahi
+Enhancing Design Robustness With Reliability-Aware Resynthesis and Logic Simulation | Smita Krishnaswamy; Stephen Plaza; Igor Markov; John Hayes
+Optimization for Timing-Robust Asynchronous Circuits Based on Eager Evaluation | Cheoljoo Jeong; Steve Nowick
+@session Poster Session II |
+Interdependency Study of Process and Design Parameter Scaling for Power Optimization of Nano-CMOS Circuits Under Process Variation | Saraju Mohanty; Elias Kougianos; Dhruva Ghai; Priyadarsan Patra
+Escaping Local Minima in Logic Synthesis | Eugene Goldberg
+A Non-ILP Based Threshold Logic Synthesis Methodology | Tejaswi Gowda; Sarma Vrudhula; Goran Konjevod
+Benchmarking Method and Designs Targeting Logic Synthesis for FPGAs | Joachim Pistorius; Mike Hutton; Alan Mishchenko; Robert Brayton
+Design, Synthesis and Evaluation of Heterogeneous FPGA With Mixed LUTs and Macro-Gates | Yu Hu; Satyaki Das; Lei He
+New Full Adder Cells for Sub-threshold Operations | Sreehari Veeramachaneni; Mayank Agarwal; Siddartha K; Rajashekhar Reddy M; Sri Harish Reddy M; Srinivas Mandalika
+Multiplexer Optimization for High-Level Synthesis of Static Single Assignment Form Programs | Philip Brisk; Majid Sarrafzadeh
+A Hardware Approach for Approximate, Efficient Logarithm and Antilogarithm Computations | Suganth Paul; Nikhil Jayakumar; Sunil Khatri
+A Robust Window-based Multi-node Minimization Technique using Boolean Relations | Jeff Cobb; Kanupriya Gulati; Sunil Khatri
+A Simple Approach to Partition a Set of Logic Input Variables | Reginaldo Tavares; Ricardo Reis
+@session Verification Advances | Christian Stangier
+Symmetry Detection for Large Multi-output Functions | Donald Chai; Andreas Kuehlmann
+Automated Extraction of Inductive Invariants to Aid Model Checking | Michael Case; Alan Mishchenko; Robert Brayton
+A Hybrid Approach for Equivalence Checking Between System Level and RTL Descriptions | Bijan Alizadeh; Masahiro Fujita
+MCjammer: An Adaptive Verification Tool for Multi-core and Multi-processor Designs | Ilya Wagner; Valeria Bertacco
+@session Provably Optimal and Practically Scalable Techniques for Synthesis | Valeria Bertacco
+Optimal Polynomial-Time Interprocedural Register Allocation for High-Level Synthesis Using SSA Form | Philip Brisk; Paolo Ienne; Ajay Verma
+Exploiting Symmetry in SAT Based Boolean Matching for Heterogeneous FPGA Technology Mapping | Yu Hu; Victor Shih; Rupak Majumdar; Lei He
+Fast Minimum-Register Retiming via Binary Maximum-Flow | Aaron Hurst; Alan Mishchenko; Robert Brayton
+A Linear Time Algorithm for Optimum Tree Placement | Satrajit Chatterjee; Zile Wei; Alan Mishchenko; Robert Brayton
+@session Applications of Boolean Satisfiability | Christoph Albrecht
+Incremental Learning Approach and SAT Model for Boolean Matching with Don't Cares | Kuo-Hua Wang; Chung-Ming Chan
+Toggle: A Coverage-guided Random Stimulus Generator | Stephen Plaza; Igor Markov; Valeria Bertacco
+SAT-Based Logic Optimization and Resynthesis | Alan Mishchenko; Robert Brayton; Jie-Hong Jiang; Stephen Jang
+Scalable Exploration of Functional Dependency by Interpolation and Incremental SAT Solving | Chih-Chun Lee; Jie-Hong Jiang; Chung-Yang Huang; Alan Mishchenko
+@session Technology-Independent Synthesis of Combinational Logic | Marc Riedel
+Sum-of-Generalized Products Expressions: Applications and Minimization | Tsutomu Sasao
+Toggle Equivalence Preserving (TEP) Logic Optimization | Eugene Goldberg; Kanupriya Gulati; Sunil Khatri
+FIREwork: Redundancy Identification and Removal for Large Combinational Circuits | Maxim Teslenko; Elena Dubrova; Hannu Tenhunen
+A New Methodology for Quantum Circuit Synthesis: CNOT-Based Circuits as an Example | Mehdi Saeedi; Mehdi Sedighi; Morteza Saheb Zamani
