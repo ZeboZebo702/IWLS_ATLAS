@@ -69,10 +69,19 @@ Every person has a label **"How sure"**:
 Found a mistake (two people joined, or one person split in two)? Open an issue or
 a pull request that adds a line to `data/people.yaml`.
 
+## One of several conference atlases
+
+This atlas is built with the same tools and the same data format as the
+[IWSBP Authors Atlas](https://github.com/ZeboZebo702/IWSBP_Atlas). Every build also writes
+[`docs/exchange.json`](docs/exchange.json) in the shared format described in
+[`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
+across conferences.
+
 ## Files
 
 | File | What it is |
 |---|---|
+| `data/atlas.yaml` | settings of this atlas: name, links, texts of the page |
 | `data/programs/iwls<year>.txt` | the programme of one workshop ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | number, year, dates, place and web page of every IWLS |
 | `data/people.yaml` | decisions checked by hand: same person / different people |
@@ -80,6 +89,7 @@ a pull request that adds a line to `data/people.yaml`.
 | `data/papers.csv` | one line per paper, talk or session |
 | `data/layout.json` | positions of the circles (kept between builds) |
 | `docs/index.html`, `docs/atlas.js` | the web page (served by GitHub Pages) |
+| `docs/exchange.json` | all data in the shared format of the conference atlases |
 | `tools/` | the scripts below |
 
 ## Building it again
@@ -87,7 +97,7 @@ a pull request that adds a line to `data/people.yaml`.
 ```
 pip install -r requirements.txt
 python3 tools/check_atlas.py           # are the data files correct?
-python3 tools/build_atlas.py           # build docs/atlas.js, data/*.csv, data/stats.json
+python3 tools/build_atlas.py           # build docs/atlas.js, docs/exchange.json, data/*.csv, data/stats.json
 python3 tools/build_atlas.py --layout  # the same, with new positions for everyone
 ```
 

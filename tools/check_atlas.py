@@ -1,7 +1,8 @@
-"""Check the data files of the IWLS atlas before every commit.
+"""Check the data files of the atlas before every commit.
 
 Run:  python3 tools/check_atlas.py
 It stops with a clear message at the first kind of problem it finds:
+- data/atlas.yaml: all settings are there;
 - data/workshops.yaml: numbers 1, 2, 3... in order, years growing, every
   "program" file exists, every programme file is named in workshops.yaml;
 - data/programs/*.txt: every line can be read (see data/programs/README.md),
@@ -10,7 +11,7 @@ It stops with a clear message at the first kind of problem it finds:
 """
 import sys
 
-from atlas_lib import CONFIDENCE, DATA, PROGRAMS, load_yaml, name_key, parse_program, workshops
+from atlas_lib import CONFIDENCE, DATA, PROGRAMS, config, load_yaml, name_key, parse_program, workshops
 
 problems = []
 
@@ -27,7 +28,7 @@ def check_workshops():
     for k, w in enumerate(ws, start=1):
         for f in ("n", "year", "dates", "place", "web", "program", "checked"):
             if f not in w:
-                bad(f"workshops.yaml: IWLS no. {w.get('n')} has no field '{f}'")
+                bad(f"workshops.yaml: no. {w.get('n')} has no field '{f}'")
         if w.get("n") != k:
             bad(f"workshops.yaml: entry {k} has n={w.get('n')} (expected {k})")
         if k > 1 and w.get("year", 0) <= ws[k - 2].get("year", 0):
@@ -35,7 +36,7 @@ def check_workshops():
         if w.get("program"):
             named.add(w["program"])
             if not (PROGRAMS / w["program"]).exists():
-                bad(f"workshops.yaml: IWLS {w['year']} names {w['program']}, which is not in data/programs/")
+                bad(f"workshops.yaml: {w['year']} names {w['program']}, which is not in data/programs/")
     for path in sorted(PROGRAMS.glob("*.txt")):
         if path.name not in named:
             bad(f"data/programs/{path.name} is not named in workshops.yaml")
@@ -88,6 +89,7 @@ def check_people():
 
 
 if __name__ == "__main__":
+    config()
     check_programs(check_workshops())
     check_people()
     if problems:

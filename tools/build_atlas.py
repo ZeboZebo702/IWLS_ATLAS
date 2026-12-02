@@ -1,7 +1,9 @@
-"""Build the IWLS authors atlas from the programme files.
+"""Build the authors atlas of one conference from its programme files.
 
-Input:  data/workshops.yaml, data/programs/*.txt, data/people.yaml, data/layout.json
+Input:  data/atlas.yaml, data/workshops.yaml, data/programs/*.txt, data/people.yaml, data/layout.json
 Output: docs/atlas.js        data for the viewer (window.ATLAS = {...})
+        docs/exchange.json   the same data in the shared format of all conference atlases
+                             (CONFERENCE-ATLAS.md); a combined atlas reads it
         data/authors.csv     one line per person: name, papers, co-authors...
         data/papers.csv      one line per paper or talk: workshop, year, title, people
         data/stats.json      totals (authors, papers, groups...)
@@ -18,7 +20,7 @@ Run:  python3 tools/build_atlas.py            (keeps old positions)
       python3 tools/build_atlas.py --layout   (new positions for everyone; needs networkx)
 
 How a person is found (in simple words):
-1. IWLS papers are not in dblp, so we start from the name as printed.
+1. Workshop papers are often not in dblp, so we start from the name as printed.
    Two items with the same name (ignoring accents, dots and case) are one person.
 2. Short and long spellings of one name are joined: "R. Brayton",
    "Robert Brayton" and "Robert K. Brayton" become one person, but only when
@@ -36,7 +38,7 @@ import math
 import random
 import sys
 
-from atlas_lib import (CONFIDENCE, DATA, PROGRAMS, ROLE_KINDS, ROOT, TALK_KINDS, fold, load_yaml, name_key,
+from atlas_lib import (CONFIDENCE, DATA, PROGRAMS, ROLE_KINDS, ROOT, TALK_KINDS, config, fold, load_yaml, name_key,
                        name_parts, parse_program, title_key, workshops, write_json)
 
 
@@ -57,7 +59,7 @@ class Union:
             self.up[rb] = ra
 
 
-def load_items(ws):
+def load_items(ws, prefix):
     """Read every programme file named in workshops.yaml."""
     items, seen = [], {}
     for w in ws:
@@ -66,7 +68,7 @@ def load_items(ws):
         path = PROGRAMS / w["program"]
         for k, it in enumerate(parse_program(path)):
             it.update({"n": w["n"], "year": w["year"], "url": w.get("web", ""),
-                       "id": f"iwls{w['year']}:{k:03d}", "file": w["program"]})
+                       "id": f"{prefix}{w['year']}:{k:03d}", "file": w["program"]})
             if it["kind"] == "paper":
                 key = (w["n"], title_key(it["title"]))
                 if key in seen:
@@ -239,9 +241,10 @@ def layout(people, edges, old, recompute):
 
 def main():
     recompute = "--layout" in sys.argv
+    cfg = config()
     ws = workshops()
     decisions = load_yaml(DATA / "people.yaml", {})
-    items = load_items(ws)
+    items = load_items(ws, cfg["id"])
     names, keys_of, how, ambiguous = assign_people(items, decisions)
 
     papers_of = collections.defaultdict(list)    # papers of a person
@@ -280,7 +283,10 @@ def main():
             p["orcid"] = inf.get("orcid", "") or p["orcid"]
             p["affiliations"] = inf.get("affiliations") or p["affiliations"]
             if inf.get("name"):
+                # the chosen display name; every other spelling stays in "also written as"
+                spellings = [p["name"]] + p["aliases"]
                 p["name"] = inf["name"]
+                p["aliases"] = [x for x in spellings if x != inf["name"]]
 
     # confidence: how sure we are that this circle is exactly one real person
     conf, why = {}, {}
@@ -337,7 +343,9 @@ def main():
     pidx = {it["id"]: i for i, it in enumerate(item_list)}
     is_talk = lambda it: it["kind"] in TALK_KINDS            # noqa: E731
 
+    meta = {k: cfg[k] for k in ("id", "short", "name", "edition_word", "repo", "site", "intro", "gaps", "talks_note")}
     atlas = {
+        "meta": meta,
         "workshops": [{"n": w["n"], "year": w["year"], "place": w["place"], "dates": w["dates"],
                        "web": w.get("web", ""), "has": bool(w.get("program")),
                        "papers": sum(1 for it in items if it["n"] == w["n"] and it["kind"] == "paper"),
@@ -356,13 +364,22 @@ def main():
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
     }
+    # the page itself is the same in every atlas; only its title and description name the conference
+    page = ROOT / "docs" / "index.html"
+    html = page.read_text(encoding="utf-8")
+    html = re.sub(r"<title>.*?</title>", f"<title>{cfg['short']} Authors Atlas</title>", html, count=1)
+    desc = f"Who wrote with whom at the {cfg['name']} ({cfg['short']})."
+    html = re.sub(r'<meta name="description" content="[^"]*">',
+                  '<meta name="description" content="' + desc.replace("&", "&amp;") + '">', html, count=1)
+    html = re.sub(r'<h1 id="h1">.*?</h1>', f'<h1 id="h1">{cfg["short"]} Authors Atlas</h1>', html, count=1)
+    page.write_text(html, encoding="utf-8")
     out = ROOT / "docs" / "atlas.js"
     out.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, separators=(",", ":")) + ";\n",
                    encoding="utf-8")
 
     with open(DATA / "authors.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["person_id", "name", "other_spellings", "iwls_papers", "iwls_talks", "sessions_chaired",
+        w.writerow(["person_id", "name", "other_spellings", "papers", "talks", "sessions_chaired",
                     "first_year", "last_year", "workshops", "coauthors", "group_rank", "confidence", "why"])
         for pid in order:
             pl = papers_of[pid] + talks_of[pid]
@@ -374,12 +391,30 @@ def main():
                         group_of[pid], people[pid]["confidence"], people[pid]["why"]])
     with open(DATA / "papers.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["iwls", "year", "kind", "title", "people", "session", "programme"])
+        w.writerow(["edition", "year", "kind", "title", "people", "session", "programme"])
         for it in item_list:
             w.writerow([it["n"], it["year"], it["kind"], it["title"],
                         "; ".join(people[a["pid"]]["name"] + (f" ({a['role']})" if a.get("role") and a["role"] != "chair" else "")
                                   for a in it["authors"]),
                         it["session"], it["file"]])
+
+    # The shared format (CONFERENCE-ATLAS.md): what a combined atlas of many conferences reads.
+    exchange = {
+        "format": "conference-atlas-exchange", "version": 1,
+        "conference": {k: cfg[k] for k in ("id", "short", "name", "edition_word", "repo", "site")},
+        "editions": [{"n": w["n"], "year": w["year"], "dates": w["dates"], "place": w["place"],
+                      "web": w.get("web", ""), "programme": bool(w.get("program"))} for w in ws],
+        "people": [{"id": pid, "name": people[pid]["name"], "aliases": people[pid]["aliases"],
+                    "dblp": people[pid]["dblp"], "orcid": people[pid]["orcid"],
+                    "affiliations": people[pid]["affiliations"], "confidence": people[pid]["confidence"],
+                    "why": people[pid]["why"]} for pid in order],
+        "items": [{"id": it["id"], "edition": it["n"], "year": it["year"], "kind": it["kind"], "title": it["title"],
+                   "session": it["session"],
+                   "people": [{"id": a["pid"], "as_printed": a["name"],
+                               **({"role": a["role"]} if a.get("role") else {})} for a in it["authors"]]}
+                  for it in item_list],
+    }
+    write_json(ROOT / "docs" / "exchange.json", exchange)
 
     sizes = atlas["groups"]
     stats = {

@@ -1,4 +1,4 @@
-iwls,year,kind,title,people,session,programme
+edition,year,kind,title,people,session,programme
 1,1987,session,Session 1,,,iwls1987.txt
 1,1987,paper,Business and Market Issues in Logic Synthesis,Gary F. Hromadko,Session 1,iwls1987.txt
 1,1987,paper,The Present Status of Logic Synthesis in Japan,Tsuneta Sudo,Session 1,iwls1987.txt

@@ -1,12 +1,12 @@
-"""Shared helpers for the IWLS authors atlas.
+"""Shared helpers for a conference authors atlas (the same file in every atlas).
 
 Words used here:
 - *programme file*: one text file per workshop in data/programs/, copied by
   hand from the programme page of that workshop (see data/programs/README.md).
 - *item*: one line of a programme: a paper, a keynote, an invited talk,
   another talk, a panel, or a session with its chair(s).
-- *person*: one real human. IWLS papers are not in dblp, so a person is
-  found by the name. The build joins spellings of one name ("R. Brayton",
+- *person*: one real human. Workshop papers are often not in dblp, so a
+  person is found by the name. The build joins spellings of one name ("R. Brayton",
   "Robert K. Brayton") and the file data/people.yaml holds our own checked
   decisions on top of that.
 """
@@ -40,6 +40,18 @@ def load_yaml(path, default):
 
 def workshops():
     return load_yaml(DATA / "workshops.yaml", [])
+
+
+CONFIG_FIELDS = ("id", "short", "name", "edition_word", "repo", "site", "intro", "gaps", "talks_note")
+
+
+def config():
+    """Settings of this atlas (data/atlas.yaml): its id, short and full name, links, texts."""
+    cfg = load_yaml(DATA / "atlas.yaml", {})
+    missing = [f for f in CONFIG_FIELDS if f not in cfg]
+    if missing:
+        raise SystemExit("data/atlas.yaml has no field(s): " + ", ".join(missing))
+    return cfg
 
 
 def fold(text):
