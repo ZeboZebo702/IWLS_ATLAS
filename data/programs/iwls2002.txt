@@ -1,0 +1,89 @@
+# IWLS 2002 (11th)
+# source: https://www.iwls.org/iwls2002/iwls02-advance-program.html (fetched 2026-12-02)
+@session Session 1: Structured Logic Synthesis | Leon Stok
+Metrics for Structural Logic Synthesis | P. Kudva; A. Sullivan; W. Dougherty
+Regular Fabrics In Deep Sub-Micron Integrated-Circuit Design | Fan Mo; Robert K. Brayton
+Topologically Constrained Logic Synthesis | S. Sinha; A. Mishchenko; R. Brayton
+@session Poster Session 1 |
+Optical Realizations of Reversible Logic | Anas Al-Rabadi; Lee W. Casperson
+Partitioning Effects on Estimated Wire Length for Mixed Macro and Standard Cell Placement | Theodore W. Manikas; Gerald R. Kane
+An Approach to Designing Complex Reversible Logic Gates | Pawel Kerntopf
+On Low Power High Level Synthesis Using Genetic Algorithms | Mohamed A. Elgamel; Magdy A. Bayoumi
+Layout-Aware Synthesis Methodology for Analog Systems Based on Combined Block Sizing, Floorplanning and Global Routing | Hua Tang; Alex Doboli
+Equisolvability of Series vs. Controller's Topology in Synchronous Language Equations | Nina Yevtushenko; Tiziano Villa; Robert K. Brayton; Alex Petrenko; Alberto L. Sangiovanni-Vincentelli
+A Fast Heuristic Algorithm for Disjunctive Decomposition of Boolean Functions | Tomas Bengtsson; Andres Martinelli; Elena Dubrova
+A Methodology for Core Placement and Bus Synthesis under Time, Area and Energy Consumption Constraints | Natt Thepayasuwan; Alex Doboli
+An Efficient Two-Level Filter Scheme for Low Power Cache | Yen-Jen Chang; Feipei Lai; Shanq-Jang Ruan
+Linearity of Word-Level Circuit Models: New Understanding | S.N. Yanushkevich; V.P. Shmerko; V.D. Malyugin; P. Dziurzanski
+Improving Static Ordering of BDDs for Reachability Analysis | Jorgiano Vidal; David Deharbe; Dominique Borrione
+Improving Sequential ATPG Using SAT Methods | Mukul R. Prasad; Michael Hsiao; Jawahar Jain
+Nonlinear Sifting of Decision Diagrams | Pawel Kerntopf
+Enhanced SPFD Rewiring on Improving Rewiring Capability | Jason Cong; Joey (Yizhou) Lin; Wangning Long
+@session Session 2: Reconfigurable Architectures |
+A Reconfigurable Architecture and Associated Synthesis Methodology for High Speed Packet Classification | Amit Prakash; Ramakrishna Kotla; Tanmoy Mandal; Adnan Aziz
+Field Modifiable Architecture and Its Design Methodology -- System Design Without Logic Synthesis | Yoshihisa Kojima; Hiroshi Saito; Kenshu Seto; Satoshi Komatsu; Masahiro Fujita
+Synthesis of Morphable Multipliers | Silviu Chiricescu; Michael Schuette; Herman Schmit; Robin Glinton
+Encoding of Boolean Functions and Its Application to LUT Cascade Synthesis | Alan Mishchenko; Tsutomu Sasao
+@session Session 3: Novel Design Styles | Marek Perkowski
+Technology Mapping for Chemically Assembled Electronic Nanotechnology | Petra Farm; Elena Dubrova
+Reversible Logic Circuit Synthesis | Vivek V. Shende; Aditya K. Prasad; Igor L. Markov; John P. Hayes
+@session Poster Session 2 |
+ZBDD-Based Backtrack Search SAT Solver | Fadi A. Aloul; Maher N. Mneimneh; Karem A. Sakallah
+Efficient Gate and Input Ordering for Circuit-to-BDD Conversion | Fadi A. Aloul; Igor L. Markov; Karem A. Sakallah
+Low Power Optimization Techniques for BDD Mapped Circuits Finite State Machines | Mikael Kerttu; Per Lindgren; Rolf Drechsler; Mitch Thornton
+A Practical Approach to Cycle Bound Estimation for Property Checking | Chia-Chih (Jack) Yen; Kuang-Chien (KC) Chen; Jing-Yang Jou
+Visualisation of Coding Conflicts in Asynchronous Circuit Design | A. Madalinski; A. Bystrov; A. Yakovlev
+The Automatic Generation of Application Specific Processors | S.G. Gibb; L.E. Turner
+A LUT based Approach for High Level Synthesis on FPGAs | Loic Lagadec; Bernard Pottier; Oscar Villellas; Erwan Fabiani; Catherine Dezan
+A Boolean Paradigm in Multi-Valued Logic Synthesis | Alan Mishchenko; Robert K. Brayton
+Majority-Based Decomposition of Carry Logic in Binary Adders | Leyla Nazhandali; Karem A. Sakallah
+Simplifying Constraint Solving in Random Simulation Generation | Jun Yuan; Ken Albin; Adnan Aziz; Carl Pixley
+Synthesis of QDI Asynchronous Circuits from DTL-Style Petri-Net | Anh Vu Dinh Duc; Laurent Fesquet; Marc Renaudin
+Logic Synthesis of Reversible Wave Cascades | Alan Mishchenko; Marek Perkowski
+@session Session 4: Custom, PTL and Dynamic Circuits | Michel Berkelaar
+Timing Analysis for Full-Custom Circuits Using Symbolic DC Formulations | Hui-Yuan Song; R. Iris Bahar; Joel Grodstein
+Efficient Layout Synthesis Algorithm for PassTransistor Logic Circuits | Rupesh S. Shelar; Sachin S. Sapatnekar
+A Constructive Matching Algorithm for Library-Based Domino Technology Mapping | Xinning Wang; Prashant Sawkar; Barbara Chappell
+Recognition of Transistor Level Complex Sequential and Dynamic Circuits using State Based BDD's | Federico Politi
+@session Session 5: Restructuring Logic Transformations | Robert Brayton
+Multi-Level Circuit Clustering for Delay Minimization | C.N. Sze; Ting-Chi Wang
+Bi-Decomposition and Tree-Height Reduction for Timing Optimization | Jordi Cortadella
+Synthesis of Asynchronous Circuits with Predictable Latency | A. Bystrov; A. Yakovlev
+Logic Optimization for Asynchronous SI Controllers using Transduction Method | Hiroshi Saito; Hiroshi Nakamura; Masahiro Fujita; Takashi Nanya
+@session Poster Session 3 |
+On-line Error Detection in a Carry-free Adder | Whitney J. Townsend; Mitchell A. Thornton; Parag Lala
+Model Generation and Gate Level Abstraction of Complex CMOS Custom Designs for Functional and DFT Validation | Amit Tandon; Federico Politi
+Reversible Logic Synthesis by Iterative Compositions | Andrey Khlopotine; Marek Perkowski; Pawel Kerntopf
+Predictability: Definition, Analysis and Optimization | Ankur Srivastava; Majid Sarrafzadeh
+Symmetry as a Base for a New Decomposition of Boolean Logic | Anas Al-Rabadi
+High Throughput Asynchronous Domino Using Dual Output Buffer | Masayuki Tsukisaka; Masashi Imai; Takashi Nanya
+Experimental Study on Cell-Base High-Performance Datapath Design | Masanori Hashimoto; Yoshiteru Hayashi; Hidetoshi Onodera
+On the Impact of Fanout Optimization and Redundant Buffer Removal for Mixed PTL Synthesis | Geun Rae Cho; Tom Chen
+Technology Mapping for Low Leakage Power with Hot-Carrier Effect Consideration | Chang Woo Kang; Massoud Pedram
+Accelerated Boolean Satisfiability-Based Scheduling for High-Level Synthesis | Seda Ogrenci Memik; Farzan Fallah
+@session Session 6: Analysis Techniques | Mukul Prasad
+On the Verification of Sequential Equivalence | J.-H. Jiang; R.K. Brayton
+Binary Time Frame Expansion | Farzan Fallah
+Circuit-Based Evaluation of the Arithmetic Transform of Boolean Functions | Rene Krenz; Elena Dubrova; Andreas Kuehlmann
+@session Session 7: Don't Cares and Logic Optimization | Tsutomu Sasao
+Don't Care Computation in Minimizing Extended Finite State Machines with Presburger Arithmetic | Yunjian Jiang; Robert K. Brayton
+Simplification of Non-Deterministic Multi-Valued Networks | Alan Mishchenko; Robert K. Brayton
+Reducing Multi-Valued Algebraic Operations to Binary | J.-H. Jiang; A. Mishchenko; R. Brayton
+Implicit Test of Regularity for Not Completely Specified Boolean Functions | Anna Bernasconi; Valentina Ciriani; Fabrizio Luccio; Linda Pagli
+@session Poster Session 4 |
+A Method for Synthesizing Boolean Constraints | Jun Yuan; Kurt Shultz; John Havlicek; Ken Albin; Adnan Aziz
+Resynthesis and Peephole Transformations for the Optimization of Large-Scale Asynchronous Systems | Tiberiu Chelcea; Steven M. Nowick
+Comparing Transistor-Level Implementations of 4-Input Logic Functions | Felipe R. Schneider; Vinicius P. Correia; Renato P. Ribas; Andre I. Reis
+Net Buffering In The Presence Of Multiple Timing Views | Rajeev Murgai
+@session Session 8: SAT and BDD's | Karem Sakallah
+Overcoming Resolution-Based Lower Bounds for SAT Solvers | DoRon B. Motter; Igor L. Markov
+Comparison of Decision Diagrams for Multiple-Output Logic Functions | T. Sasao; Y. Iguchi; M. Matsuura
+VisBDD -- A Web-based Visualization Framework for OBDD Algorithms | C. Meinel; H. Sack; V. Schillings
+Modular Partitioning and Dynamic Conjunction Scheduling in Image Computation | Christoph Meinel; Christian Stangier
+@panel Panel: Optical and Mixed-Technology Systems: Where Electrons Meet Laser Beams | Diana Marculescu [moderator]; Jaijeet Roychowdhury; Steven P. Levitan
+@session Session 9: High-Level Languages and Synthesis | Ellen Sentovich
+High-Level Synthesis from the Synchronous Language Esterel | Stephen A. Edwards
+Concurrency in System Level Design: Conflict Between Simulation and Synthesis Goals | Nick Savoiu; Sandeep Shukla; Rajesh Gupta
+@session Session 10: Power Issues | Iris Bahar
+Optimized Power-Delay Curve Generation for Standard Cell ICs | Miodrag Vujkovic; Carl Sechen
+Runtime Mechanisms for Leakage Current Reduction in CMOS VLSI Circuits | Afshin Abdollahi; Farzan Fallah; Massoud Pedram

@@ -1,0 +1,85 @@
+# IWLS 2004 (13th)
+# source: https://www.iwls.org/iwls2004/program.html (fetched 2026-12-02)
+@session Power and Area Driven Logic Synthesis | Michel Berkelaar
+Accurate Keeper Sizing using ADD-based Models of Subthreshold Leakage | Saswat Bohidar; Kundan Nepal; R. Iris Bahar
+Topology Dependent Synthesis for Reduced Leakage | Prabhakar Kudva; Leon Sigal; Hans Jacobson
+Heuristics for Area Minimization in LUT-Based FPGA Technology Mapping | Valavan Manohararajah; Stephen D. Brown; Zvonko G. Vranesic
+LUT FPGA Technology Mapping for Area Minimization with Optimum Depth | Maxim Teslenko; Elena Dubrova
+@session Poster Session 1 |
+On the Minimization of Longest Path Length for Decision Diagrams | Shinobu Nagayama; Tsutomu Sasao
+On Placement and Sizing of Sleep Transistors in Leakage Critical Circuits | Vishal Khandelwal; Ankur Srivastava
+Efficient Computation and Representation of Double-Vertex Dominators in Circuit Graphs | Maxim Teslenko; Elena Dubrova
+ViewCut: An Exploratory Environment for Analyzing Maximal-Volume Bounded Cutsets in a DAG | David E. Wallace
+Enhanced Multi-Level Clustering for Combinational Circuits | Wei-Zhi Ye; Tzong-Shing Liu; Ting-Chi Wang
+Design of an Application-Specific PLD Architecture | Jae-Jin Lee; Gi-Yong Song
+Modeling and Synthesis of Multi-rail Multi-protocol QDI Circuits | Vivian Bregier; Bertrand Folco; Laurent Fesquet; Marc Renaudin
+Automatic Layout Synthesis Based Performance Optimization | Alexis Landrault; Nadine Azemard; Philippe Maurine; Michael Robert; Daniel Auvergne
+Fault Localization in Reversible Circuits Is Easier than for Classical Circuits | Kavitha Ramasamy; Radhika Tagare; Edward Perkins; Marek Perkowski
+Clockless Implementation Structure and Methodology for DSM Implementation | Yinghua Li; Alex Kondratyev; Robert K. Brayton
+Addressing the Effects of Reconvergence on Placement-Coupled Logic Replication | Milos Hrkic; John Lillis
+Reversible Logic Circuit Synthesis Based on a New Complexity Measure | Pawel Kerntopf
+Post-Placement Functional Decomposition for FPGAs | Valavan Manohararajah; Deshanand P. Singh; Stephen D. Brown; Zvonko G. Vranesic
+An Iterative Technique for Improved Two-level Logic Minimization | Kunal R. Shenoy; Nikhil S. Saluja; Sunil P. Khatri
+Super-Set of Permissible Functions | Katsunori Tanaka; Yahiko Kambayashi
+FZQSAT: A QSAT Solver for QBFs in Prenex NNF (A Useful Tool for Circuit Verification) | Mohammad GhasemZadeh; Volker Klotz; Christoph Meinel
+A Constraint Solver Based on Word-Level Decision Diagrams | Yirng-An Chen; Shen-Wei Huang
+Logic Synthesis for Layout Regularity using Decision Diagrams | Malgorzata Chrzanowska-Jeske; Alan Mishchenko; Jin S. Zhang; Marek Perkowski
+@session Layout-Aware and Post-Layout Synthesis | Prabhakar Kudva
+Layout-Aware Logic Decomposition | Satrajit Chatterjee; Robert K. Brayton
+Technology Mapping with Pre-layout Wire Length Prediction | Qinghua Liu; Malgorzata Marek-Sadowska
+Wave Pipelining for Interconnect | Arvind Vidyarthi; Soha Hassoun
+Properties of Maximal-Volume Bounded Cutsets in a DAG | David E. Wallace
+@session Verification | Mukul Prasad
+Functional Dependency for Verification Reduction | Jie-Hong Roland Jiang; Robert K. Brayton
+A Partitioning Methodology for BDD-based Verification | Debashis Sahoo; Subramanian Iyer; Jawahar Jain; Christian Stangier; Amit Narayan; David L. Dill; E. Allen Emerson
+Invariant Checking Combining Forward and Backward Traversal | Christian Stangier; Thomas Sidle
+Dynamic Transition Relation Simplification for Bounded Property Checking | Andreas Kuehlmann
+@session Poster Session 2 |
+An Intermediate Level HDL for System Level Design | Jean Pierre David; Etienne Bergeron
+Synthesis of Secure FPGA Implementations | Kris Tiri; Ingrid Verbauwhede
+Bug Localization of Hardware System with Control Flow Distance Minimization | ShengYu Shen; Ying Qin; Si-Kun Li
+Blockage-aware Buffer Insertion with Adaptive Routing Tree Re-construction | Zhong-Ching Lu; Ting-Chi Wang
+Decomposition of BDDs with Application to Physical Mapping of Regular PTL Circuits | Aiqun Cao; Cheng-Kok Koh
+A Range-Based BDD Minimization Algorithm | Qiushuang Zhang; Zhihong Zeng; Maciej Ciesielski
+FSM Re-Engineering for Low Power State Encoding | Lin Yuan; Gang Qu
+Extracting Data Flow Model from von Neumann Program for Synthesis | Chien-Wei Li; Hong-Seok Kim; Wen-mei W. Hwu
+Reversible Conservative Elementary Cellular Automata (ECA) Circuits and their Quantum Computation | Anas Al-Rabadi; William Feyerherm
+On the Construction of Zero-deficiency Parallel Prefix Adders | Haikun Zhu; Chung-Kuan Cheng; Ronald Graham
+Functional Vectors Generation for RTL Descriptions Based on Path Enumeration and Constraint Logic Programming | Tun Li; Yang Guo; Si-Kun Li
+Simultaneous Floorplanning and Binding: A Probabilistic Approach | Azadeh Davoodi; Ankur Srivastava
+Switch-Box and Connection-Box for Segmented Interconnection in Hierarchical FPGA | Xiaojun Ma; Bo Wang; Jiarong Tong
+A Novel Approach for Identifying False Paths | Felipe Marques; Renato Ribas; Andre Reis
+An Efficient Equivalence Checking of Similar C Descriptions with Use of the Textual Difference | Takeshi Matsumoto; Hiroshi Saito; Masahiro Fujita
+Synthesis of Reversible Circuits from a Subset of Muthukrishnan-Stroud Quantum Realizable Multi-Valued Gates | Nicholas Denler; Bruce Yen; Marek Perkowski; Pawel Kerntopf
+Effects of Property Ordering in an Incremental Formal Modeling Methodology | Syed Suhaib; Deepak Mathaikutty; Sandeep Shukla
+System Level Partitioning for Programmable Platforms Using the Ant Colony Optimization | Gang Wang; Wenrui Gong; Ryan Kastner
+A Transformation Based Algorithm for Ternary Reversible Logic Synthesis using Universally Controlled Ternary Gates | Erik Curtis; Marek Perkowski
+@session SAT and Model Checking | Christian Stangier
+SAT-Based Complete Don't-Care Computation for Network Optimization | Alan Mishchenko; Robert K. Brayton
+Restoring Circuit Structure from SAT Instances | Jarrod A. Roy; Igor L. Markov; Valeria Bertacco
+Incrementally improving SAT-based Bounded Model Checking | Liang Zhang; Mukul R. Prasad; Michael S. Hsiao
+Approximate Symbolic Model Checking for Incomplete Designs | Tobias Nopper; Christoph Scholl
+@session Sequential Synthesis and Optimization | Stephen Edwards
+A New Efficient Retiming Algorithm Derived by Formal Manipulation | Hai Zhou
+Performance and Area Optimization using Sequential Flexibility | Christoph Albrecht; Pascal Witte; Andreas Kuehlmann
+Efficient Solution of Language Equations using Partitioned Representations | Alan Mishchenko; Robert K. Brayton; Jie-Hong Roland Jiang; Tiziano Villa; Nina Yevtushenko
+Composition Operators in Language Equations | Nina Yevtushenko; Tiziano Villa; Robert K. Brayton; Alan Mishchenko; Alberto L. Sangiovanni-Vincentelli
+Automated Pipelining in ASIC Synthesis Methodology: Gate Transfer Level | Alexandre Smirnov; Alexander Taubin; Mark Karpovsky
+@session Invited Session: Computation & Biological Systems: New Frontiers for EDA | Mukul Prasad
+@invited Evolution as the Blind Engineer: Wiring Minimization in the Brain | Dmitri Chklovskii
+@invited Computational Biology: Trends and Challenges in Computing | Ajay Royyuru
+@session Advances in Logic Synthesis | Elena Dubrova
+Fast Computation of Generalized Symmetries in Boolean Functions | Jin S. Zhang; Malgorzata Chrzanowska-Jeske; Alan Mishchenko; Jerry R. Burch
+Optimization Methods in Look-Up Table Rings | Tsutomu Sasao; Masaki Kusano; Munehiro Matsuura
+Comparing Two Rewiring Models | Subarna Sinha; Xinning Wang; Robert K. Brayton
+Timing Analysis of Cyclic Combinational Circuits | Marc D. Riedel; Jehoshua Bruck
+On Breakable Cyclic Definitions | Jie-Hong Roland Jiang; Alan Mishchenko; Robert K. Brayton
+@session Emerging Topics in Synthesis | Stephen A. Edwards
+Logic Synthesis Preserving High-Level Specification | Eugene Goldberg
+Optimal Synthesis of Linear Reversible Circuits | Ketan N. Patel; Igor L. Markov; John P. Hayes
+Is Quantum Search Practical? | George F. Viamontes; Igor L. Markov; John P. Hayes
+@session Advances in System Synthesis | Timothy Kam
+Optimizing Polynomial Expressions by Factoring and Eliminating Common Subexpressions | Anup Hosangadi; Farzan Fallah; Ryan Kastner
+Fetch Halting on Critical Load Misses | Brian Singer; Nikil Mehta; R. Iris Bahar; Richard Weiss
+C to Asynchronous Dataflow Circuits: An End-to-End Toolflow | Girish Venkataramani; Mihai Budiu; Tiberiu Chelcea; Seth Copen Goldstein
+The Challenges of Hardware Synthesis from C-like Languages | Stephen A. Edwards

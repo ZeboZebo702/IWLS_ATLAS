@@ -1,0 +1,61 @@
+# IWLS 2009 (18th)
+# source: https://www.iwls.org/iwls2009/program.html (fetched 2026-12-02)
+@session Session 1 | Nikhil Jayakumar
+A Power Optimization Toolbox for Logic Synthesis and Mapping | Stephen Jang; Kevin Chung; Alan Mishchenko; Robert Brayton
+Fault-Tolerant Synthesis using Non-Uniform Redundancy | Keven Woo; Matthew Guthaus
+DeltaSyn: An Efficient Logic Difference Optimizer for ECO Synthesis | Smita Krishnaswamy; Haoxing Ren; Nilesh Modi; Ruchir Puri
+@session Session 2 | Satrajit Chatterjee
+The Synthesis of Cyclic Dependencies with Craig Interpolation | John Backes; Marc Riedel
+Tree Decomposition Using k-Input Cuts | Donald Chai; Andreas Kuehlmann
+Incremental Sequential Equivalence Checking and Subgraph Isomorphism | Sayak Ray; Alan Mishchenko; Robert Brayton
+@session Poster Session 1 |
+Synthesis of Reversible Functions Beyond Gate Count and Quantum Cost | Robert Wille; Mehdi Saeedi; Rolf Drechsler
+Achieving High-Quality Verification at Early Design Phases via Native Symbolic Methodologies | Hong-Zu Chou; Kai-Hui Chang; Sy-Yen Kuo
+On the Number of LUTs to Realize Sparse Logic Functions | Tsutomu Sasao
+A Variation-Tolerant Scheduler for Better Than Worst-Case Behavioral Synthesis | Jason Cong; Albert Liu; Bin Liu
+Variability Tolerance on Throughput and Power for 3D Chip-Multiprocessors | Iris Hui-Ru Jiang; Wan-Yu Lee
+Temperature-Aware Dual-Vt Assignment for Leakage Minimization | Junjun Gu; Lin Yuan; Gang Qu
+Testing in Context and Synthesis of the Unknown Component: Two Faces of the Same Coin | Alex Petrenko; Nina Yevtushenko; Tiziano Villa
+1-of-N Domino Logic Synthesis | Craig Files
+@session Invited Talk I | Igor Markov
+@invited Embedded Security in the Automotive World: Feature Activation, Software Integrity and Secure Vehicle-to-Vehicle Communication | Kai Schramm; Andre Weimerskirch
+@session Session 3 | Smita Krishnaswamy
+A Decomposition Algorithm to Structure Arithmetic Circuits | Ajay Verma; Philip Brisk; Paolo Ienne
+Bit-Level Transformation and Optimization for Hardware Synthesis of Algorithmic Descriptions | Jiyu Zhang; Zhiru Zhang; Jason Cong; Sheng Zhou; Mingxing Tan; Xianhua Liu; Xu Cheng
+Global Interconnect Reduction By Data Transfer Through Functional Units | Taemin Kim; Xun Liu
+@session Session 4 | Valeria Bertacco
+Synthesizing Sequential Register-Based Computation with Biochemistry | Adam Shea; Brian Fett; Marc Riedel; Keshab Parhi
+An Algorithm for Identifying Dominant-Edge Metabolic Pathways | Ehsan Ullah; Kyongbum Lee; Soha Hassoun
+Spinto: A High-performance Solver for Energy Minimization in Ising Spin-glasses | Hector Garcia; Igor Markov
+Compacting Test Vector Sets via Strategic Use of Implications | Iris Bahar; Kundan Nepal; Jennifer Dworak; Nuno Alves
+@session Poster Session 2 |
+Reliable Circuit Design using Linear Programming Based on Probabilistic Gate Model | Xin He; Afshin Abdollahi
+KL-Cuts | Osvaldo Martinello Junior; Felipe Marques; Renato Ribas; Andre Reis
+A Runtime Power-Reduction Technique Using Adaptive Forward Body Bias | Syed Kadry; Afshin Abdollahi
+A Library-Based Synthesis Approach for Reversible Logic | Mehdi Saeedi; Mehdi Sedighi; Morteza Saheb Zamani
+1-of-N Domino Logic In Place Optimization | Craig Files
+Ways to Improve Heuristic Algorithms for Reversible Circuit Synthesis | Marek Szyprowski; Pawel Kerntopf
+The Observed Role of Structure in Logic Synthesis Examples | Petr Fiser; Jan Schmidt
+Automatic Microarchitectural Pipelining | Marc Galceran-Oms; Jordi Cortadella; Michael Kishinevsky; Dmitry Bufistov
+Multi-Operand Adder Synthesis on FPGAs using Generalized Parallel Counters | Taeko Matsunaga; Shinji Kimura; Yusuke Matsunaga
+@session Session 5 | Iris Bahar
+A Heuristic Approach to Bottleneck Removal in Asynchronous Pipelined Systems | Gennette Gill; Montek Singh
+Asynchronous networks with positive and negative thresholding | Yu Zhou; Alex Yakovlev
+Reducing Reversible Circuit Cost by Adding Lines | D. Michael Miller; Robert Wille; Rolf Drechsler
+Alleviating the Voltage Scaling Limitations of Razor-based Designs | John Sartori; Rakesh Kumar
+A Formal Methodology for Verifying Domino Logic Circuits with Sneak Paths | Adrian Isles; Edmond Bures; Craig Files; Mark Nodine; Laura Potter
+@session Invited Talk II | Igor Markov
+@invited Imperfection-Immune Digital VLSI using Carbon Nanotube Field Effect Transistors | Subhasish Mitra
+@session Session 6 | Soha Hassoun
+Minimal Logic Duplication for Post-Retiming Reset Equivalence | Aaron Hurst
+SSRR: Peak Current Reduction by Simultaneous State Replication and Re-Encoding | Junjun Gu; Lin Yuan; Gang Qu
+On Preserving Signal Integrity in Technology Mapping | Fang-Yu Fan; Hung-Ming Chen; I-Min Liu
+@session Session 7 | Iris Bahar
+The Synthesis of Combinational Logic to Generate Probabilities | Weikang Qian; Marc Riedel; Kia Bazargan; David Lilja
+Interpolating Functions from Large Boolean Relations | Jie-Hong Jiang; Hsuan-Po Lin; Wei-Lun Hung
+Fast Boolean Factoring with Multi-Objective Goals | Andre Reis; Anders Rasmussen; Leomar da Rosa Junior; Renato Ribas
+@session Session 8 | Alan Mishchenko
+LUTMIN: FPGA Logic Synthesis with MUX-based and Cascade Realizations | Tsutomu Sasao; Alan Mishchenko
+IPR: InPlace Reconfiguration for FPGA Fault Tolerance | Zhe Feng; Yu Hu; Lei He; Rupak Majumdar
+Layout-Driven FPGA Retiming for Mitigation of Variational Single-Event Transient Faults | Wenyao Xu; Jia Wang; Yu Hu; Lei He
+A Power-aware Post-processing under depth constraint for LUT-based FPGA technology mapping | Taiga Takata; Yusuke Matsunaga

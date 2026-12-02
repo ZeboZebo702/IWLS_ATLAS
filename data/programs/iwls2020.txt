@@ -1,0 +1,39 @@
+# IWLS 2020 (29th), virtual
+# source: https://iwls20.cade.utah.edu/program/ (fetched 2026-12-02)
+# GAP: the public programme names only the presenting author of each paper.
+# The session pages with full author lists need a login. Co-authors of 2020
+# papers are therefore missing until another source (proceedings) is found.
+# The speakers of the special session on superconducting circuits are not named.
+# "Sat Chatterjee" is written as Satrajit Chatterjee; "Walter Lau" as Walter Lau Neto.
+@session Keynote 1 | Heinz Riener
+@keynote Accelerator Synthesis for Agile Hardware Specialization: A New Dawn | Zhiru Zhang
+@session Session 1: To SAT solve, or not to SAT solve | Vinicius Callegaro
+Determining the Multiplicative Complexity of Boolean Functions using SAT | Mathias Soeken
+SAT-based Exact Physical Design for Field-coupled Nanocomputing Technologies | Marcel Walter
+Simulation-Guided Boolean Resubstitution | Siang-Yun Lee
+@session Programming Contest Session | Gai Liu
+@talk Programming Contest: Machine Learning + Logic Synthesis | Alan Mishchenko; Satrajit Chatterjee; Gai Liu
+@session Special Session: The Challenges of Automating the Design Flow of Superconducting Electronic Circuits | Tsung-Yi Ho
+@session Keynote 2 | Luca Amaru
+@keynote Recent Topics and Future Perspectives on BDD/ZDD-Based Discrete Structure Manipulation | Shin-ichi Minato
+@session Session 2: Approximate synthesis and fault equivalence identification | Jie-Hong Roland Jiang
+A Low-Cost FSM-based Bit-Stream Generator for Low-Discrepancy Stochastic Computing | Sina Asadi
+Exploring Target Function Approximation for Stochastic Circuit Minimization | Chen Wang
+SAT-Based Sequential Fault Equivalence Identification in Functional Safety Verification | Ai Quoc Dao
+@session Session 3: Optimize your functions: new heuristic and exact methods | Alan Mishchenko
+Auto-tuning framework for BDD packages | Yukio Miyasaka
+Practical Multi-armed Bandits in Boolean Optimization | Cunxi Yu
+Reduction Methods of Variables for Large-Scale Classification Functions | Tsutomu Sasao
+@session Session 4: Compress and secure your data: Synthesis can help | Zhufei Chu
+Design Optimization for Faster Fp256 Elliptic Curve Cryptography | Kento Ikeda
+Lossless compression via two-level logic minimization: a case study using Chess endgame data | Dave Gomboc
+@session Keynote 3 | Pierre-Emmanuel Gaillardon
+@keynote Logic Synthesis for optimizing the performance of SW-based Homomorphic calculations | Olivier Heron
+@session Session 5: XORs are fun! | Petr Fišer
+Symbolic Uniform Sampling with XOR Circuits | Yen-Ting Lin
+Three-Input Gates for Logic Synthesis | Dewmini Sudara Marakkalage
+XMG-based Logic Synthesis for Emerging Reconfigurable Nanotechnologies | Shubham Rai
+@session Updates on the EPFL logic synthesis and ECO benchmarks | Giulia Meuli
+@session Session 6: Predict and design your critical paths | Mathias Soeken
+EaSyOpt: Predicting Post Place and Route Critical Paths for Early Synthesis Optimization | Walter Lau Neto
+Variation-Tolerant Voltage Over-Scalable Design with Critical Path Isolation and Bit-Width Scaling | Yutaka Masuda

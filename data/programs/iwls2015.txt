@@ -1,0 +1,39 @@
+# IWLS 2015 (24th)
+# source: https://www.iwls.org/iwls2015/program.php (fetched 2026-12-02)
+# Affiliations left out. "Bob Brayton" (chair of session 5) is written as Robert Brayton.
+# "Yoshimura Takeshi" (surname first on the page) is written as Takeshi Yoshimura.
+@session Keynote 1 | André Reis
+@keynote EDA 3.0 | Leon Stok
+@session Session 1 - Synthesis for Different Technologies | André Reis
+A Soft-Error Tolerant TCAM for Multiple-Bit Flips Using Partial Don't Care Keys | Infall Syafalni; Tsutomu Sasao; Xiaoqing Wen
+Automated Synthesis Approaches for Digital Integrated Design of Spin-Diode Circuits | Mayler Martins; Felipe Marranghello; Joseph Friedman; Alan Sahakian; Renato Ribas; Andre Reis
+@session Session 2 - Decomposition of Logic Functions | Tsutomu Sasao
+Recursive Decomposition of Sparse Incompletely-Specified Functions | Robert Brayton; Alan Mishchenko
+A bottom-up disjoint-support decomposition based on Boolean difference analysis | Vinicius Callegaro; Felipe Marranghello; Mayler Martins; Renato Ribas; Andre Reis
+Distributed Environment for Logic Factoring | Victor Kravets
+@session Keynote 2 | Dirk Stroobandt
+@keynote Physical Synthesis 2.0 | Andrew Kahng
+@session Session 3 - Physical Synthesis | Dirk Stroobandt
+Placed AIGs as a Logical-Physical Data-Structure for VLSI Circuit Design | Jody Maick Matos; Andre Reis
+The EPFL Combinational Benchmark Suite | Luca Amaru; Pierre-Emmanuel Gaillardon; Giovanni De Micheli
+@session Poster Session | Dirk Stroobandt
+A Linear Divisor Extraction Algorithm | Alan Mishchenko; Robert Brayton
+Circuit Obfuscation: Motivations, Assumptions, and Techniques | Mingze Gao; Gang Qu; Qiang Zhou; Yici Cai
+Mapping Circuits with Simple Cells from Xor-And-Inverter Graphs | Jody Maick Matos; Marcos H. Backes; Marcus Ritt; Renato P. Ribas; Andre Reis
+Towards Optimal Area Synthesis of Small Combinational Circuits | Vinicius Possani; Jody Maick Matos; Marcos Backes; Renato Ribas; Leomar Da Rosa Junior; Andre Reis
+An Efficient Tabu Search Methodology for Port Assignment Problem in High-Level Synthesis | Cong Hao; Nan Wang; Jian-Mo Ni; Takeshi Yoshimura
+C to Verilog Compilation for Software/Hardware Verification | Jiang Long; Robert Brayton
+@session Keynote 3 | Gang Qu
+@keynote An Introduction to Algorithmic Trading | Satrajit Chatterjee
+@session Session 4 - Verification and Testing | M. Balakrishnan
+Flexibility and Optimization of QBF Skolem-Herbrand Certificates | Valeriy Balabanov; Shuo-Ren Lin; Jie-Hong Roland Jiang
+Harnessing Dual-Rail SAT for Logic ECO Synthesis | Tobias Welp; Smita Krishnaswamy
+Simulation Graphs for Reverse Engineering | Baruch Sterin; Mathias Soeken; Rolf Drechsler; Robert Brayton
+Delay related testing with two time frame values | Masahiro Fujita
+@session Session 5 - Logic synthesis for New Gates and HLS | Robert Brayton
+MajSynth: An n-input Majority Algebra based Logic Synthesis Tool for Quantum-dot Cellular Automata | Rajeswari Devadoss; Kolin Paul; M. Balakrishnan
+Threshold Logic Synthesis Based on Cut Pruning | Augusto Neutzling; Jody Maick Matos; Alan Mishchenko; Renato Ribas; Andre Reis
+HOFEX: High Level Optimization of Floating Point Expressions for Implementation on FPGAs | Alireza Mahzoon; Bijan Alizadeh; Masahiro Fujita
+@session Session 6 - Minimization of Logic Functions | Leomar da Rosa
+A Method to Minimize Variables for Incompletely Specified Index Generation Functions Using a SAT Solver | Tsutomu Sasao; Ichidou Fumishi; Yukihiro Iguchi
+Minimization of Incompletely Specified Functions as Three-Level Logic via Boolean Relations | Anna Bernasconi; Robert Brayton; Valentina Ciriani; Gabriella Trucco; Tiziano Villa

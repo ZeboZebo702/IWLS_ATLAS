@@ -1,0 +1,59 @@
+# IWLS 2006 (15th)
+# source: https://www.iwls.org/iwls2006/program.html (fetched 2026-12-02)
+# "Bob Brayton" (chair of the Programming Challenge) is written as Robert Brayton.
+@session Synthesis | Michel Berkelaar
+Factor Cuts | Satrajit Chatterjee; Alan Mishchenko; Robert Brayton
+Integrated Logic Synthesis Using Simulated Annealing | Petra Farm; Elena Dubrova; Andreas Kuehlmann
+Scalable Logic Synthesis using a Simple Circuit Structure | Alan Mishchenko; Robert Brayton
+Generalized Buffering of PTL Logic Stages using Boolean Division and Don't Cares | Rajesh Garg; Sunil P. Khatri
+@session Poster Session 1 |
+Efficient Techniques for Large BDDs | Kazuya Shinozuka
+Boolean Function Minimization: The Information Theoretic Approach | Javad Safaei; Hamid Beigy
+Stochastic Programming Based Optimization Framework in Presence of Variability | Vishal Khandelwal; Ankur Srivastava
+Performance Analysis of the Asynchronous Nonlinear Pipeline using the Max-Plus Algebra | Jian Ruan; Lei Wang; Zhiying Wang; Kui Dai
+An Approximate Method by Queuing Network Modeling for Performance Evaluation of Asynchronous Pipeline Rings | Lei Wang; Zhiying Wang; Kui Dai
+A Low Power Overhead Bus Coding Technique for Minimizing Inductive Crosstalk in VLSI Interconnects | K. S. Sainarayanan; J. V. R. Ravindra; M. B. Srinivas
+@session Physical Issues | Christoph Albrecht
+Design and Analysis of "Tree + Local Meshes" Clock Architecture | Gustavo R. Wilke; Rajeev Murgai
+An Improved Sliding Window Scheme for Clock Mesh Analysis | Subodh M. Reddy; Rajeev Murgai
+Keeping Physical Synthesis Safe and Sound | Kai-hui Chang; Igor L. Markov; Valeria Bertacco
+@session IWLS Programming Challenge | Christoph Albrecht; Florian Krohm; Robert Brayton; Valavan Manohararajah
+@talk Introduction to the OA Gear Func and Aig package | Aaron Hurst
+@talk State-dependent Leakage Minimization in OpenAccess | Donald Chai
+@talk Fast Simulation and Equivalence Checking Using OAGear | Kai-hui Chang; David A. Papa; Igor L. Markov; Valeria Bertacco
+@talk Graph Optimization by Simulated Annealing | Petra Farm
+@talk SAT Sweeping with Local Observability Don't-Cares | Qi Zhu; Nathan Kitchen
+@session High-Level Synthesis | Marc Riedel
+A Design Method of Address Generators Using Hash Memories | Tsutomu Sasao
+Optimizing Fixed-Size Bit-Vector Arithmetic using Finite Ring Algebra | Sivaram Gopalakrishnan; Priyank Kalla; Florian Enescu
+Protocol Wrapper Generation from Statement Based Specification | Yuji Ishikawa; Shota Watanabe; Kenshu Seto; Masahiro Fujita
+@session Poster Session 2 |
+A Fully Multiplexer-based Implementation of Redundant Number System | Sreehari Veeramachaneni; Pradeep Yarlagadda; M. B. Srinivas
+Fast CMOS Logic Style Using Minimum Transistor Stack for Pull-up and Pull-down Networks | Felipe R. Schneider; Renato P. Ribas; Andre I. Reis
+BDDs and transistor networks with minimum pull-up/pull-down chains | Leomar S. da Rosa Junior; Felipe S. Marques; Tiago M. G. Cardoso; Renato P. Ribas; Andre I. Reis
+On prefix graph generation algorithm for binary addition under area-delay trade-off | Taeko Matsunaga; Yusuke Matsunaga
+Analysis of Maximum Switching Activities in Sequential Circuits for Power Supply Integrity Validation | Hiroyuki Higuchi
+Automatic Protocol Transducer Synthesis aiming at facilitating IP-Reuse | Shota Watanabe; Kenshu Seto; Yuji Ishikawa; Satoshi Komatsu; Masahiro Fujita
+@session Invited Session: New Directions for Logic Synthesis | Marc Riedel
+@invited Engineering New Molecules for Programming Complex Cellular Systems | Christina Smolke
+@invited Frequent Subgraph Mining Across Massive Biological Networks for Functional Discovery | Jasmine Zhou
+@invited Synthetically Modified Structural Proteins: Self-Assembling Building Blocks for Nanoscale Materials | Matt Francis
+@session Verification 1 | Mukul Prasad
+Inductively Finding a Reachable State Space Over-Approximation | Michael L. Case; Alan Mishchenko; Robert K. Brayton
+Improvements to Combinational Equivalence Checking | Alan Mishchenko; Satrajit Chatterjee; Robert Brayton; Niklas Een
+Advances and Insights into Parallel SAT Solving | Stephen Plaza; Ian Kountanis; Zaher Andraus; Valeria Bertacco; Trevor Mudge
+@session Poster Session 3 |
+Design of a Reversible PLD Architecture | Jae-Jin Lee; Gi-Yong Song
+Reversible Logic Implementation of BCD Subtractor in IEEE 754r Format | Himanshu Thapliyal; M. B. Srinivas
+Synthesis of a Reversible Bit-Serial GF(2m) Systolic multiplier using a Novel Reversible Gate | R. V. Kamala; M. B. Srinivas
+Design of Asynchronous Circuits on Top of Synchronous FPGAs | Renato U. Mocho; Giovani H. Sartori; Renato P. Ribas; Andre I. Reis
+On Automatic Synthesis of Data Dependent Micropipelines | Alexander Smirnov; Mark Karpovsky; Alexander Taubin
+A Compositional Approach to Symmetry Detection in Circuits | Donald Chai; Andreas Kuehlmann
+@session Variability | Andreas Kuehlmann
+Variability Driven Gate Sizing for Binning Yield Optimization | Azadeh Davoodi; Ankur Srivastava
+Latch-Based Design under Process Variation | Aaron P. Hurst; Robert K. Brayton
+Efficient and Accurate Statistical Timing Analysis for Non-Linear, Non-Gaussian Variability With Incremental Attributes | Ashish Dobhal; Vishal Khandelwal; Ankur Srivastava
+@session Verification 2 | Michael Theobald
+Design Error Detection in System-Level Designs by Dependence Analysis and Formal Checker | Daisuke Ando; Tasuku Nishihara; Shunsuke Sasaki; Takeshi Matsumoto; Masahiro Fujita
+Verification after Synthesis | Alan Mishchenko; Robert Brayton
+Improved Threshold Voltage Assignment via Combinatorial Implementation Selection | Soheil Ghiasi

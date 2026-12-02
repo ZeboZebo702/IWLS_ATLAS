@@ -1,0 +1,43 @@
+# IWLS 2022 (31st), virtual
+# source: https://www.iwls.org/iwls2022/program.php (fetched 2026-12-02)
+# Affiliations left out.
+@session Keynote 1 | Luca Amaru
+@keynote Practice on Performance Autotuning in AI Compute Chip | Peipei Zhou
+@session Session 1: Let's Get Started: Scheduling, Synthesis, and ECO | Walter Lau Neto
+RESPECT: Reinforcement Learning based Edge Scheduling on Pipelined Coral Edge TPUs | Jiaqi Yin; Yingjie Li; Daniel Robinson; Cunxi Yu
+Synthesizing Practical Boolean Functions Using Truth Tables | Yukio Miyasaka; Alan Mishchenko; John Wawrzynek; Nicholas J. Fraser
+Design Rectification via Abstraction Refinement and Relevance Classification | Victor Kravets; Jie-Hong R. Jiang; Gi-Joon Nam
+@session Programming Contest: Presentation and Results | Alan Mishchenko
+@talk Programming Contest, 1st place (team EPFL) | Andrea Costamagna; Siang-Yun Lee; Alessandro Tempia Calvino; Hanyu Wang; Mingfei Yu; Giovanni De Micheli
+@talk Programming Contest, 2nd place (team UCB) | Yukio Miyasaka
+@talk Programming Contest, 3rd place (team TUW) | Franz Reichl; Friedrich Slivovsky; Stefan Szeider
+@session Session 2: Latest on Logic Synthesis for Area and Delay | Victor Kravets
+Extending Rewiring: Reshuffling Don't Cares to Unlock More Optimization | Eleonora Testa; Luca Amaru; Patrick Vuillod
+Control Logic Restructuring for Area Optimization | Alan Mishchenko; Robert Brayton; Walter Lau Neto; Pierre-Emmanuel Gaillardon; Luca Amaru
+Revisiting SAT-Based Resubstitution for Incremental Mapped Optimization | Vinicius Possani; Luca Amaru; Patrick Vuillod
+Timing Driven Synthesis for Open Source Tools | Ashton Snelgrove; Nichols Crawford Taylor; Scott Temple; Pierre-Emmanuel Gaillardon
+@session Keynote 2 | Eleonora Testa
+@keynote Agile Spatial Hardware Specialization | Yun (Eric) Liang
+@session Special Session: GPU-accelerated EDA | Cunxi Yu
+@invited Timing Analysis and Optimization on Heterogeneous CPU-GPU Platforms | Yibo Lin
+@invited GPU-Accelerated AIG Rewriting | Shiju Lin
+@invited From RTL to CUDA: A GPU Acceleration Flow for RTL Simulation with Batch Stimulus | Tsung-Wei Huang
+@session Session 3: Synthesis and Verification for Emerging Technologies | Zhufei Chu
+A Complete Library of Optical Cross-Bar Gate Logic with Three Control Inputs | Ryosuke Matsuo; Shin-ichi Minato
+Depth-optimal Buffer and Splitter Insertion and Optimization in AQFP Circuits | Alessandro Tempia Calvino; Giovanni De Micheli
+Partial Equivalence Checking of Quantum Circuits | Tian-Fu Chen; Jie-Hong Roland Jiang; Min-Hsiu Hsieh
+@talk EPFL Benchmark Results Update | Alessandro Tempia Calvino
+@session Keynote 3 | Valentina Ciriani
+@keynote High-Level Synthesis of Dynamically Scheduled Circuits | Lana Josipović
+@session Session 4: Logic Synthesis for Emerging Technologies and Classical SOP Forms | Giulia Meuli
+Fanout-Bounded Logic Synthesis for Emerging Technologies - A Top-Down Approach | Dewmini Sudara Marakkalage; Giovanni De Micheli
+A Cost-generic Resubstitution Algorithm with Customizable Cost Functions | Hanyu Wang; Siang-Yun Lee; Giovanni De Micheli
+Two-Level Minimization for Partially Defined Logic Functions | Tsutomu Sasao
+@session Session 5: Testing and Boolean Satisfiability | Augusto Neutzling
+An Automated Testing and Debugging Toolkit for Gate-Level Logic Synthesis Applications | Siang-Yun Lee; Heinz Riener; Giovanni De Micheli
+Quantifier Elimination in Stochastic Boolean Satisfiability | Hao-Ren Wang; Kuan-Hua Tu; Jie-Hong Roland Jiang; Christoph Scholl
+Improved Large-Scale SAT Sweeping | He-Teng Zhang; Jie-Hong Roland Jiang; Alan Mishchenko; Luca Amaru
+@session Session 6: Compositional Synthesis, Transition Systems, and Verification | Petr Fišer
+Polynomial Formal Verification of Approximate Adders | Martha Schnieber; Saman Froehlich; Rolf Drechsler
+A case study of transition system decomposition into sets of synchronizing Free-choice Petri nets | Viktor Teren; Jordi Cortadella; Tiziano Villa
+Language Equation Solving via Boolean Automata Manipulation | Wan-Hsuan Lin; Chia-Hsuan Su; Jie-Hong Roland Jiang

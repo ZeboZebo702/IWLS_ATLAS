@@ -1,0 +1,47 @@
+# IWLS 2012 (21st)
+# source: https://www.iwls.org/iwls2012/program.html (fetched 2026-12-02)
+# Affiliations left out. Sessions 3 and 4 had no chair named ("TBD").
+@session Session 1 - Logic Synthesis and Optimization I | Dirk Stroobandt
+LMS: A New Logic Synthesis Method Based on Pre-Computed Library | Wenlong Yang; Lingli Wang; Alan Mishchenko
+Functional Composition Paradigm and Applications | Mayler Martins; Vinicius Callegaro; Lucas Machado; Renato Ribas; Andre Reis
+Generalized Templates for Reversible Logic and Their Uses | Pawel Kerntopf; Marek Szyprowski
+@session Session 2 - Satisfiability and Verification | Tiziano Villa
+Program Verification Using Property Directed Reachability | Tobias Welp; Andreas Kuehlmann
+Efficient Transformation of Various Timed Characteristic Functions for Satisfiability Solving | Yi-Ting Chung; Jie-Hong Roland Jiang
+Variable Time-Frame Abstraction | Alan Mishchenko; Niklas Een; Robert Brayton; Jason Baumgartner; Hari Mony; Pradeep Nalla
+@session Keynote | Ilya Wagner
+@keynote Exascale visualization: get ready for a new world | Hank Childs
+@session Session 3 - Networks and Protocols |
+A TCAM Simplification for Packet Classification | Infall Syafalni; Tsutomu Sasao
+LinkMiser: Resource Conscious Routing and Reconfiguration in Faulty On-Chip Networks | Ritesh Parikh; Valeria Bertacco
+Protocol converter synthesis by solving language equations | Giovanni Castagnetti; Matteo Piccolo; Tiziano Villa; Nina Yevtushenko; Robert Brayton; Alan Mishchenko
+@session Poster Session | Ritesh Parikh
+Logic Synthesis for Disjunctions of Boolean Functions | Baruch Sterin; Alan Mishchenko; Niklas Een; Robert K. Brayton
+K-cuts and KL-cuts on Netlist Representations for Local Remapping | Lucas Machado; Renato Ribas; Andre Reis
+LUT Structure for Delay: Cluster or Cascade? | Alan Mishchenko
+Synthesis of Transistor Networks as an option to Standard Cells | Gerson Scartezzini; Ricardo Reis
+@session Keynote | Robert Brayton
+@keynote Transforming Biology to an Information Science | Ajay Royyuru
+@session Special Session - Software Verification and Testing | Debapriya Chatterjee
+@invited Corral: A Solver for Reachability-Modulo-Theories | Shaz Qadeer
+@invited Automated Atomicity-Violation Fixing | Ben Liblit
+@invited Debugging Concurrent Programs | Vineet Kahlon
+@session Session 4 - Decision Diagrams and Sequential AIGs |
+@invited Who Watches the Watchers: Toward Provably-correct Decision Diagram Code | Yousra Lembachar; Ryan Rusich; Iulian Neamtiu; Gianfranco Ciardo
+New Results on BDD Sizes and Implications for Verification | Rick McGeer
+A Semi-Canonical Form for Sequential AIGs | Alan Mishchenko; Niklas Een; Robert Brayton; Michael Case; Pankaj Chauhan; Nikhil Sharma
+Manipulating Time-Series Datasets with Binary Decision Diagrams | Stergios Stergiou; Jawahar Jain
+@session Keynote | Philip Brisk
+@keynote Processing Streaming Data on Novel Computing Platforms (how hard can it be?) | Eamonn Keogh
+@session Session 5 - Sequential Equivalence Checking and Fault Simulation | Tobias Welp
+Sequential Equivalence Checking for Clock-Gated Circuits | Robert Brayton; Hamid Savoj; Alan Mishchenko; David Berthelot
+Using Speculation for Sequential Equivalence Checking | Robert Brayton; Niklas Een; Alan Mishchenko
+An Efficient Fault Simulation Algorithm for Analyzing Incorrect State Transitions Induced by Soft Errors in Sequential Circuits | Taiga Takata; Masayoshi Yoshimura; Yusuke Matsunaga
+@session Session 6 - Logic Synthesis and Optimization II | Pawel Kerntopf
+Using a Two-Dimensional Finite-State Machine for Stochastic Computation | Peng Li; Weikang Qian; David Lilja; Marc Riedel; Kia Bazargan
+A Tight Consistent Delay Model for Black Boxes | Robert Brayton; Niklas Een; Alan Mishchenko
+Read Polarity Once Functions | Vinicius Callegaro; Mayler Martins; Renato Ribas; Andre Reis
+@session Session 7 - Reliability and Test | Alan Mishchenko
+Well-foundedness in Credit-Based Flow-Control Systems | Sayak Ray; Robert Brayton
+Generating Local Test Point Activation Signals Using Controllability Don't-Cares | Kai-Hui Chang; Chia-Wei Chang; Jie-Hong Roland Jiang; Chien-Nan Liu
+How Can We Build More Reliable EDA Software? | David E. Wallace; Scott Aron Bloom

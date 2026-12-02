@@ -1,0 +1,80 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+#
+# The build already joins spellings of one name ("R. Brayton" = "Robert K. Brayton")
+# when there is only one way to do it. Here we write what the build cannot know.
+#
+# same:      these spellings are ONE person
+# different: these spellings are DIFFERENT people (the build must not join them)
+# info:      extra facts for one person (dblp page, ORCID, affiliations, display name)
+#
+# ids are "name:" + the folded name, as in data/authors.csv ("J.-J. Lee" -> name:j-j-lee).
+# confidence: high / medium / low.  evidence: what we checked, in one line.
+
+same:
+  - ids: [name:aditya-k-prasad, name:a-prasad]
+    confidence: high
+    evidence: "IWLS 2003 'Scalable Simplification of Reversible Logic Circuits' with V. Shende, K. Patel, I. L. Markov, J. Hayes; same group as the 2002 reversible logic paper"
+  - ids: [name:chung-kuan-cheng, name:c-k-cheng]
+    confidence: high
+    evidence: "IWLS 2003 and 2007 parallel-prefix adder papers with Haikun Zhu / Jianhua Liu, like the 2004 paper of Chung-Kuan Cheng"
+  - ids: [name:jianhua-liu, name:j-liu]
+    confidence: high
+    evidence: "IWLS 2003 adder paper with C. K. Cheng and H. Zhu; Jianhua Liu has the 2007 adder paper with the same two co-authors"
+  - ids: [name:chun-yao-wang, name:c-y-wang]
+    confidence: high
+    evidence: "IWLS 2005 alternative-wires paper with Y.-C. Chen; Chun-Yao Wang works on rewiring with Yung-Chih Chen"
+  - ids: [name:evgueni-i-goldberg, name:eugene-goldberg, name:e-goldberg]
+    confidence: high
+    evidence: "Eugene is the English form of Evgueni; all papers are on SAT and equivalence checking (2000 with M. Prasad and R. Brayton, 2003 with Y. Novikov)"
+  - ids: [name:jae-jin-lee, name:j-j-lee]
+    confidence: high
+    evidence: "IWLS 2003 paper with G.-Y. Song; Jae-Jin Lee has the 2004 and 2006 papers with Gi-Yong Song"
+  - ids: [name:jin-s-zhang, name:j-zhang]
+    confidence: high
+    evidence: "IWLS 2005 paper with A. Mishchenko and M. Chrzanowska-Jeske, the co-authors of Jin S. Zhang in 2004"
+  - ids: [name:minxi-gao, name:m-gao]
+    confidence: high
+    evidence: "IWLS 2001 MVSIS paper with R. Brayton; Minxi Gao has the 2001 multi-valued network paper with Robert Brayton"
+  - ids: [name:xinning-wang, name:x-wang]
+    confidence: high
+    evidence: "IWLS 2005 technology mapping paper with R. Brayton and A. Mishchenko; Xinning Wang has the 2004 rewiring paper with Robert K. Brayton"
+  - ids: [name:yinghua-li, name:y-li]
+    confidence: high
+    evidence: "IWLS 2001/2003/2005 papers with R. Brayton (2005 also with A. Kondratyev), like the 2004 paper of Yinghua Li with Alex Kondratyev and Robert K. Brayton"
+  - ids: [name:jie-hong-roland-jiang, name:r-jiang]
+    confidence: high
+    evidence: "IWLS 2003 'Depth-Bounded Communication Complexity' with R. Brayton; Jie-Hong Roland Jiang uses the name Roland"
+  - ids: [name:r-iris-bahar, name:iris-bahar, name:i-bahar]
+    confidence: high
+    evidence: "One person, written with and without the first initial R.; all at Brown University"
+  - ids: [name:leomar-s-da-rosa, name:leomar-s-rosa]
+    confidence: high
+    evidence: "Leomar S. da Rosa Junior, also written 'Leomar S. Rosa Junior'; same co-authors (A. Reis, R. Ribas)"
+  - ids: [name:steven-m-nowick, name:steve-nowick]
+    confidence: high
+    evidence: "Steve is short for Steven; asynchronous circuits, Columbia University"
+  - ids: [name:mitch-a-thornton, name:mitchell-a-thornton]
+    confidence: high
+    evidence: "Mitch is short for Mitchell; same middle initial and field"
+  - ids: [name:alexander-smirnov, name:alexandre-smirnov]
+    confidence: high
+    evidence: "Both papers are with Alexander Taubin and Mark Karpovsky (Boston University)"
+
+different:
+  - ids: [name:jiun-hao-chen, name:j-chen]
+    confidence: medium
+    evidence: "J. Chen of IWLS 2003 writes with R. Mundy and I. Bahar (Brown University); Jiun-Hao Chen appears only in 2024-2025"
+  - ids: [name:jun-yuan, name:j-s-yuan]
+    confidence: medium
+    evidence: "J. S. Yuan writes on delay-insensitive circuits with S. C. Smith and R. F. DeMara; Jun Yuan writes on constraint solving with A. Aziz; different middle initial"
+  - ids: [name:sheng-zhou, name:s-zhou]
+    confidence: medium
+    evidence: "S. Zhou of the 2003 adder paper is in the UCSD group of C. K. Cheng; Sheng Zhou of 2009 is in a group of Peking University and UCLA"
+  - ids: [name:c-liu, name:chien-nan-liu, name:cheng-han-liu]
+    confidence: medium
+    evidence: "C. Liu of IWLS 2003 (CAMA solver) writes with A. Kuehlmann and M. Moskewicz (Berkeley), not with the groups of the other two"
+  - ids: [name:j-lee, name:jae-jin-lee, name:jungseob-lee, name:j-j-lee]
+    confidence: medium
+    evidence: "J. Lee of IWLS 2003 writes with E. Kim, H. Saito and T. Nanya (University of Tokyo), not with the co-authors of the others"
+
+info: []

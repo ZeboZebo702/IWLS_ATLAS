@@ -1,0 +1,40 @@
+# IWLS 2026 (35th)
+# source: https://www.iwls.org/iwls2026/program.php (fetched 2026-12-02)
+# Paper numbers left out.
+@session Keynote 1 | Wei Zhang
+@keynote AI-Hardware Co-Design: Advancing Quality, Productivity, and Reliability | Deming Chen
+@session Synthesis for FPGA | Heinz Riener
+Frontier-Based Joint Covering for Dual-Output LUT Mapping | Yaojia Wang; Hongyang Pan; Keren Zhu
+MFFW-Based Refactoring for LUT Networks | Chengyu Ma; Yinshui Xia; Lunyao Wang; Zhufei Chu
+@session Logic Synthesis for Specialized Targets | Marcel Walter
+GLOW: Glitch Optimization with Retiming for Low Power | Jiantao Liu; Carmine Rizzi; Pravriti Jaipuriyar; Ulrike Schorr; Sascha Richter; Ankush Sood; Lana Josipovic
+Pattern-Guided Local Architecture-Synthesis Exploration for Arithmetic Datapaths | Ruofei Tang; Yiwen Wang; Xing Li; Jiaping Tang; Lei Chen; Huawei Li; Mingxuan Yuan; Jianliang Xu
+Quality-Driven Approximate Logic Synthesis via Library-Based Subcircuit Rewriting | Wenhui Liang; Ruicheng Dai; Weikang Qian
+Single-Rail Cascades for Symmetric Functions | Tsutomu Sasao; Alan Mishchenko
+@panel Panel: Front-End EDA Agents: Who Owns the Intelligence, Who Signs Off, and What Should Be Standardized? | Qiang Xu [moderator]; Giovanni De Micheli; Ankush Sood; Fengbin Tu; Yun Shao; Xi Wang
+@session Poster Session | Min Li
+Mapping-Aware Resubstitution via Functional Reconstruction | Yanzhen Wang; Chen Lv; Yinshui Xia; Lunyao Wang; Zhufei Chu
+FAO: A Functionality-Aware Logic Synthesis Framework | Shourui Ji; Mingxiao He; Xinyi Luo; Pengcheng Huang; Zhenyu Zhao
+@session Core Logic Optimization and Representation Techniques | Zhiang Wang
+Inverter Redistribution through Self-Dual and Self-Anti-Dual Function Transformation | Jingren Wang; Guangyu Hu; Shiju Lin; Hongce Zhang
+VeLoR: Verification-Oriented Logic Representation and Parallel Solving for Combinational Equivalence Checking | Zhang Hu; Yinshui Xia; Lunyao Wang; Zhufei Chu
+A Framework for Post-Mapping Feedback-Guided Selective Logic Transformations | Michael Feldmeier; Marcel Walter; Robert Wille
+@session Keynote 2 | Zhufei Chu
+@keynote Logic Synthesis at Scale and Speed | Evangeline F.Y. Young
+@session Logic Synthesis for Emerging Technology | Gengjie Chen
+FeSyn: BDD-based Logic Synthesis Approach Utilizing Ferroelectric Field-Effect Transistor Multiplexer | Qianhuo Wu; Xiunan Sun; Lunyao Wang; Zhufei Chu
+Post-Mapping Optimization Method for RSFQ Circuits Based on Path Balancing | Yitian Fei; Chengyu Ma; Yinshui Xia; Lunyao Wang; Zhufei Chu
+@session Machine Learning for Logic Synthesis | Keren Zhu
+Efficient Hybrid-action Search with QoR Prediction for Logic Synthesis Sequence Optimization | Yunfei Dai; Mingyang Chen; Kaixiang Zhu; Yuanqi Wang; Qing He; Yu He; Lingli Wang
+Boolean Circuit Embedding under Equivalence Contrastive Constraints for Functionality Reasoning | Xudong Hu; Yusen Mo; Min Li
+AIG2PT: A Generative Pre-trained Transformer for Unconditional And-Inverter Graph Synthesis | Isabella Venancia Gardner; Marcel Walter; Robert Wille; Michael Cochez
+aigverse: A Unified Infrastructure for Machine Learning-Driven Logic Synthesis | Marcel Walter; Isabella Venancia Gardner; Robert Wille
+@session RTL Synthesis | Hongce Zhang
+Enhancing RTL Synthesis through Extended E-Graph Architectures and Functional Operators | Yang Sun; Chengxi Li; Lei Chen; Yiwen Wang; Mingxuan Yuan; Evangeline Young
+ParaYosys: Tail-Aware Partition-Based Parallel RTL Synthesis | Zhengyi Zhang; Sijing Yang; Lingli Wang
+RTLScout: Joint Agentic Code and Synthesis Optimization for Efficient Digital Circuits | Felix Arnold; Ryan Amaudruz; Renzo Andri; Lukas Cavigelli; Dimitrios Tsaras
+@session Programming Contest Award | Attila Jurecska
+@session Advanced Technology Mapping Methods | Rongliang Fu
+GNN-based Path-aware multi-view Circuit Learning for Technology Mapping | Wentao Jiang; Zhufei Chu
+Subclass Technology Mapping with Supergates | Joshua Russell; Hava Siegelmann
+YOCO: You Only Cut Once for Technology Mapping | Xin Ning; Ruogu Ding; Ulf Schlichtmann; Weikang Qian

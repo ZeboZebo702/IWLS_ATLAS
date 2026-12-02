@@ -1,0 +1,52 @@
+# IWLS 2010 (19th)
+# source: https://www.iwls.org/iwls2010/program.html (fetched 2026-12-02)
+@session Session 1 - Logic Synthesis Optimizations | Igor Markov
+Reduction of Interpolants for Logic Synthesis | John Backes; Marc Riedel
+An Approach for Dynamic Selection of Synthesis Transformations based on Markov Decision Processes | Tobias Welp; Andreas Kuehlmann
+It Is Better to Run Iterative Resynthesis on Parts of the Circuit | Petr Fiser; Jan Schmidt
+@session Session 2 - Reliability, Variability and Emerging Technologies | Steven Nowick
+Application-Aware Diagnosis of Runtime Hardware Faults | Andrea Pellegrini; Valeria Bertacco
+Circuit Level Dynamic Behavior Analysis through Timed Ternary Decision Diagram | Lu Wan; Deming Chen
+SyReC: A Programming Language for Synthesis of Reversible Circuits | Robert Wille; Sebastian Offermann; Rolf Drechsler
+Exploring Design and Synthesis for Optical Digital Logic | Christopher Condrat; Priyank Kalla; Steve Blair
+@session Poster Session |
+Self-Timed Realization of Combinational Logic | Balasubramanian Padmanabhan; Doug Edwards
+Automatic Constraint Generation for Software-Based Post-Silicon Bug Repair | Hong-Zu Chou; Chia-Wei Chang; Kai-Hui Chang; Sy-Yen Kuo
+TMR based Error Correction Method Considering Trade-off between Area and Soft-Error Tolerance | Shoji Harada; Masayoshi Yoshimura; Yusuke Matsunaga
+Pulse Latch Based FSRs for Low-Overhead Hardware Implementation of Cryptographic Algorithms | Shohreh Sharif Mansouri; Elena Dubrova
+Indicating Circuits with Area, Delay Tradeoffs | Michalis Christofilopoulos; Pavlos M. Mattheakis; Christos P. Sotiriou
+Minimum-Perturbation Retiming for Delay Optimization | Sayak Ray; Alan Mishchenko; Robert K. Brayton; Stephen Jang; Thomas Daniel
+Two-Level Logic Synthesis for Probabilistic Computation | Weikang Qian; Marc D. Riedel
+Synthesis-Guided Partial Hierarchy Collapsing | Sayak Ray; Baruch Sterin; Alan Mishchenko; Robert K. Brayton
+@session Invited Talk I | Philip Brisk
+@invited Tuning in to your Body: Innovations in Wireless Health Care | Majid Sarrafzadeh
+@session Session 3 - Verification and Beyond | Robert Wille
+A Single-Instance Incremental SAT Formulation of Proof- and Counterexample-Based Abstraction | Niklas Een; Alan Mishchenko; Nina Amla
+Automating Unreachable Code Diagnosis and Debugging | Hong-Zu Chou; Kai-Hui Chang; Sy-Yen Kuo
+Magic: An Industrial-Strength Logic Optimization, Technology Mapping, and Formal Verification Tool | Alan Mishchenko; Niklas Een; Robert Brayton; Stephen Jang; Maciej Ciesielski; Thomas Daniel
+@session Special Session I - Design for Reliability | Ilya Wagner
+@invited The Upside of the Reliability Downtrend | Todd Austin
+@invited Approaches for the Design of Reliable Systems and their Associated Power Costs | Steven Burns
+@invited Computing with Stochastic Processors: Revisiting the Correctness Contract Between Software and Hardware | Rakesh Kumar
+@session Session 4 - Synthesis and Design Flow | Dirk Stroobandt
+A Delay-Insensitive Bus-Invert Encoding Scheme | Melinda Agyekum; Steven Nowick
+SPIRE: A Retiming-based Global Physical-Synthesis Transformation System | David Papa; Smita Krishnaswamy; Igor Markov
+Generating Efficient Libraries for Use in FPGA Resynthesis Algorithms | Andrew Kennings; Alan Mishchenko; Kristofer Vorwerk; Val Pevzner; Arun Kundu
+@session Special Session II - Structured ASICs | Philip Brisk
+@invited Structured ASIC Wars: Via-programmed or Metal-programmed? | Guy Lemieux
+@invited Trade-offs and Opportunities in Synthesis for Via-Programmed Devices | Herman Schmit
+@invited Structured ASIC's at 20nm and below | Veerbhan Kheterpal
+@session Session 5 - Checking Equivalence | Kai-hui Chang
+Combinational Techniques for Sequential Equivalence Checking | Hamid Savoj; David Berthelot; Alan Mishchenko; Robert Brayton
+EQUIPE: Parallel Equivalence Checking with GPU's | Debapriya Chatterjee; Valeria Bertacco
+Computing State Matching in Sequential Circuits in Application to Temporal Parallel Simulation | Dusung Kim; Daniel Gomez-Prado; Seiyang Yang; Maciej Ciesielski
+@session Invited Talk II | Philip Brisk
+@invited Logic on a Biological Substrate - Reverse Engineering the Brain | Lou Scheffer
+@session Session 6 - Tackling Design Challenges | Marc Riedel
+Practical Completion Detection for 2-of-N Delay-Insensitive Codes | Marco Cannizzaro; Weiwei Jiang; Steven Nowick
+An NLFSR Re-Synthesis Algorithm for Delay Optimization | Jean-Michel Chabloz; Shohreh Sharif; Elena Dubrova
+Improved Synthesis of Compressor Trees on FPGAs by a Hybrid and Systematic Design Approach | Hadi Parandeh-Afshar; Arkosnato Neogy; Philip Brisk; Paolo Ienne
+@session Session 7 - Boolean Functions and Cubes | Alan Mishchenko
+A Realization of Index Generation Functions Using Modules of Uniform Sizes | Tsutomu Sasao
+Non-disjunctive Decomposition of Logic Functions by Way of Resource Sharing | Maurizio Damiani
+Synthesizing Cubes to Satisfy a Given Intersection Pattern | Weikang Qian; Marc Riedel

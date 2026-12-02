@@ -1,0 +1,35 @@
+# IWLS 2014 (23rd)
+# source: https://www.iwls.org/iwls2014/program.html (fetched 2026-12-02)
+# Affiliations left out. "Session Organizer" of a keynote or special session is kept as its chair.
+@session Session 1 - Logic Representation and Optimization | André Reis
+Majority Logic Representation and Satisfiability | Luca Amarù; Pierre-Emmanuel Gaillardon; Giovanni De Micheli
+Constrained Interpolation for Guided Logic Synthesis | Ana Petkovska; David Novo; Alan Mishchenko; Paolo Ienne
+Accelerating SAT-based Boolean Matching for Heterogeneous FPGAs using One-hot Encoding and CEGAR Technique | Yusuke Matsunaga
+On the Average Number of Variables to Represent Incompletely Specified Index Generation Functions | Tsutomu Sasao
+@session Session 2 - High-Level Synthesis and Arithmetic | Robert K. Brayton
+Efficient Static Performance Analysis of Acyclic Asynchronous Pipelines | Yi-Hsiang Lai; Chi-Chuan Chuang; Jie-Hong Roland Jiang
+On the Multiplierless Design of Correctly Rounded Multiple Constant Divisions | Levent Aksoy; Paulo Flores; José Monteiro
+Data Reuse Buffer Synthesis for Nonrectangular Domains | Wim Meeus; Dirk Stroobandt
+@session Keynote I | Shobha Vasudevan
+@keynote SAT Modulo Monotonic Theories | Alan J. Hu
+@session Session 3 - Systems and Components | Dirk Stroobandt
+High Radix On-Chip Networks at Incremental Reconfiguration Costs | Animesh Jain; Ritesh Parikh; Valeria Bertacco
+Variable-Length-Key Sorter on FPGA using Tries | Hiroshige Hayashizaki; Megumi Ito; Takanori Ueda; Moriyoshi Ohara
+@session Session 4 - Testing and Fingerprinting | Mihir Choudhury
+Pre-mapping Fault Injection in FPGA-based Parameterised Test Set Generation for ASIC Testing | Alexandra Kourfali; Karel Bruneel; Dirk Stroobandt
+A Practical Circuit Fingerprinting Method Utilizing Observability Don't Care Conditions | Carson Dunbar; Gang Qu
+@session Session 5 - Logic Synthesis and Optimization | Tsutomu Sasao
+A Set of Benchmarks to Bring Logic and Physical Synthesis Together | Jody Maick Matos; Renato Ribas; André Reis
+m-Inductive Properties of Logic Circuits | Hamid Savoj; Alan Mishchenko; Robert Brayton
+Matching Subcircuits with Macroblocks | Daniel MacLennan; Peter Xie; Andrew Segavac; Mark Gordon; Igor Markov
+Enumeration of Irredundant Circuit Structures | Alan Mishchenko
+@session Special Session on Hardware Security | Shobha Vasudevan
+@invited Strong Physical Unclonable Functions: A Tale of Attacks and Countermeasures | Farinaz Koushanfar
+@invited Building Secure Reliable Hardware Roots-of-Trust: Are PUFs Enough? | Ken Mai
+@session Session 6 - Logic Synthesis for Emerging Technologies | Alan Mishchenko
+Majority-based Logic Synthesis Method for Nanometric Technologies | Mayler Martins; Vinicius Callegaro; Leomar Da Rosa Jr.; Felipe S. Marques; Renato Ribas; André Reis
+Comparison of Recursive and Factored Forms for Memristor Based Implication Logic | Felipe Marranghello; Mayler Martins; Vinicius Callegaro; André Reis; Renato Ribas
+An ISOP-based Method for Threshold Logic Identification | Augusto Neutzling; Mayler Martins; Renato Ribas; André Reis
+New challenges on Independent Gate FinFET Transistor Network Generation | Vinicius Possani; André Reis; Renato Ribas; Felipe S. Marques; Leomar Da Rosa Jr.
+@session Keynote II | Shobha Vasudevan
+@keynote Visual Cortex on Silicon | Vijaykrishnan Narayanan

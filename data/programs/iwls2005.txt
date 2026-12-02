@@ -1,0 +1,80 @@
+# IWLS 2005 (14th)
+# source: https://www.iwls.org/iwls2005/program.html (fetched 2026-12-02)
+@session Sequential Synthesis | Tiziano Villa
+Do We Waste Logic on Circuit Initialization? | N. Kitchen; A. Kuehlmann
+Retiming and Resynthesis: A Complexity Perspective | J.-H. Jiang; R. Brayton
+High-Level Optimization by Combining Retiming and Shannon Decomposition | C. Soviani; O. Tardieu; S. Edwards
+Layout-driven Control Re-synthesis Using Re-encoding for Timing Closure | C.-Y. Yeh; M. Marek-Sadowska
+@session Poster Session 1 |
+Symmetrical, Dual and Linear Functions and Their Autocorrelation Coefficients | J. Rice; R. Jansen
+High Throughput and Small Size Viterbi Decoder by Hybrid CMOS - Pseudo NMOS ACS Units | A. Jahanian; B. Yen; P. Tomson; M. Perkowski
+Making a Choice Between FDDs and BDDs: A Preliminary Investigation | J. Rice
+Modeling and Synthesis of a Conventional Floating Point Fused Multiply-Add Arithmetic Unit Using CAD Tools | J. Alghazo
+Multi-threaded Reachability | D. Sahoo; J. Jain; S. Iyer; D. Dill; E.A. Emerson
+Separating Retiming from the Initial States | A. Ayupov; M. Kishinevsky; A. Marchenko
+Finding Common Double-Vertex Dominators in Circuit Graphs | M. Teslenko; E. Dubrova
+Functional Decomposition Using Algebraic Kernel | K. Shinozuka
+A New Approach to the Use of Satisfiability in False Path Detection | F. Marques; R. Ribas; S. Sapatnekar; A. Reis
+Synthesis of Reversible Circuits | A. De Vos; Y. Van Rentergem
+Framework for Improved Partitioning and Automatic Task Graph Extraction for State-Based Designs | L. Demoracski; D. Avresky
+Memory-based Cross-talk Canceling CODECs for On-chip Buses | C. Duan; K. Gulati; S. Khatri
+Simultaneous Optimization of Delay and Number of Operations in Multiplierless Implementation of Linear Systems | A. Hosangadi; F. Fallah; R. Kastner
+Construction of Planar BDDs by Using Linearization and Decomposition | I. Levin; R. Stankovic; M. Karpovsky; J. Astola
+Robust Synthesis of Asynchronous Burst-Mode Machines | G. Gill; M. Singh
+@session Logic Synthesis | Sunil Khatri
+Synthesis Methodology for Built-In At-Speed Testing | Y. Li; A. Kondratyev; R. Brayton
+Don't-care Computation Using k-clause Approximation | K. McMillan
+Simulation and Satisfiability in Logic Synthesis | J. Zhang; S. Sinha; A. Mishchenko; R. Brayton; M. Chrzanowska-Jeske
+How Hard is Two-Level Logic Minimization: An Addendum to Garey & Johnson | C. Umans; T. Villa; A. Sangiovanni-Vincentelli
+Integrating Logic Synthesis, Technology Mapping, and Retiming | A. Mishchenko; S. Chatterjee; J.-H. Jiang; R. Brayton
+@session Power, Reliability and Fault Tolerance | Diana Marculescu
+A Code Placement Technique for Improving the Performance of Processors with Defective Caches | T. Ishihara; F. Fallah
+Kauffman Networks: From Nature to Electronics | E. Dubrova; M. Teslenko
+Techniques for Fault Reduction in Out-of-Order Microprocessors | B. Gojman; V. Stojanovic; R.I. Bahar; R. Weiss
+@session IWLS Benchmark Effort | Christoph Albrecht
+@session Novel Applications of Decision Diagrams | Igor Markov
+Efficient Synthesis of Quantum Logic Circuits by Rotation-based Quantum Operators and Unitary Functional Bi-decomposition | A. Abdollahi; M. Pedram
+Circuit Reliability Analysis Using Symbolic Techniques | N. Miskov-Zivanov; D. Marculescu
+An Efficient Graph Based Representation of Circuits and Calculation of Their Coefficients in Finite Field | A. Jabir; D. Pradhan
+A New Algorithm for Partitioned Model Checking | S. Iyer; E.A. Emerson; D. Sahoo; J. Jain
+@session Poster Session 2 |
+Galois Switching Theory: A Uniform Framework for Multi-Level Verification | D. Pradhan; A. Singh; T. Rajaprabhu; A. Jabir
+Efficient Post-Layout Power-Delay Curve Generation | M. Vujkovic; D. Wadkins; C. Sechen
+Analytical Modeling and Reduction of Direct Tunneling Current During Behavioral Synthesis of Nanometer CMOS Circuits | S. Mohanty; V. Mukherjee; R. Velagapudi
+An Improved Approach for Alternative Wires Identification | Y.-C. Chen; C.-Y. Wang
+Exact Lower Bound for the Number of Switches in Series to Implement a Combinational Logic Cell | F. Schneider; R. Ribas; S. Sapatnekar; A. Reis
+Predictive Reachability Using a Sample-based Approach | D. Sahoo; J. Jain; S. Iyer; D. Dill; E.A. Emerson
+Optimization Protocol Based on Low Power Metrics | A. Verle; A. Landrault; P. Maurine; N. Azemard
+GUIDO: Hybrid Verification Through Distance-Guided Simulation | S. Shyam; V. Bertacco
+Efficient Stochastic Pruning for Variability-Driven Dual-Vth Leakage Optimization | A. Davoodi; A. Srivastava
+Boolean Operations on Decomposed Functions | S. Plaza; V. Bertacco
+A General Framework for Accurate Statistical Timing Analysis Considering Correlations | V. Khandelwal; A. Srivastava
+Challenges in Synthesizing Fast Control-Dominated Circuits | C. Soviani; S. Edwards
+On the Exact Minimization of Path-Related Objective Functions for BDDs | R. Ebendt; R. Drechsler
+A Scheduling Method for Asynchronous Bundled-Data Implementations | H. Saito; N. Jindapetch; T. Yoneda; C. Myers
+An Efficient Jitter- and Skew-aware Methodology for Clock Tree Synthesis and Analysis | V. Wason; R. Murgai; W. Walker
+Equivalence Checking for Transformations and Optimizations in C Programs on Dependence Graphs | T. Matsumoto; H. Saito; M. Fujita
+@session Invited Session: Designing Secure Embedded Systems: Challenges & Opportunities for EDA | Mukul Prasad
+@invited Challenges for the Logic Design of Secure Embedded Systems | Patrick Schaumont
+@invited Secure Embedded System Design: A Tale of Three Gaps | Anand Raghunathan
+@session Technology Mapping | Victor Kravets
+Constructive Logic and Layout Synthesis Does Not Work | Y. Oh; E. Ernst; K. Sakallah; I. Markov
+Reducing Structural Bias in Technology Mapping | S. Chatterjee; A. Mishchenko; R. Brayton; X. Wang; T. Kam
+An Integrated Technology Mapping Environment | A. Mishchenko; S. Chatterjee; R. Brayton; M. Ciesielski
+Building a Better Boolean Matcher and Symmetry Detector | D. Chai; A. Kuehlmann
+@session Reconfigurable Logic | Mike Hutton
+FPGA Architecture Evaluation and Technology Mapping Using Boolean Satisfiability | A. Ling; D. Singh; V. Manohararajah; S. Brown
+Data Partitioning for Reconfigurable Architectures With Distributed Block RAM | W. Gong; G. Wang; R. Kastner
+Timing Driven Functional Decomposition for FPGAs | V. Manohararajah; D. Singh; S. Brown
+Factorizing Multiplexers in the Datapath to Reduce Cost in FPGAs | D. Nancekievill; P. Matzgen
+@session Issues in High-Level Synthesis | Timothy Kam
+Physically Aware Data Communication Optimization for Hardware Synthesis | R. Kastner; W. Gong; X. Hao; F. Brewer; A. Kaplan; P. Brisk; M. Sarrafzadeh
+HLS Support for Unconstrained Memory Accesses | G. Venkataramani; T. Chelcea; S. Goldstein
+Polynomial-Time Graph Coloring Register Allocation | P. Brisk; F. Dabiri; J. Macbeth; M. Sarrafzadeh
+Analysis and Synthesis of Weighted-Sum Functions | T. Sasao
+@session Physical Design and Timing Analysis | Elena Dubrova
+Selective Application of Synthesis Transforms for Improved Computational Efficiency | R. Hentschke; J. Narasimhan; D. Kung
+Post-Placement Rewiring by Exhaustive Search for Functional Symmetries | K.-H. Chang; I. Markov; V. Bertacco
+Gate Sizing Using Incremental Parameterized Statistical Timing Analysis | M. Guthaus; N. Venkateswaran; C. Visweswariah; V. Zolotov
+Computing Clock Skew Schedules Under Normal Process Variation | A. Hurst; R. Brayton
+Variability Driven Buffer Insertion Considering Correlations | A. Davoodi; A. Srivastava
