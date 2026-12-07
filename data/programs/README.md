@@ -4,6 +4,9 @@ One text file per workshop, `iwls<year>.txt`, copied by hand from the
 programme page of that workshop on [iwls.org](https://www.iwls.org/iwls2027/)
 (the 2020 page is on https://iwls20.cade.utah.edu/program/). The programmes of
 IWLS 1987-1999 come from the archive kept by Tsutomu Sasao on https://www.logic-synthesis.com/.
+Papers that are in the proceedings but missing on a programme page are added from the IWLS
+proceedings archive https://iwls.infoname.org/, under the session
+`Papers in the proceedings only (not on the programme page)`, with a comment at the top of the file.
 The file is named in `data/workshops.yaml` (field `program`).
 
 ## Format

@@ -6,6 +6,12 @@
 # Page typos (scanning errors) corrected: "A.. Wang" -> A. Wang, "Hachte1" -> Hachtel,
 # "G. Cannot" -> G. Gannot, "Aart de Deues" -> Aart de Geus,
 # "Multilevel Tautology Checking/I" -> Multilevel Tautology Checking.
+# Papers under the last @session come from the proceedings archive https://iwls.infoname.org/1987/
+# (built from the Berkeley EECS proceedings collection; fetched 2026-12-07). They are in the
+# proceedings but not on the programme page, so their session is not known.
+# The archive keeps the 1987 proceedings in two parts (papers and benchmark results), so several
+# papers appear there twice, sometimes under a shorter title; those are not added again.
+# One more archive item, "Advanced Silicon Compiler in Prolog", has no authors and is left out.
 @session Session 1 |
 Business and Market Issues in Logic Synthesis | Gary F. Hromadko
 The Present Status of Logic Synthesis in Japan | Tsuneta Sudo
@@ -46,3 +52,13 @@ Functional Decomposition of PLAs | T. Sasao
 New State Assignment Algorithms for Finite State Machines Using Counters and Multiple-PLA/ROM Structures | R. Amann; U. Baitinger
 @session Session 10 |
 @panel Logic Synthesis: Present and Future | Alberto Sangiovanni-Vincentelli
+@session Papers in the proceedings only (not on the programme page) |
+The BOLD (Boulder Optimal Logic Design) System | D. Bostick; G. Hachtel; R. Jacoby; M. Lightner; C. Morrison; D. Ravenscroft; K. Bartlett
+ASYL System: Rule-Based Logic Design Tools | M. Crastes
+Benchmark Results | Chris Kingsley
+DECAF: Decomposition and Factoring for Multi-Level Logic Synthesis | Robert Lisanke; Gershon Kedem; Franc Brglez
+State Minimisation | Adam Postula; Mats Fredriksson
+Benchmark Examples Descriptions | Richard Rudell
+Hand Design Results | Richard Rudell
+The Logic Optimizer of ASTRO and Its Experimental Results | Tsuguo Shimizu; Naohiro Kageyama; Shunsuke Miyamoto
+Applying Probabilistic Hill Climbing to Multilevel Logic Optimization and Technology Mapping | Gregg Whitcomb; Richard Newton

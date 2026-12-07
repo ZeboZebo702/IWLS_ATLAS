@@ -5,6 +5,11 @@
 # The "BOF" evening session on design of experiments was coordinated by Franc Brglez.
 # Affiliations left out. Page typos corrected: "Piplined" -> Pipelined, "Constrahined" -> Constrained,
 # "Rajarshi Mukherji" -> Rajarshi Mukherjee, "an(d)" -> and.
+# Papers under the last @session come from the proceedings archive https://iwls.infoname.org/1998/
+# (built from the Berkeley EECS proceedings collection; fetched 2026-12-07). They are in the
+# proceedings but not on the programme page, so their session is not known.
+# The programme page jumps from Session 5 to Session 7; the seven papers below are probably
+# the missing Session 6 (power, timing), but the page does not say so.
 @session Session 1: Asynchronous Synthesis and Verification |
 A Symbolic Representation of Asynchronous Networks of Synchronous Processes | Amar Bouali; Robert De Simone
 Hiding Memory Elements in Induced Hierarchical Verification of Speed-Independent Circuits | Peter A Beerel; Vida Vakilotojar
@@ -78,3 +83,11 @@ Incremental Timing Optimization for Physical Design by Interacting Logic Restruc
 Layout-oriented Synthesis of PTL Circuits based on BDDs | F Ferrandi
 Wireplanning in Logic Synthesis | Wilsin Gosti; Amit Narayan; Robert K Brayton; Alberto L Sangiovanni-Vincentelli
 Efficient Graph Coloring by Evolutionary Algorithms | Nicole Drechsler; Wolfgang Guenther; Rolf Drechsler
+@session Papers in the proceedings only (not on the programme page) |
+Power Reduction in BIST by Exploiting Don't Cares in Test Patterns | Jose C Costa; Paulo F Flores; Horacio C Neto; Jose C Monteiro; Joao P Marques Silva
+Clock Gating on RT-Level VHDL | Pieter J Schoenmakers; J Frans M Theeuwen
+Simulation-Based Re-Synthesis of Sequential Circuits for Peak Sustainable Power Reduction | Balakrishna Kumthekar; Enrico Macii; Massimo Poncino; Fabio Somenzi
+Fanout Optimization under a Submicron Transistor-Level Delay Model | P Cocchini; M Pedram; G Piccinini; M Zamboni
+Continuous Optimizations in Synthesis: The Discretization Problem | Prabhakar Kudva
+Wavefront Technology Mapping | Mahesh A Iyer; Leon Stok; Andrew Sullivan
+Interconnect Performance Estimation Models for Synthesis and Design Planning | Jason Cong; Zhigang Pan

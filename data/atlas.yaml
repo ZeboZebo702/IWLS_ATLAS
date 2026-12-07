@@ -12,7 +12,8 @@ intro: >-
   a thicker line means more joint papers. Circles that touch nothing are authors who wrote alone at IWLS.
   The data come from the public programme pages of IWLS 1987 to 2026: iwls.org for 2000 onwards, and the
   archive of programmes kept by Tsutomu Sasao on logic-synthesis.com for 1987–1999 (and the full author
-  lists of 2020).
+  lists of 2020). Papers that are in the proceedings but not on a programme page (1987, 1989, 1998, 2005,
+  2007, 2009) come from the IWLS proceedings archive iwls.infoname.org.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=

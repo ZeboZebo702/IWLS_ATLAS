@@ -17,22 +17,27 @@ Type a name or a word of a title in the search box.
 | | |
 |---|---|
 | Workshops with a programme | 35 of 36 (IWLS 1987 to 2026) |
-| Papers | 885 |
-| Posters (poster sessions; counted apart from papers) | 438 |
-| Keynotes, invited talks, other talks, panels | 133 |
-| Authors of papers | 1542 |
-| Speakers and session chairs without a paper | 90 |
-| Co-author links | 3379 |
+| Papers | 918 |
+| Posters (poster sessions; counted apart from papers) | 439 |
+| Keynotes, invited talks, other talks, panels | 134 |
+| Authors of papers | 1572 |
+| Speakers and session chairs without a paper | 87 |
+| Co-author links | 3449 |
 
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
 ## Where the data come from
 
-Only from **public programme pages**:
+From **public programme pages** and one public proceedings archive:
 - IWLS 2000-2026: the page of each workshop on [iwls.org](https://www.iwls.org/iwls2027/)
   (IWLS 2020: https://iwls20.cade.utah.edu/program/);
 - IWLS 1987-1999, and the full author lists of IWLS 2020: the archive of IWLS programmes
   kept by Tsutomu Sasao on [logic-synthesis.com](https://www.logic-synthesis.com/).
+- Papers that are in the proceedings but not on the programme page (IWLS 1987, 1989,
+  1998, 2005, 2007, 2009): the IWLS proceedings archive [iwls.infoname.org](https://iwls.infoname.org/).
+  Most of them are listed under the session "Papers in the proceedings only"; the 1989
+  poster papers stay in their poster session.
+
 Each programme was copied by hand into a small text file in
 [`data/programs/`](data/programs/); the first lines of every file say which page
 it was copied from, when, and which typos of the page were corrected.
@@ -43,6 +48,10 @@ Dates and places of the workshops are in [`data/workshops.yaml`](data/workshops.
 - **IWLS 1987, 1989, 1991**: the programmes give no session titles and no chairs.
 - **IWLS 1995**: the programme gives no dates.
 - **IWLS 1999**: many papers name only one person, probably the presenter, so co-authors may be missing.
+- **Counting**: the proceedings archive iwls.infoname.org counts 1424 contributions. It also counts
+  keynotes and invited talks (here they are talks, not papers) and does not keep posters
+  apart from papers (here they are counted apart); it lists some 1987 papers twice;
+  in turn, some papers on the programmes (for example 15 of IWLS 1993) are not in that archive.
 - **IWLS 2027** (Shanghai, May 17-19, 2027): the programme is not out yet.
 - Affiliations are not recorded.
 

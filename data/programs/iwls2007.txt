@@ -1,6 +1,9 @@
 # IWLS 2007 (16th)
 # source: https://www.iwls.org/iwls2007/IWLS2007Program.html (fetched 2026-12-02)
 # The page also gives affiliations; only names are kept here.
+# Papers under the last @session come from the proceedings archive https://iwls.infoname.org/2007/
+# (built from the Berkeley EECS proceedings collection; fetched 2026-12-07). They are in the
+# proceedings but not on the programme page, so their session is not known.
 @session Latching Values at Right Place and Time | Igor Markov
 Sequential Rewriting and Synthesis | Robert Brayton; Alan Mishchenko
 Minimizing Implementation Costs with End-to-End Retiming | Aaron Hurst; Alan Mishchenko; Robert Brayton
@@ -65,3 +68,9 @@ Sum-of-Generalized Products Expressions: Applications and Minimization | Tsutomu
 Toggle Equivalence Preserving (TEP) Logic Optimization | Eugene Goldberg; Kanupriya Gulati; Sunil Khatri
 FIREwork: Redundancy Identification and Removal for Large Combinational Circuits | Maxim Teslenko; Elena Dubrova; Hannu Tenhunen
 A New Methodology for Quantum Circuit Synthesis: CNOT-Based Circuits as an Example | Mehdi Saeedi; Mehdi Sedighi; Morteza Saheb Zamani
+@session Papers in the proceedings only (not on the programme page) |
+Fast Verification of Retiming | Kai-hui Chang; Igor Markov; Valeria Bertacco
+Efficient Redundancy Removal in OpenAccess | Donald Chai
+Synthesis of Clock Gating using Existing Logic | Aaron Hurst; Artur Quiring
+AnSER: A Lightweight Reliability Evaluator for use in Logic Synthesis | Smita Krishnaswamy; Stephen Plaza; Igor Markov; John P. Hayes
+Improved SAT-Based Equivalence Checking in OpenAccess Gear | Nathan Kitchen
