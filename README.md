@@ -17,7 +17,8 @@ Type a name or a word of a title in the search box.
 | | |
 |---|---|
 | Workshops with a programme | 35 of 36 (IWLS 1987 to 2026) |
-| Papers | 1357 |
+| Papers | 918 |
+| Posters (poster sessions; counted apart from papers) | 439 |
 | Keynotes, invited talks, other talks, panels | 134 |
 | Authors of papers | 1572 |
 | Speakers and session chairs without a paper | 87 |
@@ -48,7 +49,8 @@ Dates and places of the workshops are in [`data/workshops.yaml`](data/workshops.
 - **IWLS 1995**: the programme gives no dates.
 - **IWLS 1999**: many papers name only one person, probably the presenter, so co-authors may be missing.
 - **Counting**: the proceedings archive iwls.infoname.org counts 1424 contributions. It also counts
-  keynotes and invited talks (here they are talks, not papers) and lists some 1987 papers twice;
+  keynotes and invited talks (here they are talks, not papers) and does not keep posters
+  apart from papers (here they are counted apart); it lists some 1987 papers twice;
   in turn, some papers on the programmes (for example 15 of IWLS 1993) are not in that archive.
 - **IWLS 2027** (Shanghai, May 17-19, 2027): the programme is not out yet.
 - Affiliations are not recorded.
