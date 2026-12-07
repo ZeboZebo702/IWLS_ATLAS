@@ -17,7 +17,8 @@ Type a name or a word of a title in the search box.
 | | |
 |---|---|
 | Workshops with a programme | 35 of 36 (IWLS 1987 to 2026) |
-| Papers | 1323 |
+| Papers | 885 |
+| Posters (poster sessions; counted apart from papers) | 438 |
 | Keynotes, invited talks, other talks, panels | 133 |
 | Authors of papers | 1542 |
 | Speakers and session chairs without a paper | 90 |
