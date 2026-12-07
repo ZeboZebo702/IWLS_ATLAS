@@ -1,6 +1,8 @@
 # IWLS 2017 (26th)
 # source: https://www.iwls.org/iwls2017/program.php (fetched 2026-12-02; the page says "Preliminary Program")
 # Affiliations left out. Page typo "Luca AMaru" -> Luca Amaru.
+# The contest overview talk of Mathias Soeken is added from the proceedings archive
+# https://iwls.infoname.org/2017/ (fetched 2026-12-07).
 @session Special Session on Advances in Formal Verification | Alan Mishchenko
 @invited Programming Constraint Services with Z3 | Nikolaj Bjorner
 @invited Industrial Scale Formal Verification Using ACL2 Theorem Prover | Anna Slobodova
@@ -19,6 +21,7 @@ On Affine Equivalence of Logic Functions | Tsutomu Sasao; Masato Maeta
 Cut Generation for Reverse Engineering of Gate-Level Netlists | Baruch Sterin; Mathias Soeken; Giovanni De Micheli; Robert Brayton
 Variable Reordering in Binary Decision Diagrams | Chuan Jiang; Junaid Babar; Gianfranco Ciardo; Andrew Miner; Benjamin Smith
 @session IWLS 2017 Programming Contest: "Y Logic Synthesis" | Mathias Soeken
+@talk IWLS 2017 Programming Contest: "Y Logic Synthesis" | Mathias Soeken
 @talk Programming Contest, 3rd prize (EPFL team) | Winston Haaswijk
 @talk Programming Contest, 2nd prize (NTU team) | Chun-Ning Lai; Kuan-Hua Tu; Nian-Ze Lee; Li-Cheng Chen; Jie-Hong Roland Jiang
 @talk Programming Contest, 1st prize (UFRGS team) | Felipe Marranghello; Jody Matos; Gilson Webber; Vinicius Callegaro; Augusto Neutzling; Andre Reis; Renato Ribas

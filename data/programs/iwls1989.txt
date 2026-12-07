@@ -4,7 +4,10 @@
 # 1-11 but gives them no titles and no chairs. Affiliations left out; trailing
 # commas and full stops of the titles dropped.
 # Session 2 is a short introduction of the posters by their presenters; the
-# poster titles are not printed, so the presenters are kept as one talk.
+# poster titles are not printed, so the presenters are kept as one talk. The nine poster papers
+# below that talk come from the proceedings archive https://iwls.infoname.org/1989/ (fetched
+# 2026-12-07); the posters of C. Kingsley, W. Wolf, S. Malik, L. Lavagno and E. Sentovich have
+# no paper there.
 # Page typos (scanning errors) corrected: "MultileveI" -> Multilevel, "a. Kapoor" -> B. Kapoor,
 # "VV. Wolf" -> W. Wolf, "C. Morison" -> C. Morrison, "F. Piorot" -> F. Poirot, "H. DeMan" -> H. De Man.
 @session Session 1 |
@@ -13,6 +16,15 @@ An Efficient Output Phase Assignment for Multilevel Logic Minimization | C-L Wey
 Experiments with Global-Flow Analysis | S. Parkes; R. Saleh; R. Rudell
 @session Session 2 |
 @talk Introduction to poster presentations | R. Amann; B. Kapoor; J. Theeuwen; H. Sato; R. Leveugle; K. McElvain; K. De; G. Saucier; C. Kingsley; W. Wolf; S. Malik; M. Kotliar; L. Lavagno; E. Sentovich
+CASTOR: Control Part Synthesis in a Behavioral Synthesis System | R. Amann; M. Neher; G. Rietsche; W. Rosenstiel
+Logic Optimization Using Pattern Matching | B. Kapoor; D. Smith; S. Lusky; D. Matzke; P. Bosshart
+Delay Oriented Logic Synthesis with Transistor Sizing | J.F.M. Theeuwen; M.R.C.M. Berkelaar
+Benchmark Results of Logic Synthesis System: ZEPHCAD | H. Sato; Y. Matsunaga; M. Fujita; Y. Sugiura
+Logical and Topological Optimization of Multi-PLA Large Controllers | R. Leveugle; G. Saucier
+Multilevel Optimization in AutoLogic Based on Matching by Local Exhaustive Simulation | K. McElvain
+Rule-Based Logic Synthesis from Functional Equations in an Object-Oriented Programming Environment | C. Shaw; K. De; T. Yoshino
+Multilevel Synthesis with Compiled Cells in the ASYL System | G. Saucier; R. Leveugle; P. Abouzeid
+Speed Optimization of Combinational Circuits | M. Kotliar; N. Hedlund
 @session Session 3 |
 On the Relationship Between Area Optimization and Multifault Testability of multilevel Logic | G. Hachtel; R. Jacoby; K. Keutzer; C. Morrison
 Consistency and Observability invariance in Multi-Level Logic Synthesis | P. McGeer; R. Brayton

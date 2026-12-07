@@ -1,5 +1,11 @@
 # IWLS 2005 (14th)
 # source: https://www.iwls.org/iwls2005/program.html (fetched 2026-12-02)
+# Papers under the last @session come from the proceedings archive https://iwls.infoname.org/2005/
+# (built from the Berkeley EECS proceedings collection; fetched 2026-12-07). They are in the
+# proceedings but not on the programme page, so their session is not known.
+# Page error: the Viterbi decoder poster carries the authors of the next poster (B. Yen;
+# P. Tomson; M. Perkowski), whose title is missing on the page. Both are restored from the
+# proceedings archive: Viterbi = A. Jahanian; M. K. Akbari, then the Yen poster.
 @session Sequential Synthesis | Tiziano Villa
 Do We Waste Logic on Circuit Initialization? | N. Kitchen; A. Kuehlmann
 Retiming and Resynthesis: A Complexity Perspective | J.-H. Jiang; R. Brayton
@@ -7,7 +13,8 @@ High-Level Optimization by Combining Retiming and Shannon Decomposition | C. Sov
 Layout-driven Control Re-synthesis Using Re-encoding for Timing Closure | C.-Y. Yeh; M. Marek-Sadowska
 @session Poster Session 1 |
 Symmetrical, Dual and Linear Functions and Their Autocorrelation Coefficients | J. Rice; R. Jansen
-High Throughput and Small Size Viterbi Decoder by Hybrid CMOS - Pseudo NMOS ACS Units | A. Jahanian; B. Yen; P. Tomson; M. Perkowski
+High Throughput and Small Size Viterbi Decoder by Hybrid CMOS - Pseudo NMOS ACS Units | A. Jahanian; M. K. Akbari
+Sum of Non-disjoint Cubes Covering Generation for Multi-Valued Systems of base 2, for use in Muthukrishnan-Stroud Quantum Realizable Gates: An Extension of the EXOR Covering Problem | B. Yen; P. Tomson; M. Perkowski
 Making a Choice Between FDDs and BDDs: A Preliminary Investigation | J. Rice
 Modeling and Synthesis of a Conventional Floating Point Fused Multiply-Add Arithmetic Unit Using CAD Tools | J. Alghazo
 Multi-threaded Reachability | D. Sahoo; J. Jain; S. Iyer; D. Dill; E.A. Emerson
@@ -78,3 +85,6 @@ Post-Placement Rewiring by Exhaustive Search for Functional Symmetries | K.-H. C
 Gate Sizing Using Incremental Parameterized Statistical Timing Analysis | M. Guthaus; N. Venkateswaran; C. Visweswariah; V. Zolotov
 Computing Clock Skew Schedules Under Normal Process Variation | A. Hurst; R. Brayton
 Variability Driven Buffer Insertion Considering Correlations | A. Davoodi; A. Srivastava
+@session Papers in the proceedings only (not on the programme page) |
+The Power of Large Pulse-Optimized Quantum Libraries: Every 3-qubit Reversible Function can be Realized with at Most Four Levels | G. Yang; X. Song; M. Perkowski; W. N. N. Hung; J. Biamonte
+Using Exhaustive Search for the Discovery of New Families of Optimum Universal Permutative Binary Quantum Gates | M. Lukac; M. Perkowski
