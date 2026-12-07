@@ -1,5 +1,8 @@
 # IWLS 2009 (18th)
 # source: https://www.iwls.org/iwls2009/program.html (fetched 2026-12-02)
+# Papers under the last @session come from the proceedings archive https://iwls.infoname.org/2009/
+# (built from the Berkeley EECS proceedings collection; fetched 2026-12-07). They are in the
+# proceedings but not on the programme page, so their session is not known.
 @session Session 1 | Nikhil Jayakumar
 A Power Optimization Toolbox for Logic Synthesis and Mapping | Stephen Jang; Kevin Chung; Alan Mishchenko; Robert Brayton
 Fault-Tolerant Synthesis using Non-Uniform Redundancy | Keven Woo; Matthew Guthaus
@@ -59,3 +62,5 @@ LUTMIN: FPGA Logic Synthesis with MUX-based and Cascade Realizations | Tsutomu S
 IPR: InPlace Reconfiguration for FPGA Fault Tolerance | Zhe Feng; Yu Hu; Lei He; Rupak Majumdar
 Layout-Driven FPGA Retiming for Mitigation of Variational Single-Event Transient Faults | Wenyao Xu; Jia Wang; Yu Hu; Lei He
 A Power-aware Post-processing under depth constraint for LUT-based FPGA technology mapping | Taiga Takata; Yusuke Matsunaga
+@session Papers in the proceedings only (not on the programme page) |
+Capacitive and Inductive Couplings in a Distributed RLC Interconnection Line System: Additivity Waveforms | D. Deschacht; Y. Quere
